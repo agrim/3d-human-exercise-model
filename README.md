@@ -1,5 +1,7 @@
 # V3 exercise human for Simple Trainer
 
+**[Try the interactive 3D studio](https://agrim.github.io/3d-human-exercise-model/)** · [MoveKit example](https://agrim.github.io/3d-human-exercise-model/?movekit=326) · [Build the site](website/README.md)
+
 V3 uses an editable MakeHuman-derived athletic body, a Blender armature fitted to EML’s 51 joint pivots, and 28 highlightable muscle groups. The muscle regions share the skin and move with it. The on-device mesh uses two indexed Metal buffers totaling 1.29 MB. The Blender master is an authoring asset.
 
 [Open the model and authoring guide](V3/README.md) · [View the exercise renders](V3/Review/exercises.jpg)
