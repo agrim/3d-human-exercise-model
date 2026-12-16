@@ -1,0 +1,132 @@
+{
+  "eml": "1.1",
+  "id": "lying-leg-curl",
+  "title": "Lying Leg Curl",
+  "instructions": "Lie face down with the roller behind the ankles and hold the front bar. Bend both knees to draw the heels toward the hips, then extend.",
+  "start": {
+    "pose": "prone-on-bench",
+    "joints": {
+      "bothUpperArm": {
+        "z": 14
+      },
+      "bothForearm": {
+        "x": -68
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "machine",
+      "kind": "lying-leg-curl-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "roller",
+      "kind": "prone-curl-lever",
+      "follow": {
+        "joint": "leftShin",
+        "offset": [
+          -0.075,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "machine",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "machine",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-curl-prone",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "camera": [
+    45,
+    12
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "machine"
+    },
+    {
+      "body": "chest",
+      "surface": "machine"
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "pelvis",
+      "offset": [
+        -0.0315,
+        0.1176,
+        0.1103
+      ],
+      "surface": {
+        "item": "machine",
+        "part": 1
+      },
+      "min": -0.004,
+      "max": 0.006
+    },
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [
+        0.0508,
+        0.1036,
+        0.161
+      ],
+      "surface": {
+        "item": "machine",
+        "part": 1
+      },
+      "min": -0.004,
+      "max": 0.006
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "eml": "1.1",
+  "id": "single-arm-dumbbell-row",
+  "title": "Single-Arm Dumbbell Row",
+  "instructions": "Keep the right palm on the bench. Row the dumbbell with the left arm and return it to the hanging position.",
+  "start": {
+    "pose": "upper-left-supported-row-start"
+  },
+  "equipment": [
+    {"id": "bench", "kind": "bench", "position": [-0.26, 0, 0.24], "sockets": {"support": [0, 0.451, 0.24]}},
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {"joint": "leftHand", "grip": true, "offset": [0.01, -0.072, 0.05]},
+      "rotation": [-0.31, 3.1, -11.58]
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [0.059, 0.104, 0.993], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [-0.059, 0.104, 0.993], "rotation": [0, 0, 0]},
+    {
+      "effector": "rightPalm",
+      "target": {"item": "bench", "socket": "support"},
+      "rotation": [-73.64, 10.29, -177.0]
+    }
+  ],
+  "phases": [
+    {
+      "id": "row-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-left-supported-row-midrange", "amount": 1}],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [-51.59, 36.53, -84.16],
+          "rightForearm": [-64.9, 46.77, -80.86]
+        }
+      }
+    },
+    {
+      "id": "row",
+      "seconds": 0.8,
+      "actions": [{"use": "upper-left-supported-row", "amount": 1}],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [-51.59, 36.53, -84.16],
+          "rightForearm": [-64.9, 46.77, -80.86]
+        }
+      },
+      "ease": "ease-out"
+    },
+    {
+      "id": "extend-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-left-supported-row-midrange", "amount": 1}],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [6.0, -3.74, 6.31],
+          "leftForearm": [-70.46, -10.21, 83.65],
+          "rightUpperArm": [-51.59, 36.53, -84.16],
+          "rightForearm": [-64.9, 46.77, -80.86]
+        }
+      }
+    },
+    {"id": "extend", "seconds": 0.8, "actions": [], "ease": "ease-out"}
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {
+    "primary": ["lats", "trapezius", "rhomboids"],
+    "secondary": ["biceps", "posteriorDeltoids", "abdominals", "obliques"]
+  },
+  "camera": [80, 9],
+  "sideFocus": {
+    "groups": ["lats", "biceps", "posteriorDeltoids", "trapezius", "rhomboids"],
+    "intervals": [
+      {"start": 0, "end": 1, "side": "left"}
+    ]
+  }
+}

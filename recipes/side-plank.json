@@ -1,0 +1,43 @@
+{
+  "eml": "1.1",
+  "id": "side-plank",
+  "title": "Side Plank",
+  "instructions": "Press the left forearm and the outer edge of the left foot into the floor. Keep the elbow beneath the shoulder and the forearm in front of the chest. Stack the legs and lift the hips into a straight line.",
+  "start": {"pose": "upper-side-forearm-support"},
+  "equipment": [],
+  "supports": [{"body": "leftForearm", "surface": "floor"}, {"body": "leftFoot", "surface": "floor"}],
+  "phases": [
+    {"id": "hold", "seconds": {"param": "hold-seconds"}, "actions": []}
+  ],
+  "repeat": {"mode": "hold", "count": 1},
+  "muscles": {"primary": ["obliques", "abdominals"], "secondary": ["anteriorDeltoids", "lateralDeltoids", "glutes"]},
+  "camera": [-73, 12],
+  "sideFocus": {
+    "groups": ["obliques", "anteriorDeltoids", "lateralDeltoids"],
+    "intervals": [
+      {"start": 0, "end": 1, "side": "left"}
+    ]
+  },
+  "parameters": {
+    "hold-seconds": {"default": 5, "min": 0.2, "max": 120}
+  },
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftForearm",
+      "offset": [0.0089, -0.0506, -0.0286],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "support",
+      "landmark": "leftFoot",
+      "offset": [0.0983, -0.0663, 0.0919],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {"kind": "hinge", "joint": "leftForearm", "axis": [1, 0, 0], "min": -108, "max": -73, "maxSwing": 12}
+  ]
+}

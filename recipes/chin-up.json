@@ -1,0 +1,38 @@
+{
+  "eml": "1.1",
+  "id": "chin-up",
+  "title": "Chin-Up",
+  "instructions": "Use a narrower underhand grip. Pull the body toward the fixed handles and lower with the same grip.",
+  "start": {
+    "pose": "upper-underhand-hang-start"
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [0, 2.11934, 0.15],
+      "sockets": {"leftGrip": [0.2, 0, 0], "rightGrip": [-0.2, 0, 0]}
+    }
+  ],
+  "contacts": [
+    {"effector": "leftGrip", "target": {"item": "grip", "socket": "leftGrip"}},
+    {"effector": "rightGrip", "target": {"item": "grip", "socket": "rightGrip"}}
+  ],
+  "phases": [
+    {
+      "id": "pull-up",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [{"use": "upper-underhand-body-pull", "amount": 1}]
+    },
+    {"id": "lower", "seconds": {"param": "phase-seconds"}, "actions": []}
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {
+    "primary": ["lats", "biceps"],
+    "secondary": ["trapezius", "upperTrapezius", "rhomboids", "forearms", "abdominals", "obliques"]
+  },
+  "camera": [140, 9],
+  "parameters": {
+    "phase-seconds": {"default": 1.6, "min": 0.33, "max": 15}
+  }
+}

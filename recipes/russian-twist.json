@@ -1,0 +1,125 @@
+{
+  "eml": "1.1",
+  "id": "russian-twist",
+  "title": "Russian Twist",
+  "instructions": "Keep both feet supported with the torso leaned back. Rotate around the long axis to one side, then the other.",
+  "start": {
+    "pose": "upper-v-seat-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        33.26,
+        -49.96,
+        -19.29
+      ],
+      "bothForearm": [
+        -59.75,
+        6.88,
+        -17.08
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0,
+        1.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0,
+        1.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "turn-left",
+      "seconds": {
+        "param": "phase-seconds"
+      },
+      "actions": [
+        {
+          "use": "upper-trunk-rotation-seated-left",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "center-left",
+      "seconds": {
+        "param": "phase-seconds"
+      },
+      "actions": []
+    },
+    {
+      "id": "turn-right",
+      "seconds": {
+        "param": "phase-seconds"
+      },
+      "actions": [
+        {
+          "use": "upper-trunk-rotation-seated-right",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "center-right",
+      "seconds": {
+        "param": "phase-seconds"
+      },
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "obliques",
+      "abdominals"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    63,
+    17
+  ],
+  "parameters": {
+    "phase-seconds": {
+      "default": 0.8,
+      "min": 0.15,
+      "max": 15
+    }
+  }
+}

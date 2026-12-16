@@ -1,0 +1,108 @@
+{
+  "eml": "1.1",
+  "id": "machine-row",
+  "title": "Machine Row",
+  "instructions": "Sit with the chest supported. Pull both lever handles toward the lower ribs and return under control.",
+  "start": {
+    "pose": "upper-seated-grip-both",
+    "joints": {
+      "bothUpperArm": [-82.74, -8.73, 13.7],
+      "bothForearm": [-9.96, -82.91, 28.19],
+      "bothHand": [0, 0, 0]
+    }
+  },
+  "equipment": [
+    {"id": "station", "kind": "row-machine", "position": [0, 0, 0.52], "sockets": {"anchor": [0, 1.13, 0]}},
+    {
+      "id": "left-load",
+      "kind": "machine-handle",
+      "rotation": [-40.81, 0, -90.0],
+      "position": [0.14117, 1.03049, 0.61599]
+    },
+    {
+      "id": "right-load",
+      "kind": "machine-handle",
+      "rotation": [3.17, 0.01, -90.0],
+      "position": [-0.14202, 1.03123, 0.61636]
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [-0.002, 0.593, 0.805], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [0.002, 0.593, 0.805], "rotation": [0, 0, 0]},
+    {"effector": "leftGrip", "target": {"item": "left-load", "socket": "center"}},
+    {"effector": "rightGrip", "target": {"item": "right-load", "socket": "center"}}
+  ],
+  "connections": [
+    {"kind": "link", "from": {"item": "station", "socket": "anchor"}, "to": {"item": "left-load", "socket": "center"}},
+    {
+      "kind": "link",
+      "from": {"item": "station", "socket": "anchor"},
+      "to": {"item": "right-load", "socket": "center"}
+    }
+  ],
+  "supports": [{"body": "pelvis", "surface": "station"}],
+  "phases": [
+    {
+      "id": "row-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-shoulder-extension-row-midrange", "amount": 1}],
+      "detail": {"joints": {"bothUpperArm": [7.56, -19.27, 8.74], "bothForearm": [-74.25, 23.01, 83.21]}},
+      "items": {
+        "left-load": {"position": [0.15867, 0.91799, 0.28461], "rotation": [-40.81, 0, -90.0]},
+        "right-load": {"position": [-0.15952, 0.91873, 0.28499], "rotation": [3.17, 0.01, -90.0]}
+      }
+    },
+    {
+      "id": "row",
+      "seconds": 0.8,
+      "actions": [{"use": "row-to-torso", "amount": 1}],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [92.84, 0.83, -11.87],
+          "bothForearm": [-75.62, 32.74, 82.57]
+        }
+      },
+      "ease": "ease-out",
+      "items": {
+        "left-load": {"position": [0.17617, 0.80549, -0.04676], "rotation": [-40.81, 0, -90.0]},
+        "right-load": {"position": [-0.17702, 0.80623, -0.04639], "rotation": [3.17, 0.01, -90.0]}
+      }
+    },
+    {
+      "id": "extend-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-shoulder-extension-row-midrange", "amount": 1}],
+      "detail": {"joints": {"bothUpperArm": [7.56, -19.27, 8.74], "bothForearm": [-74.25, 23.01, 83.21]}},
+      "items": {
+        "left-load": {"position": [0.15867, 0.91799, 0.28461], "rotation": [-40.81, 0, -90.0]},
+        "right-load": {"position": [-0.15952, 0.91873, 0.28499], "rotation": [3.17, 0.01, -90.0]}
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out",
+      "items": {
+        "left-load": {"position": [0.14117, 1.03049, 0.61599], "rotation": [-40.81, 0, -90.0]},
+        "right-load": {"position": [-0.14202, 1.03123, 0.61636], "rotation": [3.17, 0.01, -90.0]}
+      }
+    }
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {"primary": ["lats", "trapezius", "rhomboids"], "secondary": ["biceps", "posteriorDeltoids"]},
+  "camera": [140, 9],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "pelvis",
+      "offset": [0, -0.088, 0],
+      "surface": {"item": "station", "part": 5},
+      "min": -0.009,
+      "max": 0.014,
+      "edgeTolerance": 0.01
+    }
+  ]
+}

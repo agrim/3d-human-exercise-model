@@ -1,0 +1,126 @@
+{
+  "eml": "1.1",
+  "id": "hand-plank",
+  "title": "High Plank",
+  "instructions": "Support your weight on both palms and forefeet. Hold the trunk still with the elbows extended.",
+  "start": {
+    "pose": "high-plank"
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.003,
+          -0.66
+        ]
+      },
+      "pole": [
+        0.13,
+        0,
+        1
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.109,
+          0.003,
+          -0.66
+        ]
+      },
+      "pole": [
+        -0.13,
+        0,
+        1
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "actions": [],
+      "seconds": {
+        "param": "hold-seconds"
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "anteriorDeltoids",
+      "glutes"
+    ]
+  },
+  "camera": [
+    54,
+    14
+  ],
+  "parameters": {
+    "hold-seconds": {
+      "default": 4,
+      "min": 0.5,
+      "max": 60
+    }
+  }
+}

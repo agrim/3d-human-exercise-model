@@ -1,0 +1,135 @@
+{
+  "eml": "1.1",
+  "id": "hack-squat",
+  "title": "Hack Squat",
+  "instructions": "Place both feet on the sloped plate with the shoulders beneath the pads. Lower the body along the angled rails, then straighten the knees.",
+  "start": {
+    "pose": "lower-hack",
+    "root": [
+      0,
+      -0.13,
+      -0.16
+    ]
+  },
+  "equipment": [
+    {
+      "id": "frame",
+      "kind": "hack-squat-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "carriage-pad",
+      "kind": "hack-squat-carriage",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0.127,
+          0.24
+        ]
+      },
+      "pole": [
+        0.14,
+        0,
+        1
+      ],
+      "rotation": [
+        -12,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0.127,
+          0.24
+        ]
+      },
+      "pole": [
+        -0.14,
+        0,
+        1
+      ],
+      "rotation": [
+        -12,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-hack-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    45,
+    12
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "carriage-pad"
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [
+        0,
+        0.06,
+        -0.0827
+      ],
+      "surface": {
+        "item": "carriage-pad",
+        "part": 0
+      },
+      "min": -0.004,
+      "max": 0.004,
+      "edgeTolerance": 0.005
+    }
+  ]
+}

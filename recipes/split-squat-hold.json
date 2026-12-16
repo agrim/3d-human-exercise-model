@@ -1,0 +1,118 @@
+{
+  "eml": "1.1",
+  "id": "split-squat-hold",
+  "title": "Split Squat Isometric Hold",
+  "instructions": "Lower the rear knee from a split stance. Hold the bottom position without shifting either foot, then rise. Repeat on the other side.",
+  "start": {
+    "pose": "split-stance",
+    "root": [
+      0,
+      -0.14,
+      0
+    ],
+    "joints": {
+      "rightToe": [
+        -42,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.003,
+          0.29
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.13,
+          0.003,
+          -0.28
+        ]
+      },
+      "pole": [
+        -0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        42,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-split-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "seconds": {
+        "param": "hold-seconds"
+      },
+      "actions": [
+        {
+          "use": "lower-split-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ],
+  "parameters": {
+    "hold-seconds": {
+      "default": 4,
+      "min": 0.5,
+      "max": 30
+    }
+  }
+}

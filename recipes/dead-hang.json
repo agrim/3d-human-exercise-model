@@ -1,0 +1,86 @@
+{
+  "eml": "1.1",
+  "id": "dead-hang",
+  "title": "Dead Hang",
+  "instructions": "Grasp the bar with an overhand grip and hang with both arms extended. Keep the legs still.",
+  "start": {
+    "pose": "upper-overhand-hang-start",
+    "root": [
+      0,
+      0.164,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [
+        0,
+        2.11605,
+        0.15
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.31,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.31,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "actions": [],
+      "seconds": {
+        "param": "hold-seconds"
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": [
+      "lats",
+      "abdominals"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ],
+  "parameters": {
+    "hold-seconds": {
+      "default": 4,
+      "min": 0.5,
+      "max": 60
+    }
+  }
+}

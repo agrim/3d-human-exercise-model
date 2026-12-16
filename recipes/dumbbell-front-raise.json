@@ -1,0 +1,59 @@
+{
+  "eml": "1.1",
+  "id": "dumbbell-front-raise",
+  "title": "Dumbbell Front Raise",
+  "instructions": "Lift both dumbbells in front of the body to shoulder level and lower with long arms.",
+  "start": {
+    "pose": "upper-front-raise-start"
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {"joint": "leftHand", "grip": true, "offset": [0.01, -0.072, 0.05]},
+      "rotation": [-0.31, 3.1, -11.58]
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "follow": {"joint": "rightHand", "grip": true, "offset": [-0.01, -0.072, 0.05]},
+      "rotation": [-37.75, 3.99, -168.38]
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [0.068, 0.02, 0.997], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [-0.068, 0.02, 0.997], "rotation": [0, 0, 0]}
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [{"use": "upper-anterior-elevation", "amount": {"param": "excursion"}}]
+    },
+    {"id": "lower", "seconds": {"param": "phase-seconds"}, "actions": []}
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {"primary": ["anteriorDeltoids"], "secondary": ["upperPectorals"]},
+  "camera": [32, 9],
+  "parameters": {
+    "phase-seconds": {"default": 1.6, "min": 0.18, "max": 15},
+    "excursion": {"default": 1, "min": 0.25, "max": 1}
+  },
+  "constraints": [
+    {
+      "kind": "orientation",
+      "joint": "leftHand",
+      "axis": [0.979, -0.2, -0.055],
+      "direction": [1, 0, 0],
+      "maxAngle": 23
+    },
+    {
+      "kind": "orientation",
+      "joint": "rightHand",
+      "axis": [-0.979, -0.2, -0.055],
+      "direction": [-1, 0, 0],
+      "maxAngle": 23
+    },
+    {"kind": "hinge", "joint": "bothForearm", "axis": [1, 0, 0], "min": -18, "max": -2, "maxSwing": 6}
+  ]
+}

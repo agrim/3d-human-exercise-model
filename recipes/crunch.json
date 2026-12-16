@@ -1,0 +1,130 @@
+{
+  "eml": "1.1",
+  "id": "crunch",
+  "title": "Crunch",
+  "instructions": "Reach both hands toward the knees as the ribs curl toward the pelvis. Keep the heels planted and lower the upper back under control.",
+  "start": {
+    "pose": "supine",
+    "root": [
+      0,
+      -0.76713,
+      0.003
+    ],
+    "joints": {
+      "neck": [
+        7.0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -15,
+        0,
+        -8
+      ],
+      "bothForearm": [
+        -24,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -40.82,
+        1.18,
+        1.8
+      ],
+      "bothShin": [
+        98.54,
+        -1.52,
+        0.68
+      ],
+      "bothFoot": [
+        32.29,
+        -3.05,
+        -1.37
+      ]
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.002,
+        0.999,
+        0.049
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.002,
+        0.999,
+        0.049
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "flex",
+      "seconds": {
+        "param": "phase-seconds"
+      },
+      "actions": [
+        {
+          "use": "flex-trunk",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "seconds": {
+        "param": "phase-seconds"
+      },
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    63,
+    17
+  ],
+  "parameters": {
+    "phase-seconds": {
+      "default": 1.6,
+      "min": 0.15,
+      "max": 15
+    }
+  }
+}

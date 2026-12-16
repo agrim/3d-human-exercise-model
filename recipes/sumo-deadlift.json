@@ -1,0 +1,380 @@
+{
+  "eml": "1.1",
+  "id": "sumo-deadlift",
+  "title": "Sumo Deadlift",
+  "instructions": "Take a wide turned-out stance with the hands inside the knees. Drive through both feet and finish upright.",
+  "start": {
+    "pose": "lower-wide-floor-pull",
+    "root": [
+      0,
+      -0.43209,
+      -0.296
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -48,
+        45,
+        -6
+      ],
+      "bothForearm": [
+        -4,
+        88,
+        0
+      ],
+      "bothThigh": [
+        -99,
+        19,
+        -35
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0,
+        0.21,
+        0.178
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.13,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.13,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.35,
+          0,
+          0.17
+        ]
+      },
+      "pole": [
+        0.65,
+        0,
+        0.84
+      ],
+      "rotation": [
+        0,
+        29,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.35,
+          0,
+          0.17
+        ]
+      },
+      "pole": [
+        -0.65,
+        0,
+        0.84
+      ],
+      "rotation": [
+        0,
+        -29,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "load",
+        "socket": "leftGrip"
+      },
+      "pole": [
+        0.25,
+        -0.1,
+        -1
+      ],
+      "rotation": [
+        32,
+        168,
+        2
+      ]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "load",
+        "socket": "rightGrip"
+      },
+      "pole": [
+        -0.25,
+        -0.1,
+        -1
+      ],
+      "rotation": [
+        32,
+        -168,
+        -2
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "clear-knees",
+      "seconds": 0.83,
+      "actions": [
+        {
+          "use": "lower-stand-from-wide",
+          "amount": 0.5
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.2338,
+          -0.27
+        ],
+        "joints": {
+          "pelvis": [
+            33,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.48287,
+            0.175
+          ],
+          "controlPosition": [
+            0,
+            0.34802,
+            0.1765
+          ]
+        }
+      }
+    },
+    {
+      "id": "lockout",
+      "seconds": 0.87,
+      "actions": [
+        {
+          "use": "lower-stand-from-wide",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.043,
+          0.0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.75675,
+            0.138
+          ],
+          "controlPosition": [
+            0,
+            0.6529,
+            0.1565
+          ]
+        }
+      }
+    },
+    {
+      "id": "pass-knees",
+      "seconds": 0.87,
+      "actions": [
+        {
+          "use": "lower-stand-from-wide",
+          "amount": 0.5
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.2338,
+          -0.27
+        ],
+        "joints": {
+          "pelvis": [
+            33,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.48287,
+            0.175
+          ],
+          "controlPosition": [
+            0,
+            0.6529,
+            0.1565
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 0.83,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.21,
+            0.178
+          ],
+          "controlPosition": [
+            0,
+            0.34802,
+            0.1765
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes",
+      "quadriceps",
+      "adductors"
+    ],
+    "secondary": [
+      "hamstrings",
+      "spinalErectors",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftHeel",
+      "surface": "floor",
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "leftThigh",
+      "bodyTo": "leftShin",
+      "bodyRadius": 0.06
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "leftShin",
+      "bodyTo": "leftFoot",
+      "bodyRadius": 0.044
+    },
+    {
+      "kind": "support",
+      "landmark": "rightHeel",
+      "surface": "floor",
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "rightThigh",
+      "bodyTo": "rightShin",
+      "bodyRadius": 0.06
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "rightShin",
+      "bodyTo": "rightFoot",
+      "bodyRadius": 0.044
+    },
+    {
+      "kind": "hinge",
+      "joint": "bothForearm",
+      "child": "bothHand",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "min": -15,
+      "max": 12,
+      "maxSwing": 12
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "eml": "1.1",
+  "id": "dumbbell-shoulder-press",
+  "title": "Dumbbell Shoulder Press",
+  "instructions": "From the seat, press the two independent dumbbells overhead from shoulder height.",
+  "start": {
+    "pose": "upper-seated-dumbbell-press-start"
+  },
+  "equipment": [
+    {"id": "seat", "kind": "upright-bench", "position": [0, 0, -0.0735]},
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "rotation": [0, 3, -11.5],
+      "follow": {"joint": "leftHand", "grip": true, "offset": [0.01, -0.072, 0.05]}
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "rotation": [0, -3, 11.5],
+      "follow": {"joint": "rightHand", "grip": true, "offset": [-0.01, -0.072, 0.05]}
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [-0.002, 0.593, 0.805], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [0.002, 0.593, 0.805], "rotation": [0, 0, 0]}
+  ],
+  "supports": [{"body": "pelvis", "surface": "seat"}],
+  "phases": [
+    {
+      "id": "press-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-overhead-press-midrange", "amount": 1}]
+    },
+    {
+      "id": "press",
+      "seconds": 0.8,
+      "actions": [{"use": "overhead-press", "amount": 1}],
+      "ease": "ease-out"
+    },
+    {
+      "id": "lower-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-overhead-press-midrange", "amount": 1}]
+    },
+    {
+      "id": "lower",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {"primary": ["anteriorDeltoids", "lateralDeltoids"], "secondary": ["triceps"]},
+  "camera": [32, 9],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftThigh",
+      "offset": [-0.0326, -0.35, -0.0403],
+      "surface": {"item": "seat", "part": 0},
+      "min": -0.005,
+      "max": 0.009,
+      "edgeTolerance": 0.004
+    },
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [-0.0645, 0.1373, -0.0826],
+      "surface": {"item": "seat", "part": 1},
+      "min": -0.005,
+      "max": 0.014,
+      "edgeTolerance": 0.004
+    }
+  ]
+}

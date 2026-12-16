@@ -1,0 +1,541 @@
+{
+  "source": "https://github.com/movekit-dev/exercise-database/tree/b660cc8b417aad4c6406befc321575ca680223e6",
+  "attribution": "Exercise data by MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into ID and slug links to independent EML recipes.",
+  "entries": [
+    {
+      "id": "12",
+      "slug": "band-row",
+      "recipe": "exercises/band-row.json"
+    },
+    {
+      "id": "19",
+      "slug": "barbell-bench-press",
+      "recipe": "exercises/bench-press.json"
+    },
+    {
+      "id": "20",
+      "slug": "barbell-bent-over-row",
+      "recipe": "exercises/row.json"
+    },
+    {
+      "id": "22",
+      "slug": "barbell-close-grip-bench-press",
+      "recipe": "exercises/close-grip-bench-press.json"
+    },
+    {
+      "id": "23",
+      "slug": "barbell-curl",
+      "recipe": "exercises/barbell-curl.json"
+    },
+    {
+      "id": "24",
+      "slug": "barbell-deadlift",
+      "recipe": "exercises/deadlift.json"
+    },
+    {
+      "id": "28",
+      "slug": "barbell-incline-bench-press",
+      "recipe": "exercises/incline-bench-press.json"
+    },
+    {
+      "id": "30",
+      "slug": "barbell-overhead-press",
+      "recipe": "exercises/overhead-press.json"
+    },
+    {
+      "id": "38",
+      "slug": "barbell-squat",
+      "recipe": "exercises/squat.json"
+    },
+    {
+      "id": "52",
+      "slug": "bodyweight-knee-push-ups",
+      "recipe": "exercises/knee-push-up.json"
+    },
+    {
+      "id": "53",
+      "slug": "bodyweight-reverse-lunge",
+      "recipe": "exercises/reverse-lunge.json"
+    },
+    {
+      "id": "54",
+      "slug": "bodyweight-russian-twist",
+      "recipe": "exercises/russian-twist.json"
+    },
+    {
+      "id": "56",
+      "slug": "bodyweight-squat",
+      "recipe": "exercises/bodyweight-squat.json"
+    },
+    {
+      "id": "58",
+      "slug": "bulgarian-split-squat",
+      "recipe": "exercises/bulgarian-split-squat.json"
+    },
+    {
+      "id": "59",
+      "slug": "burpee",
+      "recipe": "exercises/burpee.json"
+    },
+    {
+      "id": "61",
+      "slug": "cable-bar-curl",
+      "recipe": "exercises/cable-curl.json"
+    },
+    {
+      "id": "63",
+      "slug": "cable-bar-pushdown",
+      "recipe": "exercises/bar-triceps-pushdown.json"
+    },
+    {
+      "id": "71",
+      "slug": "cable-pec-fly",
+      "recipe": "exercises/cable-chest-fly.json"
+    },
+    {
+      "id": "72",
+      "slug": "machine-face-pulls",
+      "recipe": "exercises/face-pull.json"
+    },
+    {
+      "id": "74",
+      "slug": "cable-rope-pushdown",
+      "recipe": "exercises/rope-triceps-pushdown.json"
+    },
+    {
+      "id": "85",
+      "slug": "chin-ups",
+      "recipe": "exercises/chin-up.json"
+    },
+    {
+      "id": "89",
+      "slug": "dumbbell-bench-press",
+      "recipe": "exercises/dumbbell-bench-press.json"
+    },
+    {
+      "id": "91",
+      "slug": "dumbbell-chest-fly",
+      "recipe": "exercises/dumbbell-chest-fly.json"
+    },
+    {
+      "id": "92",
+      "slug": "dumbbell-concentration-curl",
+      "recipe": "exercises/concentration-curl.json"
+    },
+    {
+      "id": "94",
+      "slug": "dumbbell-curl",
+      "recipe": "exercises/dumbbell-curl.json"
+    },
+    {
+      "id": "100",
+      "slug": "dumbbell-front-raise",
+      "recipe": "exercises/dumbbell-front-raise.json"
+    },
+    {
+      "id": "107",
+      "slug": "dumbbell-hammer-curl",
+      "recipe": "exercises/hammer-curl.json"
+    },
+    {
+      "id": "109",
+      "slug": "dumbbell-incline-bench-press",
+      "recipe": "exercises/incline-dumbbell-press.json"
+    },
+    {
+      "id": "111",
+      "slug": "dumbbell-incline-curl",
+      "recipe": "exercises/incline-dumbbell-curl.json"
+    },
+    {
+      "id": "114",
+      "slug": "dumbbell-lateral-raise",
+      "recipe": "exercises/dumbbell-lateral-raise.json"
+    },
+    {
+      "id": "118",
+      "slug": "dumbbell-rear-delt-fly",
+      "recipe": "exercises/bent-over-rear-delt-fly.json"
+    },
+    {
+      "id": "122",
+      "slug": "dumbbell-seated-overhead-press",
+      "recipe": "exercises/dumbbell-shoulder-press.json"
+    },
+    {
+      "id": "123",
+      "slug": "dumbbell-seated-overhead-tricep-extension",
+      "recipe": "exercises/overhead-dumbbell-triceps-extension.json"
+    },
+    {
+      "id": "126",
+      "slug": "dumbbell-shrug",
+      "recipe": "exercises/dumbbell-shrug.json"
+    },
+    {
+      "id": "130",
+      "slug": "dumbbell-single-arm-row",
+      "recipe": "exercises/single-arm-dumbbell-row.json"
+    },
+    {
+      "id": "133",
+      "slug": "dumbbell-skullcrusher",
+      "recipe": "exercises/lying-dumbbell-triceps-extension.json"
+    },
+    {
+      "id": "139",
+      "slug": "dumbbell-thruster",
+      "recipe": "exercises/dumbbell-thruster.json"
+    },
+    {
+      "id": "144",
+      "slug": "elbow-side-plank",
+      "recipe": "exercises/side-plank.json"
+    },
+    {
+      "id": "145",
+      "slug": "ez-bar-preacher-curl",
+      "recipe": "exercises/preacher-curl.json"
+    },
+    {
+      "id": "147",
+      "slug": "forward-lunge",
+      "recipe": "exercises/lunge.json"
+    },
+    {
+      "id": "149",
+      "slug": "hand-plank",
+      "recipe": "integrations/movekit/recipes/hand-plank.json"
+    },
+    {
+      "id": "150",
+      "slug": "hanging-knee-raises",
+      "recipe": "exercises/hanging-knee-raise.json"
+    },
+    {
+      "id": "151",
+      "slug": "incline-push-up",
+      "recipe": "exercises/incline-push-up.json"
+    },
+    {
+      "id": "152",
+      "slug": "inverted-row",
+      "recipe": "exercises/inverted-row.json"
+    },
+    {
+      "id": "174",
+      "slug": "kettlebell-swing",
+      "recipe": "exercises/kettlebell-swing.json"
+    },
+    {
+      "id": "180",
+      "slug": "machine-chest-press",
+      "recipe": "exercises/machine-chest-press.json"
+    },
+    {
+      "id": "183",
+      "slug": "machine-leg-extension",
+      "recipe": "exercises/leg-extension.json"
+    },
+    {
+      "id": "184",
+      "slug": "machine-leg-press",
+      "recipe": "exercises/leg-press.json"
+    },
+    {
+      "id": "185",
+      "slug": "machine-neutral-row",
+      "recipe": "exercises/machine-row.json"
+    },
+    {
+      "id": "186",
+      "slug": "machine-pec-fly",
+      "recipe": "exercises/pec-deck.json"
+    },
+    {
+      "id": "191",
+      "slug": "machine-seated-cable-row",
+      "recipe": "exercises/seated-cable-row.json"
+    },
+    {
+      "id": "193",
+      "slug": "mountain-climber",
+      "recipe": "exercises/mountain-climber.json"
+    },
+    {
+      "id": "197",
+      "slug": "pull-ups",
+      "recipe": "exercises/pull-up.json"
+    },
+    {
+      "id": "198",
+      "slug": "push-up",
+      "recipe": "exercises/push-up.json"
+    },
+    {
+      "id": "199",
+      "slug": "single-legged-romanian-deadlifts",
+      "recipe": "integrations/movekit/recipes/bodyweight-single-leg-rdl.json"
+    },
+    {
+      "id": "205",
+      "slug": "lunge-walking",
+      "recipe": "exercises/walking-lunge.json"
+    },
+    {
+      "id": "206",
+      "slug": "wall-sit",
+      "recipe": "exercises/wall-sit.json"
+    },
+    {
+      "id": "208",
+      "slug": "arnold-press",
+      "recipe": "exercises/arnold-press.json"
+    },
+    {
+      "id": "221",
+      "slug": "barbell-hip-thrust",
+      "recipe": "exercises/hip-thrust.json"
+    },
+    {
+      "id": "223",
+      "slug": "barbell-romanian-deadlift",
+      "recipe": "exercises/romanian-deadlift.json"
+    },
+    {
+      "id": "224",
+      "slug": "battle-ropes",
+      "recipe": "exercises/battle-rope-waves.json"
+    },
+    {
+      "id": "228",
+      "slug": "bird-dog",
+      "recipe": "exercises/bird-dog.json"
+    },
+    {
+      "id": "236",
+      "slug": "cable-low-single-arm-lateral-raise",
+      "recipe": "exercises/cable-lateral-raise.json"
+    },
+    {
+      "id": "238",
+      "slug": "cable-pull-through",
+      "recipe": "exercises/cable-pull-through.json"
+    },
+    {
+      "id": "245",
+      "slug": "chest-supported-dumbbell-row",
+      "recipe": "exercises/chest-supported-dumbbell-row.json"
+    },
+    {
+      "id": "255",
+      "slug": "dead-bug",
+      "recipe": "exercises/dead-bug.json"
+    },
+    {
+      "id": "256",
+      "slug": "dead-hang",
+      "recipe": "integrations/movekit/recipes/dead-hang.json"
+    },
+    {
+      "id": "257",
+      "slug": "decline-barbell-bench-press",
+      "recipe": "exercises/decline-bench-press.json"
+    },
+    {
+      "id": "274",
+      "slug": "floor-press",
+      "recipe": "exercises/dumbbell-floor-press.json"
+    },
+    {
+      "id": "278",
+      "slug": "front-plank",
+      "recipe": "exercises/plank.json"
+    },
+    {
+      "id": "279",
+      "slug": "front-squat",
+      "recipe": "exercises/front-squat.json"
+    },
+    {
+      "id": "280",
+      "slug": "glute-bridge",
+      "recipe": "exercises/glute-bridge.json"
+    },
+    {
+      "id": "298",
+      "slug": "kettlebell-goblet-squat",
+      "recipe": "exercises/goblet-squat.json"
+    },
+    {
+      "id": "301",
+      "slug": "kneeling-cable-crunch",
+      "recipe": "exercises/cable-crunch.json"
+    },
+    {
+      "id": "303",
+      "slug": "lat-pulldown",
+      "recipe": "exercises/lat-pulldown.json"
+    },
+    {
+      "id": "306",
+      "slug": "lying-leg-curl",
+      "recipe": "exercises/lying-leg-curl.json"
+    },
+    {
+      "id": "307",
+      "slug": "machine-assisted-pull-up",
+      "recipe": "exercises/assisted-pull-up.json"
+    },
+    {
+      "id": "308",
+      "slug": "machine-hack-squat",
+      "recipe": "exercises/hack-squat.json"
+    },
+    {
+      "id": "309",
+      "slug": "machine-hip-abduction",
+      "recipe": "exercises/hip-abduction.json"
+    },
+    {
+      "id": "310",
+      "slug": "machine-hip-adduction",
+      "recipe": "exercises/hip-adduction.json"
+    },
+    {
+      "id": "322",
+      "slug": "neutral-grip-lat-pulldown",
+      "recipe": "exercises/neutral-grip-lat-pulldown.json"
+    },
+    {
+      "id": "326",
+      "slug": "pause-squat",
+      "recipe": "integrations/movekit/recipes/pause-squat.json"
+    },
+    {
+      "id": "338",
+      "slug": "reverse-pec-deck",
+      "recipe": "exercises/reverse-pec-deck.json"
+    },
+    {
+      "id": "348",
+      "slug": "seated-leg-curl",
+      "recipe": "exercises/seated-leg-curl.json"
+    },
+    {
+      "id": "357",
+      "slug": "single-leg-dumbbell-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/paired-single-leg-rdl.json"
+    },
+    {
+      "id": "358",
+      "slug": "single-leg-glute-bridge",
+      "recipe": "exercises/single-leg-glute-bridge.json"
+    },
+    {
+      "id": "373",
+      "slug": "smith-machine-squat",
+      "recipe": "exercises/smith-machine-squat.json"
+    },
+    {
+      "id": "379",
+      "slug": "split-squat-isometric-hold",
+      "recipe": "integrations/movekit/recipes/split-squat-hold.json"
+    },
+    {
+      "id": "383",
+      "slug": "standing-calf-raise-machine",
+      "recipe": "exercises/standing-calf-raise.json"
+    },
+    {
+      "id": "385",
+      "slug": "straight-arm-lat-pulldown",
+      "recipe": "exercises/straight-arm-pulldown.json"
+    },
+    {
+      "id": "395",
+      "slug": "trap-bar-deadlift",
+      "recipe": "exercises/trap-bar-deadlift.json"
+    },
+    {
+      "id": "405",
+      "slug": "wide-grip-lat-pulldown",
+      "recipe": "exercises/lat-pulldown.json"
+    },
+    {
+      "id": "406",
+      "slug": "wide-grip-pull-up",
+      "recipe": "exercises/pull-up.json"
+    },
+    {
+      "id": "444",
+      "slug": "cable-chop",
+      "recipe": "exercises/cable-woodchop.json"
+    },
+    {
+      "id": "446",
+      "slug": "cable-pallof-press",
+      "recipe": "exercises/pallof-press.json"
+    },
+    {
+      "id": "472",
+      "slug": "dumbbell-suitcase-carry",
+      "recipe": "exercises/suitcase-carry.json"
+    },
+    {
+      "id": "515",
+      "slug": "reverse-crunch",
+      "recipe": "exercises/reverse-crunch.json"
+    },
+    {
+      "id": "526",
+      "slug": "selectorized-overhead-press-machine",
+      "recipe": "exercises/machine-shoulder-press.json"
+    },
+    {
+      "id": "567",
+      "slug": "crunches",
+      "recipe": "exercises/crunch.json"
+    },
+    {
+      "id": "568",
+      "slug": "dumbbell-farmer-carry",
+      "recipe": "exercises/farmer-carry.json"
+    },
+    {
+      "id": "579",
+      "slug": "bear-crawl",
+      "recipe": "exercises/bear-crawl.json"
+    },
+    {
+      "id": "582",
+      "slug": "sumo-deadlift",
+      "recipe": "exercises/sumo-deadlift.json"
+    },
+    {
+      "id": "596",
+      "slug": "bodyweight-step-up",
+      "recipe": "exercises/step-up.json"
+    },
+    {
+      "id": "611",
+      "slug": "hollow-body-hold",
+      "recipe": "exercises/hollow-body-hold.json"
+    },
+    {
+      "id": "617",
+      "slug": "machine-seated-calf-raises",
+      "recipe": "exercises/seated-calf-raise.json"
+    },
+    {
+      "id": "692",
+      "slug": "standing-cable-chop",
+      "recipe": "exercises/cable-woodchop.json"
+    },
+    {
+      "id": "693",
+      "slug": "step-up",
+      "recipe": "exercises/step-up.json"
+    }
+  ]
+}

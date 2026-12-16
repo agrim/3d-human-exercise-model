@@ -1,0 +1,125 @@
+{
+  "eml": "1.1",
+  "id": "dead-bug",
+  "title": "Dead Bug",
+  "instructions": "Alternate extending one leg and the opposite arm, returning through tabletop before switching sides.",
+  "start": {
+    "pose": "upper-supine-tabletop",
+    "joints": {
+      "bothUpperArm": [
+        -90,
+        0,
+        2
+      ],
+      "bothForearm": [
+        -5,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend-left-leg-midrange",
+      "seconds": 0.4,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-contralateral-reach-supine-left-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "extend-left-leg",
+      "seconds": 0.4,
+      "actions": [
+        {
+          "use": "upper-contralateral-reach-supine-left",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out"
+    },
+    {
+      "id": "return-left-midrange",
+      "seconds": 0.4,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-contralateral-reach-supine-left-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "return-left",
+      "seconds": 0.4,
+      "actions": [],
+      "ease": "ease-out"
+    },
+    {
+      "id": "extend-right-leg-midrange",
+      "seconds": 0.4,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-contralateral-reach-supine-right-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "extend-right-leg",
+      "seconds": 0.4,
+      "actions": [
+        {
+          "use": "upper-contralateral-reach-supine-right",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out"
+    },
+    {
+      "id": "return-right-midrange",
+      "seconds": 0.4,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-contralateral-reach-supine-right-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "return-right",
+      "seconds": 0.4,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "hipFlexors"
+    ]
+  },
+  "camera": [
+    63,
+    17
+  ]
+}

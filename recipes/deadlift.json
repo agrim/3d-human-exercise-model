@@ -1,0 +1,374 @@
+{
+  "eml": "1.1",
+  "id": "deadlift",
+  "title": "Deadlift",
+  "instructions": "Begin over the bar with both hands gripping it just outside the legs. Stand up with the load close to the shins and return it to the floor.",
+  "start": {
+    "pose": "lower-floor-pull",
+    "root": [
+      0,
+      -0.36391,
+      -0.305
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -54,
+        45,
+        2
+      ],
+      "bothForearm": [
+        -4,
+        88,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0,
+        0.21,
+        0.177
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.225,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.225,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0,
+          0.161
+        ]
+      },
+      "pole": [
+        0.14,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0,
+          0.161
+        ]
+      },
+      "pole": [
+        -0.14,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        -10,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "load",
+        "socket": "leftGrip"
+      },
+      "pole": [
+        0.25,
+        -0.1,
+        -1
+      ],
+      "rotation": [
+        35,
+        172,
+        2
+      ]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "load",
+        "socket": "rightGrip"
+      },
+      "pole": [
+        -0.25,
+        -0.1,
+        -1
+      ],
+      "rotation": [
+        35,
+        -172,
+        -2
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "clear-knees",
+      "seconds": 0.83,
+      "actions": [
+        {
+          "use": "lower-stand-from-floor",
+          "amount": 0.5
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.1932,
+          -0.301
+        ],
+        "joints": {
+          "pelvis": [
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.4931,
+            0.177
+          ],
+          "controlPosition": [
+            0,
+            0.3522,
+            0.177
+          ]
+        }
+      }
+    },
+    {
+      "id": "lockout",
+      "seconds": 0.87,
+      "actions": [
+        {
+          "use": "lower-stand-from-floor",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.008,
+          0.007
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.79113,
+            0.126
+          ],
+          "controlPosition": [
+            0,
+            0.68682,
+            0.1515
+          ]
+        }
+      }
+    },
+    {
+      "id": "pass-knees",
+      "seconds": 0.87,
+      "actions": [
+        {
+          "use": "lower-stand-from-floor",
+          "amount": 0.5
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.1932,
+          -0.301
+        ],
+        "joints": {
+          "pelvis": [
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.4931,
+            0.177
+          ],
+          "controlPosition": [
+            0,
+            0.68682,
+            0.1515
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 0.83,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.21,
+            0.177
+          ],
+          "controlPosition": [
+            0,
+            0.3522,
+            0.177
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "abdominals",
+      "obliques",
+      "forearms"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftHeel",
+      "surface": "floor",
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "leftThigh",
+      "bodyTo": "leftShin",
+      "bodyRadius": 0.06
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "leftShin",
+      "bodyTo": "leftFoot",
+      "bodyRadius": 0.044
+    },
+    {
+      "kind": "support",
+      "landmark": "rightHeel",
+      "surface": "floor",
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "rightThigh",
+      "bodyTo": "rightShin",
+      "bodyRadius": 0.06
+    },
+    {
+      "kind": "clearance",
+      "item": "load",
+      "from": [
+        -0.5,
+        0,
+        0
+      ],
+      "to": [
+        0.5,
+        0,
+        0
+      ],
+      "radius": 0.0145,
+      "bodyFrom": "rightShin",
+      "bodyTo": "rightFoot",
+      "bodyRadius": 0.044
+    },
+    {
+      "kind": "hinge",
+      "joint": "bothForearm",
+      "child": "bothHand",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "min": -15,
+      "max": 12,
+      "maxSwing": 12
+    }
+  ]
+}

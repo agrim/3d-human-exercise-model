@@ -1,0 +1,140 @@
+{
+  "eml": "1.1",
+  "id": "leg-press",
+  "title": "Leg Press",
+  "instructions": "Sit against the inclined backrest with both feet on the sled. Let the sled approach as the knees bend, then press it away along the guide.",
+  "start": {
+    "pose": "lower-sled-seat", "root": [0, -0.397, -0.015]
+  },
+  "equipment": [
+    {
+      "id": "machine",
+      "kind": "leg-press-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sled",
+      "kind": "footplate",
+      "position": [
+        0,
+        0.85,
+        0.65
+      ],
+      "rotation": [
+        32,
+        0,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "item": "sled",
+        "socket": "leftFoot"
+      },
+      "pole": [
+        0.15,
+        1,
+        0.1
+      ],
+      "rotation": [
+        32,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "item": "sled",
+        "socket": "rightFoot"
+      },
+      "pole": [
+        -0.15,
+        1,
+        0.1
+      ],
+      "rotation": [
+        32,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower-sled",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-sled-lower",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "sled": {
+          "position": [
+            0,
+            0.63,
+            0.43
+          ]
+        }
+      }
+    },
+    {
+      "id": "press",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "camera": [
+    45,
+    12
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "machine"
+    },
+    {"body": "chest", "surface": "machine"}
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "pelvis",
+      "offset": [-0.0493, -0.0152, -0.072],
+      "surface": {"item": "machine", "part": 5},
+      "min": -0.005,
+      "max": 0.009,
+      "edgeTolerance": 0.004
+    },
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [-0.0645, 0.1373, -0.0826],
+      "surface": {"item": "machine", "part": 8},
+      "min": -0.005,
+      "max": 0.014,
+      "edgeTolerance": 0.004
+    }
+  ]
+}

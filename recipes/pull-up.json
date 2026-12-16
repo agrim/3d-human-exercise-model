@@ -1,0 +1,38 @@
+{
+  "eml": "1.1",
+  "id": "pull-up",
+  "title": "Pull-Up",
+  "instructions": "Use a wide overhand grip. Keep the hands fixed on the bar as the body rises, then lower to the hang.",
+  "start": {
+    "pose": "upper-overhand-hang-start", "root": [0, 0.164, 0]
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [0, 2.11605, 0.15],
+      "sockets": {"leftGrip": [0.31, 0, 0], "rightGrip": [-0.31, 0, 0]}
+    }
+  ],
+  "contacts": [
+    {"effector": "leftGrip", "target": {"item": "grip", "socket": "leftGrip"}},
+    {"effector": "rightGrip", "target": {"item": "grip", "socket": "rightGrip"}}
+  ],
+  "phases": [
+    {
+      "id": "pull-up",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [{"use": "upper-vertical-body-pull", "amount": 1}]
+    },
+    {"id": "lower", "seconds": {"param": "phase-seconds"}, "actions": []}
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {
+    "primary": ["lats", "trapezius", "upperTrapezius", "rhomboids"],
+    "secondary": ["biceps", "forearms", "abdominals", "obliques"]
+  },
+  "camera": [140, 9],
+  "parameters": {
+    "phase-seconds": {"default": 1.6, "min": 0.36, "max": 15}
+  }
+}

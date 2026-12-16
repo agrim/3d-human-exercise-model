@@ -1,0 +1,73 @@
+{
+  "eml": "1.1",
+  "id": "neutral-grip-lat-pulldown",
+  "title": "Neutral-Grip Lat Pulldown",
+  "instructions": "Use the parallel grips of the handle with palms facing inward. Pull the handle toward the upper chest.",
+  "start": {
+    "pose": "upper-neutral-pulldown-start"
+  },
+  "equipment": [
+    {"id": "station", "kind": "lat-pulldown-machine", "position": [0, 0, 0.32], "sockets": {"anchor": [0, 2.3, 0]}},
+    {
+      "id": "grip",
+      "kind": "neutral-grip-handle",
+      "position": [-0.00017, 1.64447, 0.07686],
+      "sockets": {"leftGrip": [0.12294, -0.00013, -0.00037], "rightGrip": [-0.12294, 0.00013, 0.00037]}
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [-0.002, 0.593, 0.805], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [0.002, 0.593, 0.805], "rotation": [0, 0, 0]},
+    {
+      "effector": "leftGrip",
+      "target": {"item": "grip", "socket": "leftGrip"}
+    },
+    {
+      "effector": "rightGrip",
+      "target": {"item": "grip", "socket": "rightGrip"}
+    }
+  ],
+  "connections": [
+    {"kind": "cable", "from": {"item": "station", "socket": "anchor"}, "to": {"item": "grip", "socket": "center"}}
+  ],
+  "supports": [{"body": "pelvis", "surface": "station"}],
+  "phases": [
+    {
+      "id": "pull-down-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-neutral-pulldown-midrange", "amount": 1}],
+      "items": {"grip": {"position": [-0.00017, 1.33109, 0.12686]}}
+    },
+    {
+      "id": "pull-down",
+      "seconds": 0.8,
+      "actions": [{"use": "upper-neutral-pulldown", "amount": 1}],
+      "items": {"grip": {"position": [-0.00017, 1.01771, 0.17686]}},
+      "ease": "ease-out"
+    },
+    {
+      "id": "raise-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [{"use": "upper-neutral-pulldown-midrange", "amount": 1}],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [-46.4, 35.85, 71.09],
+          "bothForearm": [-93.29, -41.98, -81.59]
+        }
+      },
+      "items": {"grip": {"position": [-0.00017, 1.33109, 0.12686]}}
+    },
+    {
+      "id": "raise",
+      "seconds": 0.8,
+      "actions": [],
+      "items": {"grip": {"position": [-0.00017, 1.64447, 0.07686]}},
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {"primary": ["lats"], "secondary": ["biceps", "trapezius", "upperTrapezius", "rhomboids"]},
+  "camera": [140, 9]
+}

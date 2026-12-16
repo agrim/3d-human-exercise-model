@@ -1,0 +1,909 @@
+{
+  "joints": [
+    {
+      "name": "pelvis",
+      "parent": -1,
+      "position": [
+        0.0,
+        0.87113,
+        -0.003
+      ]
+    },
+    {
+      "name": "spine",
+      "parent": 0,
+      "position": [
+        0.0,
+        0.96713,
+        -0.008
+      ]
+    },
+    {
+      "name": "chest",
+      "parent": 1,
+      "position": [
+        0.0,
+        1.14413,
+        -0.022
+      ]
+    },
+    {
+      "name": "neck",
+      "parent": 2,
+      "position": [
+        0.0,
+        1.45413,
+        -0.018
+      ]
+    },
+    {
+      "name": "head",
+      "parent": 3,
+      "position": [
+        0.0,
+        1.54913,
+        -0.011
+      ]
+    },
+    {
+      "name": "leftClavicle",
+      "parent": 2,
+      "position": [
+        0.015,
+        1.39913,
+        0.055
+      ]
+    },
+    {
+      "name": "leftUpperArm",
+      "parent": 5,
+      "position": [
+        0.16,
+        1.39313,
+        0.0
+      ]
+    },
+    {
+      "name": "leftForearm",
+      "parent": 6,
+      "position": [
+        0.213,
+        1.12513,
+        -0.007
+      ]
+    },
+    {
+      "name": "leftHand",
+      "parent": 7,
+      "position": [
+        0.251,
+        0.88513,
+        0.037
+      ]
+    },
+    {
+      "name": "leftThigh",
+      "parent": 0,
+      "position": [
+        0.08,
+        0.89013,
+        -0.003
+      ]
+    },
+    {
+      "name": "leftShin",
+      "parent": 9,
+      "position": [
+        0.075,
+        0.45213,
+        0.001
+      ]
+    },
+    {
+      "name": "leftFoot",
+      "parent": 10,
+      "position": [
+        0.073,
+        0.08113,
+        -0.002
+      ]
+    },
+    {
+      "name": "leftToe",
+      "parent": 11,
+      "position": [
+        0.118,
+        0.01813,
+        0.1
+      ]
+    },
+    {
+      "name": "rightClavicle",
+      "parent": 2,
+      "position": [
+        -0.015,
+        1.39913,
+        0.055
+      ]
+    },
+    {
+      "name": "rightUpperArm",
+      "parent": 13,
+      "position": [
+        -0.16,
+        1.39313,
+        0.0
+      ]
+    },
+    {
+      "name": "rightForearm",
+      "parent": 14,
+      "position": [
+        -0.213,
+        1.12513,
+        -0.007
+      ]
+    },
+    {
+      "name": "rightHand",
+      "parent": 15,
+      "position": [
+        -0.251,
+        0.88513,
+        0.037
+      ]
+    },
+    {
+      "name": "rightThigh",
+      "parent": 0,
+      "position": [
+        -0.08,
+        0.89013,
+        -0.003
+      ]
+    },
+    {
+      "name": "rightShin",
+      "parent": 17,
+      "position": [
+        -0.075,
+        0.45213,
+        0.001
+      ]
+    },
+    {
+      "name": "rightFoot",
+      "parent": 18,
+      "position": [
+        -0.073,
+        0.08113,
+        -0.002
+      ]
+    },
+    {
+      "name": "rightToe",
+      "parent": 19,
+      "position": [
+        -0.118,
+        0.01813,
+        0.1
+      ]
+    },
+    {
+      "name": "leftThumbBase",
+      "parent": 8,
+      "position": [
+        0.2805056,
+        0.873499,
+        0.0510095
+      ]
+    },
+    {
+      "name": "leftThumb1",
+      "parent": 21,
+      "position": [
+        0.3041564,
+        0.8419972,
+        0.0676207
+      ]
+    },
+    {
+      "name": "leftThumb2",
+      "parent": 22,
+      "position": [
+        0.3131518,
+        0.8171315,
+        0.0807311
+      ]
+    },
+    {
+      "name": "leftIndex1",
+      "parent": 8,
+      "position": [
+        0.2906153,
+        0.7995905,
+        0.060582
+      ]
+    },
+    {
+      "name": "leftIndex2",
+      "parent": 24,
+      "position": [
+        0.2993688,
+        0.7667405,
+        0.0755296
+      ]
+    },
+    {
+      "name": "leftIndex3",
+      "parent": 25,
+      "position": [
+        0.3052219,
+        0.751522,
+        0.0916661
+      ]
+    },
+    {
+      "name": "leftMiddle1",
+      "parent": 8,
+      "position": [
+        0.2668921,
+        0.8012063,
+        0.0623315
+      ]
+    },
+    {
+      "name": "leftMiddle2",
+      "parent": 27,
+      "position": [
+        0.2723861,
+        0.7639413,
+        0.0820827
+      ]
+    },
+    {
+      "name": "leftMiddle3",
+      "parent": 28,
+      "position": [
+        0.2758152,
+        0.7422382,
+        0.1006912
+      ]
+    },
+    {
+      "name": "leftRing1",
+      "parent": 8,
+      "position": [
+        0.2474083,
+        0.8052119,
+        0.0622775
+      ]
+    },
+    {
+      "name": "leftRing2",
+      "parent": 30,
+      "position": [
+        0.2490223,
+        0.7698299,
+        0.0805363
+      ]
+    },
+    {
+      "name": "leftRing3",
+      "parent": 31,
+      "position": [
+        0.2493437,
+        0.7500592,
+        0.1003753
+      ]
+    },
+    {
+      "name": "leftLittle1",
+      "parent": 8,
+      "position": [
+        0.229595,
+        0.8120967,
+        0.0639573
+      ]
+    },
+    {
+      "name": "leftLittle2",
+      "parent": 33,
+      "position": [
+        0.225521,
+        0.783244,
+        0.0783744
+      ]
+    },
+    {
+      "name": "leftLittle3",
+      "parent": 34,
+      "position": [
+        0.2234392,
+        0.7663472,
+        0.0904572
+      ]
+    },
+    {
+      "name": "rightThumbBase",
+      "parent": 16,
+      "position": [
+        -0.2816232,
+        0.8733402,
+        0.0522864
+      ]
+    },
+    {
+      "name": "rightThumb1",
+      "parent": 36,
+      "position": [
+        -0.3041691,
+        0.8419971,
+        0.0673432
+      ]
+    },
+    {
+      "name": "rightThumb2",
+      "parent": 37,
+      "position": [
+        -0.3138154,
+        0.8169203,
+        0.0807432
+      ]
+    },
+    {
+      "name": "rightIndex1",
+      "parent": 16,
+      "position": [
+        -0.2906007,
+        0.7995817,
+        0.0598017
+      ]
+    },
+    {
+      "name": "rightIndex2",
+      "parent": 39,
+      "position": [
+        -0.2994341,
+        0.7665255,
+        0.0752433
+      ]
+    },
+    {
+      "name": "rightIndex3",
+      "parent": 40,
+      "position": [
+        -0.3051476,
+        0.7516953,
+        0.0916351
+      ]
+    },
+    {
+      "name": "rightMiddle1",
+      "parent": 16,
+      "position": [
+        -0.2669097,
+        0.801011,
+        0.0616974
+      ]
+    },
+    {
+      "name": "rightMiddle2",
+      "parent": 42,
+      "position": [
+        -0.2725027,
+        0.7639007,
+        0.0822846
+      ]
+    },
+    {
+      "name": "rightMiddle3",
+      "parent": 43,
+      "position": [
+        -0.275705,
+        0.7423872,
+        0.1008361
+      ]
+    },
+    {
+      "name": "rightRing1",
+      "parent": 16,
+      "position": [
+        -0.2473328,
+        0.8053344,
+        0.0623873
+      ]
+    },
+    {
+      "name": "rightRing2",
+      "parent": 45,
+      "position": [
+        -0.2486038,
+        0.7699635,
+        0.0804571
+      ]
+    },
+    {
+      "name": "rightRing3",
+      "parent": 46,
+      "position": [
+        -0.2498795,
+        0.7499893,
+        0.1002748
+      ]
+    },
+    {
+      "name": "rightLittle1",
+      "parent": 16,
+      "position": [
+        -0.2290011,
+        0.8122536,
+        0.0641838
+      ]
+    },
+    {
+      "name": "rightLittle2",
+      "parent": 48,
+      "position": [
+        -0.2255769,
+        0.7831785,
+        0.0779969
+      ]
+    },
+    {
+      "name": "rightLittle3",
+      "parent": 49,
+      "position": [
+        -0.2228769,
+        0.7665975,
+        0.0906104
+      ]
+    }
+  ],
+  "landmarks": {
+    "leftHeel": [
+      0.064,
+      0.00413,
+      -0.037
+    ],
+    "leftBall": [
+      0.115,
+      0.00313,
+      0.103
+    ],
+    "leftPalm": [
+      0.261,
+      0.83113,
+      0.074
+    ],
+    "leftGrip": [
+      0.261,
+      0.81313,
+      0.087
+    ],
+    "rightHeel": [
+      -0.064,
+      0.00413,
+      -0.037
+    ],
+    "rightBall": [
+      -0.115,
+      0.00313,
+      0.103
+    ],
+    "rightPalm": [
+      -0.261,
+      0.83113,
+      0.074
+    ],
+    "rightGrip": [
+      -0.261,
+      0.81313,
+      0.087
+    ]
+  },
+  "handBindings": {
+    "left": {
+      "leftThumbBase": [
+        -0.0583823,
+        -0.0940993,
+        -0.1447294,
+        0.9832549
+      ],
+      "leftThumb1": [
+        -0.104329,
+        -0.1174815,
+        -0.2465659,
+        0.9563048
+      ],
+      "leftThumb2": [
+        -0.0882308,
+        -0.1655218,
+        -0.2242745,
+        0.9563048
+      ],
+      "leftIndex1": [
+        -0.4078846,
+        -0.0733841,
+        0.0146768,
+        0.9099613
+      ],
+      "leftIndex2": [
+        -0.5140068,
+        -0.1263827,
+        0.0252765,
+        0.8480481
+      ],
+      "leftIndex3": [
+        -0.252846,
+        -0.0542092,
+        0.0108418,
+        0.9659258
+      ],
+      "leftMiddle1": [
+        -0.4113953,
+        -0.0511822,
+        0.0102364,
+        0.9099613
+      ],
+      "leftMiddle2": [
+        -0.5268658,
+        -0.0557019,
+        0.0111404,
+        0.8480481
+      ],
+      "leftMiddle3": [
+        -0.2577094,
+        -0.0234756,
+        0.0046951,
+        0.9659258
+      ],
+      "leftRing1": [
+        -0.4141805,
+        -0.0202145,
+        0.0040429,
+        0.9099613
+      ],
+      "leftRing2": [
+        -0.5296581,
+        -0.0163126,
+        0.0032625,
+        0.8480481
+      ],
+      "leftRing3": [
+        -0.2578799,
+        -0.0216008,
+        0.0043202,
+        0.9659258
+      ],
+      "leftLittle1": [
+        -0.4125961,
+        0.0408433,
+        -0.0081687,
+        0.9099613
+      ],
+      "leftLittle2": [
+        -0.5268445,
+        0.0558954,
+        -0.0111791,
+        0.8480481
+      ],
+      "leftLittle3": [
+        -0.2566411,
+        0.032855,
+        -0.006571,
+        0.9659258
+      ]
+    },
+    "right": {
+      "rightThumbBase": [
+        -0.0611128,
+        0.0860833,
+        0.1485418,
+        0.9832549
+      ],
+      "rightThumb1": [
+        -0.102417,
+        0.1240699,
+        0.2441284,
+        0.9563048
+      ],
+      "rightThumb2": [
+        -0.0892703,
+        0.1628474,
+        0.2258158,
+        0.9563048
+      ],
+      "rightIndex1": [
+        -0.4068335,
+        0.0787952,
+        -0.015759,
+        0.9099613
+      ],
+      "rightIndex2": [
+        -0.5127642,
+        0.1311462,
+        -0.0262292,
+        0.8480481
+      ],
+      "rightIndex3": [
+        -0.2529184,
+        0.0538835,
+        -0.0107767,
+        0.9659258
+      ],
+      "rightMiddle1": [
+        -0.4109386,
+        0.0545958,
+        -0.0109192,
+        0.9099613
+      ],
+      "rightMiddle2": [
+        -0.528011,
+        0.0440582,
+        -0.0088116,
+        0.8480481
+      ],
+      "rightMiddle3": [
+        -0.2554274,
+        0.0409522,
+        -0.0081904,
+        0.9659258
+      ],
+      "rightRing1": [
+        -0.4142043,
+        0.0197397,
+        -0.0039479,
+        0.9099613
+      ],
+      "rightRing2": [
+        -0.5290718,
+        0.0293764,
+        -0.0058753,
+        0.8480481
+      ],
+      "rightRing3": [
+        -0.2586995,
+        0.0077131,
+        -0.0015426,
+        0.9659258
+      ],
+      "rightLittle1": [
+        -0.4132886,
+        -0.0334406,
+        0.0066881,
+        0.9099613
+      ],
+      "rightLittle2": [
+        -0.5197531,
+        -0.1012951,
+        0.020259,
+        0.8480481
+      ],
+      "rightLittle3": [
+        -0.2585132,
+        -0.0123353,
+        0.0024671,
+        0.9659258
+      ]
+    }
+  },
+  "groups": [
+    "neutral",
+    "bone",
+    "tendon",
+    "shell",
+    "upperPectorals",
+    "pectorals",
+    "anteriorDeltoids",
+    "lateralDeltoids",
+    "posteriorDeltoids",
+    "biceps",
+    "triceps",
+    "brachialis",
+    "forearms",
+    "quadriceps",
+    "glutes",
+    "hipAbductors",
+    "hamstrings",
+    "adductors",
+    "footStabilizers",
+    "gastrocnemius",
+    "soleus",
+    "tibialisAnterior",
+    "abdominals",
+    "obliques",
+    "spinalErectors",
+    "lats",
+    "upperTrapezius",
+    "trapezius",
+    "rhomboids",
+    "serratusAnterior",
+    "rotatorCuff",
+    "hipFlexors"
+  ],
+  "version": 1,
+  "modelID": "simple-trainer-v3",
+  "parts": [
+    {
+      "name": "shell",
+      "group": "shell",
+      "firstIndex": 0,
+      "indexCount": 46314
+    },
+    {
+      "name": "upperPectorals",
+      "group": "upperPectorals",
+      "firstIndex": 46314,
+      "indexCount": 1110
+    },
+    {
+      "name": "pectorals",
+      "group": "pectorals",
+      "firstIndex": 47424,
+      "indexCount": 2010
+    },
+    {
+      "name": "anteriorDeltoids",
+      "group": "anteriorDeltoids",
+      "firstIndex": 49434,
+      "indexCount": 1410
+    },
+    {
+      "name": "lateralDeltoids",
+      "group": "lateralDeltoids",
+      "firstIndex": 50844,
+      "indexCount": 1188
+    },
+    {
+      "name": "posteriorDeltoids",
+      "group": "posteriorDeltoids",
+      "firstIndex": 52032,
+      "indexCount": 828
+    },
+    {
+      "name": "biceps",
+      "group": "biceps",
+      "firstIndex": 52860,
+      "indexCount": 2325
+    },
+    {
+      "name": "triceps",
+      "group": "triceps",
+      "firstIndex": 55185,
+      "indexCount": 2493
+    },
+    {
+      "name": "brachialis",
+      "group": "brachialis",
+      "firstIndex": 57678,
+      "indexCount": 780
+    },
+    {
+      "name": "forearms",
+      "group": "forearms",
+      "firstIndex": 58458,
+      "indexCount": 3390
+    },
+    {
+      "name": "quadriceps",
+      "group": "quadriceps",
+      "firstIndex": 61848,
+      "indexCount": 3318
+    },
+    {
+      "name": "glutes",
+      "group": "glutes",
+      "firstIndex": 65166,
+      "indexCount": 1905
+    },
+    {
+      "name": "hipAbductors",
+      "group": "hipAbductors",
+      "firstIndex": 67071,
+      "indexCount": 1242
+    },
+    {
+      "name": "hamstrings",
+      "group": "hamstrings",
+      "firstIndex": 68313,
+      "indexCount": 2220
+    },
+    {
+      "name": "adductors",
+      "group": "adductors",
+      "firstIndex": 70533,
+      "indexCount": 2112
+    },
+    {
+      "name": "footStabilizers",
+      "group": "footStabilizers",
+      "firstIndex": 72645,
+      "indexCount": 4047
+    },
+    {
+      "name": "gastrocnemius",
+      "group": "gastrocnemius",
+      "firstIndex": 76692,
+      "indexCount": 1764
+    },
+    {
+      "name": "soleus",
+      "group": "soleus",
+      "firstIndex": 78456,
+      "indexCount": 1335
+    },
+    {
+      "name": "tibialisAnterior",
+      "group": "tibialisAnterior",
+      "firstIndex": 79791,
+      "indexCount": 1065
+    },
+    {
+      "name": "abdominals",
+      "group": "abdominals",
+      "firstIndex": 80856,
+      "indexCount": 1692
+    },
+    {
+      "name": "obliques",
+      "group": "obliques",
+      "firstIndex": 82548,
+      "indexCount": 2043
+    },
+    {
+      "name": "spinalErectors",
+      "group": "spinalErectors",
+      "firstIndex": 84591,
+      "indexCount": 1182
+    },
+    {
+      "name": "lats",
+      "group": "lats",
+      "firstIndex": 85773,
+      "indexCount": 2754
+    },
+    {
+      "name": "upperTrapezius",
+      "group": "upperTrapezius",
+      "firstIndex": 88527,
+      "indexCount": 1905
+    },
+    {
+      "name": "trapezius",
+      "group": "trapezius",
+      "firstIndex": 90432,
+      "indexCount": 1425
+    },
+    {
+      "name": "rhomboids",
+      "group": "rhomboids",
+      "firstIndex": 91857,
+      "indexCount": 474
+    },
+    {
+      "name": "serratusAnterior",
+      "group": "serratusAnterior",
+      "firstIndex": 92331,
+      "indexCount": 858
+    },
+    {
+      "name": "rotatorCuff",
+      "group": "rotatorCuff",
+      "firstIndex": 93189,
+      "indexCount": 753
+    },
+    {
+      "name": "hipFlexors",
+      "group": "hipFlexors",
+      "firstIndex": 93942,
+      "indexCount": 969
+    }
+  ],
+  "vertexCount": 22772,
+  "indexCount": 94911,
+  "wristPivots": [
+    "leftHand",
+    "rightHand"
+  ]
+}

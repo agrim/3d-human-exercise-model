@@ -1,0 +1,82 @@
+{
+  "eml": "1.1",
+  "id": "hip-adduction",
+  "title": "Hip Adduction",
+  "instructions": "Begin with the knees apart and pads inside the thighs. Bring the thighs inward and return to the open position.",
+  "start": {
+    "pose": "lower-seat-wide"
+  },
+  "equipment": [
+    {
+      "id": "machine",
+      "kind": "hip-adduction-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "left-pad",
+      "kind": "thigh-pad",
+      "follow": {
+        "joint": "leftShin",
+        "offset": [
+          -0.046,
+          -0.03,
+          0
+        ]
+      }
+    },
+    {
+      "id": "right-pad",
+      "kind": "thigh-pad",
+      "follow": {
+        "joint": "rightShin",
+        "offset": [
+          0.046,
+          -0.03,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [],
+  "phases": [
+    {
+      "id": "close",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-close-hips",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "adductors"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    45,
+    12
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "machine"
+    }
+  ]
+}

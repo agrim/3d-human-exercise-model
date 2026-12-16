@@ -1,0 +1,43 @@
+{
+  "eml": "1.1",
+  "id": "row",
+  "title": "Row",
+  "instructions": "Hinge the torso and hold the bar below the shoulders. Draw it toward the lower ribs with both elbows moving behind the trunk.",
+  "start": {
+    "pose": "upper-barbell-row-start"
+  },
+  "equipment": [
+    {
+      "id": "weight",
+      "kind": "barbell",
+      "position": [-0.00037, 0.43784, 0.3689],
+      "sockets": {"leftGrip": [0.13886, -2e-05, 0.00034], "rightGrip": [-0.13886, 2e-05, -0.00034]}
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [0.066, 0.043, 0.997], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [-0.066, 0.043, 0.997], "rotation": [0, 0, 0]},
+    {"effector": "leftGrip", "target": {"item": "weight", "socket": "leftGrip"}},
+    {"effector": "rightGrip", "target": {"item": "weight", "socket": "rightGrip"}}
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [{"use": "row-to-torso", "amount": 1}],
+      "items": {"weight": {"position": [-0.00037, 0.81559, 0.1789]}}
+    },
+    {
+      "id": "extend",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [],
+      "items": {"weight": {"position": [-0.00037, 0.43784, 0.3689]}}
+    }
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {"primary": ["lats", "trapezius", "rhomboids"], "secondary": ["biceps", "posteriorDeltoids"]},
+  "camera": [140, 9],
+  "parameters": {
+    "phase-seconds": {"default": 1.6, "min": 0.3, "max": 15}
+  }
+}

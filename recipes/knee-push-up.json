@@ -1,0 +1,38 @@
+{
+  "eml": "1.1",
+  "id": "knee-push-up",
+  "title": "Knee Push-Up",
+  "instructions": "Keep both knees and palms supported. Lower the chest between the hands and press up.",
+  "start": {"pose": "upper-kneeling-plank"},
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {"point": [0.20403, 0.02801374411260102, 0.63999]},
+      "rotation": [-73.2, -10.28, 176.92],
+      "pole": [0.15, 0, -1]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {"point": [-0.20404, 0.028010416403102784, 0.64001]},
+      "rotation": [-73.64, 10.29, -177.0],
+      "pole": [-0.15, 0, -1]
+    }
+  ],
+  "supports": [{"body": "bothShin", "surface": "floor"}],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [{"use": "upper-kneeling-push-lower"}]
+    },
+    {"id": "press", "seconds": {"param": "phase-seconds"}, "actions": []}
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {
+    "primary": ["pectorals", "upperPectorals"],
+    "secondary": ["triceps", "anteriorDeltoids", "abdominals", "obliques"]
+  },
+  "camera": [64, 17],
+  "parameters": {"phase-seconds": {"default": 1.6, "min": 0.15, "max": 15}}
+}

@@ -1,0 +1,276 @@
+{
+  "eml": "1.1",
+  "id": "trap-bar-deadlift",
+  "title": "Trap Bar Deadlift",
+  "instructions": "Stand inside the trap bar and grip its side handles. Extend the hips and knees, keeping the frame level.",
+  "start": {
+    "pose": "lower-wide-floor-pull",
+    "root": [
+      0,
+      -0.41501,
+      -0.19
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -48,
+        -18,
+        6
+      ],
+      "bothForearm": [
+        -4,
+        -70,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "trap-bar",
+      "position": [
+        0,
+        0.175,
+        0.115
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0,
+          0.16
+        ]
+      },
+      "pole": [
+        0.13,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0,
+          0.16
+        ]
+      },
+      "pole": [
+        -0.13,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        -8,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "load",
+        "socket": "leftGrip"
+      },
+      "pole": [
+        0.25,
+        -0.1,
+        -1
+      ],
+      "rotation": [
+        12,
+        -88,
+        0
+      ]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "load",
+        "socket": "rightGrip"
+      },
+      "pole": [
+        -0.25,
+        -0.1,
+        -1
+      ],
+      "rotation": [
+        12,
+        88,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "clear-knees",
+      "seconds": 0.83,
+      "actions": [
+        {
+          "use": "lower-stand-from-wide",
+          "amount": 0.5
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.2108,
+          -0.115
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.48333,
+            0.115
+          ],
+          "controlPosition": [
+            0,
+            0.34096,
+            0.115
+          ]
+        }
+      }
+    },
+    {
+      "id": "lockout",
+      "seconds": 0.87,
+      "actions": [
+        {
+          "use": "lower-stand-from-wide",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.008,
+          0.014
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.73376,
+            0.09
+          ],
+          "controlPosition": [
+            0,
+            0.62503,
+            0.1025
+          ]
+        }
+      }
+    },
+    {
+      "id": "pass-knees",
+      "seconds": 0.87,
+      "actions": [
+        {
+          "use": "lower-stand-from-wide",
+          "amount": 0.5
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.2108,
+          -0.115
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.48333,
+            0.115
+          ],
+          "controlPosition": [
+            0,
+            0.62503,
+            0.1025
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 0.83,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0,
+            0.175,
+            0.115
+          ],
+          "controlPosition": [
+            0,
+            0.34096,
+            0.115
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "spinalErectors",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftHeel",
+      "surface": "floor",
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "support",
+      "landmark": "rightHeel",
+      "surface": "floor",
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "hinge",
+      "joint": "bothForearm",
+      "child": "bothHand",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "min": -15,
+      "max": 12,
+      "maxSwing": 12
+    }
+  ]
+}

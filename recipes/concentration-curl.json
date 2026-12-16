@@ -1,0 +1,43 @@
+{
+  "eml": "1.1",
+  "id": "concentration-curl",
+  "title": "Concentration Curl",
+  "instructions": "Brace the left upper arm against the inside of the thigh. Curl the left dumbbell as the right hand supports the other knee.",
+  "start": {
+    "pose": "upper-left-supported-curl-start"
+  },
+  "equipment": [
+    {"id": "bench", "kind": "bench", "position": [0, 0, 0]},
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {"joint": "leftHand", "grip": true, "offset": [0.01, -0.072, 0.05]},
+      "rotation": [-0.31, 3.1, -11.58]
+    }
+  ],
+  "contacts": [
+    {"effector": "leftHeel", "target": "start", "pole": [-0.162, 0.574, 0.802], "rotation": [0, 0, 0]},
+    {"effector": "rightHeel", "target": "start", "pole": [0.162, 0.574, 0.802], "rotation": [0, 0, 0]}
+  ],
+  "supports": [{"body": "pelvis", "surface": "bench"}],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": {"param": "phase-seconds"},
+      "actions": [{"use": "upper-left-supported-curl", "amount": 1}],
+      "detail": {"joints": {
+          "rightForearm": [-109.48, -5.85, -9.71],
+          "rightUpperArm": [25.18, 28.61, -2.61],
+          "rightHand": [0, 0, 0]
+        }}
+    },
+    {"id": "extend", "seconds": {"param": "phase-seconds"}, "actions": []}
+  ],
+  "repeat": {"mode": "loop", "count": 1},
+  "muscles": {"primary": ["biceps"], "secondary": ["forearms"]},
+  "camera": [32, 9],
+  "sideFocus": {"groups": ["biceps", "forearms"], "intervals": [{"start": 0, "end": 1, "side": "left"}]},
+  "parameters": {
+    "phase-seconds": {"default": 1.6, "min": 0.31, "max": 15}
+  }
+}
