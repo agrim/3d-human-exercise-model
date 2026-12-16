@@ -41,6 +41,17 @@ def stage_eml():
                             ("exercises", "*.json"), ("examples", "*.json"), ("compat/1.0/library", "*.json")]:
         for path in sorted((source / folder).glob(pattern)):
             expected[path.relative_to(source)] = path
+    # The extended catalog shares the same v1.1 runtime as the original 108.
+    # Keep personal recipes isolated and fail before staging on any ID collision.
+    for family in ("movekit", "studio"):
+        for path in sorted((source / "integrations" / family / "recipes").glob("*.json")):
+            target = Path("exercises") / path.name
+            if target in expected or json.loads(path.read_text())["id"] != path.stem:
+                raise SystemExit(f"error: Invalid or duplicate EML catalog identity: {path}")
+            expected[target] = path
+    crosswalk = source / "integrations/movekit/crosswalk.json"
+    if crosswalk.exists():
+        expected[Path("crosswalk.json")] = crosswalk
     for name in ["interface.json", "LICENSE"]:
         expected[Path(name)] = source / name
     anatomy = source / "anatomy"

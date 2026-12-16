@@ -58,6 +58,7 @@ struct CatalogSheet: View {
   func matches(_ entry: RecipeEntry) -> Bool {
     let h = entry.header
     return query.isEmpty || h.title.localizedCaseInsensitiveContains(query)
+      || (!entry.custom && library.moveKitIDs[h.id] == query)
       || h.id.localizedCaseInsensitiveContains(query)
       || (h.muscles.primary + h.muscles.secondary).contains {
         muscleName($0).localizedCaseInsensitiveContains(query)
@@ -79,6 +80,9 @@ struct CatalogSheet: View {
             HStack {
               VStack(alignment: .leading, spacing: 3) {
                 Text(entry.header.title)
+                if !entry.custom, let source = library.moveKitIDs[entry.header.id] {
+                  Text("MoveKit #\(source)").font(.caption).foregroundStyle(.secondary)
+                }
                 Text(entry.header.muscles.primary.map(muscleName).joined(separator: ", "))
                   .font(.caption).foregroundStyle(.secondary)
               }
@@ -200,6 +204,7 @@ private struct ModelCredits: View {
   var body: some View {
     ScrollView {
       VStack(alignment: .leading, spacing: 14) {
+        Text("Exercise data by [MoveKit](https://movekit.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names and IDs were adapted for independent EML demonstrations.")
         ForEach(Array(notice.components(separatedBy: "\n\n").enumerated()), id: \.offset) {
           _, paragraph in
           if paragraph.hasPrefix("# ") {

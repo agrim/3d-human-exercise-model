@@ -30,6 +30,11 @@ enum StudioError: LocalizedError {
 
 @Observable @MainActor
 final class RecipeLibrary {
+  private struct MoveKitLinks: Decodable {
+    struct Entry: Decodable { let id, recipe: String }
+    let entries: [Entry]
+  }
+  private(set) var moveKitIDs: [String: String] = [:]
   private(set) var catalog: [RecipeEntry] = []
   private(set) var saved: [RecipeEntry] = []
   private(set) var authoredDrafts: [String: EMLDraft] = [:]
@@ -59,6 +64,15 @@ final class RecipeLibrary {
     guard !busy, player == nil else { return }
     do {
       catalog = try Self.entries(in: root.appending(path: "exercises"), custom: false)
+      let links = root.appending(path: "crosswalk.json")
+      if FileManager.default.fileExists(atPath: links.path) {
+        let map = try JSONDecoder().decode(MoveKitLinks.self, from: Data(contentsOf: links))
+        moveKitIDs = [:]
+        for entry in map.entries {
+          let key = URL(filePath: entry.recipe).deletingPathExtension().lastPathComponent
+          moveKitIDs[key] = entry.id
+        }
+      }
       guard !catalog.isEmpty else {
         throw StudioError.message("The EML catalog is missing from this build.")
       }
