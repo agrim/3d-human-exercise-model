@@ -1,0 +1,142 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        -79,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "row-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "left",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            5,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -82,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return-left",
+      "seconds": 1.2,
+      "actions": []
+    },
+    {
+      "id": "right",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            5,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -82,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return-right",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids",
+      "trapezius"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "biceps"
+    ]
+  },
+  "instructions": "Brace the torso. Pull the handles toward the ribs, then reach forward under control.",
+  "id": "mk-hammer-strength-iso-lateral-row",
+  "title": "Hammer Strength Iso-Lateral Row"
+}

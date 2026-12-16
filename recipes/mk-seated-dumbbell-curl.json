@@ -1,0 +1,110 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        1,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -6,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -125,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "instructions": "Keep the elbows close to the ribs. Curl the handles toward the shoulders, then extend the elbows under control.",
+  "id": "mk-seated-dumbbell-curl",
+  "title": "Seated Dumbbell Curl"
+}

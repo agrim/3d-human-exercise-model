@@ -1,0 +1,184 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-neutral-high-incline-bench-press",
+  "title": "Dumbbell Neutral High Incline Bench Press",
+  "instructions": "Stabilize the shoulders against the support. Press from chest level and lower along the same path.",
+  "start": {
+    "pose": "upper-incline-dumbbell-press-start"
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "incline-bench",
+      "position": [
+        0,
+        0,
+        -0.0803
+      ]
+    },
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      }
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        -0.084,
+        0.741,
+        0.667
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0.084,
+        0.741,
+        0.667
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "bench"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-incline-dumbbell-press-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "upper-incline-dumbbell-press",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out"
+    },
+    {
+      "id": "lower-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-incline-dumbbell-press-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "rightThigh",
+      "offset": [
+        0.0003,
+        -0.2926,
+        -0.0521
+      ],
+      "surface": {
+        "item": "bench",
+        "part": 0
+      },
+      "min": -0.005,
+      "max": 0.009,
+      "edgeTolerance": 0.004
+    },
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [
+        0.0669,
+        0.1412,
+        -0.0827
+      ],
+      "surface": {
+        "item": "bench",
+        "part": 1
+      },
+      "min": -0.005,
+      "max": 0.014,
+      "edgeTolerance": 0.004
+    }
+  ]
+}

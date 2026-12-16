@@ -1,0 +1,205 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -12,
+        0,
+        7
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "load",
+      "seconds": 0.51,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -9.804999999999998,
+            0,
+            6
+          ],
+          "bothShin": [
+            13.504999999999997,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -3.6999999999999993,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            22,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -18,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            5.179999999999999,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.012000000000000004,
+          0
+        ]
+      }
+    },
+    {
+      "id": "take-off",
+      "seconds": 0.44,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -6,
+            0,
+            26
+          ],
+          "bothShin": [
+            15,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -3,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            0,
+            0,
+            148
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0.0,
+          0.089,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "spread",
+      "seconds": 0.31,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -9,
+            0,
+            19
+          ],
+          "bothShin": [
+            16,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -6,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -8,
+            0,
+            144
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.041,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 0.59,
+      "actions": [],
+      "detail": {
+        "root": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "glutes",
+      "gastrocnemius",
+      "soleus",
+      "abdominals",
+      "obliques",
+      "adductors"
+    ]
+  },
+  "instructions": "Jump the feet apart as the hands rise overhead. Bring the feet together and sweep the hands down.",
+  "id": "mk-jumping-jack",
+  "title": "Jumping Jack"
+}

@@ -1,0 +1,597 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-goblet-forward-lunge",
+  "title": "Dumbbell Goblet Forward Lunge",
+  "instructions": "Keep the load at chest height. Step the left foot forward, lower both knees in the split stance, then push off the front foot and return to standing.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.26,
+      "toeOut": 4
+    },
+    "joints": {
+      "leftForearm": [
+        -78.82,
+        49.03,
+        80.45
+      ],
+      "rightForearm": [
+        -78.82,
+        -49.03,
+        -80.45
+      ],
+      "leftUpperArm": [
+        17.31,
+        -55.64,
+        -4.58
+      ],
+      "rightUpperArm": [
+        17.31,
+        55.64,
+        4.58
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.125,
+          0.17
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0.003,
+          0.1
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0.003,
+          0.1
+        ]
+      },
+      "pole": [
+        -0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        -5,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bell",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bell",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "set",
+      "seconds": 0.13,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "step-out",
+      "seconds": 0.45,
+      "actions": [
+        {
+          "use": "lower-forward-flight",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.087,
+              0.28
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plant",
+      "seconds": 0.37,
+      "actions": [
+        {
+          "use": "lower-forward-plant",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.46
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 0.85,
+      "actions": [
+        {
+          "use": "lower-forward-depth",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.46
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "lower-forward-plant",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.46
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "recover",
+      "seconds": 0.53,
+      "actions": [
+        {
+          "use": "lower-forward-flight",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.087,
+              0.28
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 0.4,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bell",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bell",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ]
+}

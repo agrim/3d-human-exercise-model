@@ -1,0 +1,176 @@
+{
+  "eml": "1.1",
+  "id": "mk-kettlebell-floor-press",
+  "title": "Double Kettlebell Floor Press",
+  "instructions": "Stabilize the shoulders against the support. Press from chest level and lower along the same path.",
+  "start": {
+    "pose": "upper-floor-supine-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        -5.78,
+        -0.72,
+        19.29
+      ],
+      "bothForearm": [
+        -71.81,
+        2.05,
+        83.75
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -50,
+        0,
+        0
+      ],
+      "bothShin": [
+        95,
+        0,
+        0
+      ],
+      "bothFoot": [
+        45,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        0,
+        3,
+        -11.5
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        0,
+        -3,
+        11.5
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": {
+        "point": [
+          0.17,
+          0.004,
+          0.48
+        ]
+      },
+      "pole": [
+        0.08,
+        1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": {
+        "point": [
+          -0.17,
+          0.004,
+          0.48
+        ]
+      },
+      "pole": [
+        -0.08,
+        1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "horizontal-press",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -80.88,
+            4.77,
+            -31.59
+          ],
+          "bothForearm": [
+            -51.41,
+            -72.4,
+            68.92
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals",
+      "triceps"
+    ],
+    "secondary": [
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ]
+}

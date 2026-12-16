@@ -1,0 +1,112 @@
+{
+  "eml": "1.1",
+  "id": "mk-belt-squat",
+  "title": "Belt Squat",
+  "instructions": "Bend the hips and knees together. Drive back up through the full foot.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "belt-pad",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        0.02,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 1
+        },
+        {
+          "use": "lower-counterbalance",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "cable"
+    }
+  ]
+}

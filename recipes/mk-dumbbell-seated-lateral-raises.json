@@ -1,0 +1,120 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        0,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -9,
+            0,
+            77
+          ],
+          "bothForearm": [
+            -13,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    24,
+    9
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  "instructions": "Lift to the side in an arc with a soft elbow. Lower the weight along the same arc.",
+  "id": "mk-dumbbell-seated-lateral-raises",
+  "title": "Dumbbell Seated Lateral Raises"
+}

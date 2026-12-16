@@ -1,0 +1,127 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-chest-support",
+    "joints": {
+      "bothUpperArm": [
+        -62,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "row-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "abdominal-pad",
+      "position": [
+        0,
+        1,
+        0.37
+      ],
+      "rotation": [
+        -41,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-3",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            12,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -86,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids",
+      "trapezius"
+    ],
+    "secondary": [
+      "biceps",
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "Brace the torso. Pull the handles toward the ribs, then reach forward under control.",
+  "id": "mk-chest-supported-t-bar-row",
+  "title": "Chest-Supported T-Bar Row"
+}

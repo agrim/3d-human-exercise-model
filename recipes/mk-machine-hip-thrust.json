@@ -1,0 +1,175 @@
+{
+  "eml": "1.1",
+  "id": "mk-machine-hip-thrust",
+  "title": "Machine Hip Thrust",
+  "instructions": "Press through the supporting heel and lift the hips until the trunk aligns with the thighs. Lower in control.",
+  "start": {
+    "pose": "lower-thrust",
+    "root": [
+      0,
+      -0.675,
+      0.017
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -6,
+        0,
+        29
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.555
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "belt-pad",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          0,
+          0.126
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "secure-rope-anchor",
+      "position": [
+        -0.32,
+        0.038,
+        0.07
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0.32,
+        0.038,
+        0.07
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.143,
+          0.003,
+          0.555
+        ]
+      },
+      "pole": [
+        0.1,
+        1,
+        0.25
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.143,
+          0.003,
+          0.555
+        ]
+      },
+      "pole": [
+        -0.1,
+        1,
+        0.25
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-thrust-raise",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.397,
+          0.162
+        ]
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    55,
+    15
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "link"
+    },
+    {
+      "from": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "link"
+    }
+  ]
+}

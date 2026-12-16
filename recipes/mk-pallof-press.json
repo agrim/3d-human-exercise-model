@@ -1,0 +1,192 @@
+{
+  "eml": "1.1",
+  "id": "mk-pallof-press",
+  "title": "Pallof Press",
+  "instructions": "Stand side-on to the band. Reach both hands straight ahead without turning, then draw them back.",
+  "start": {
+    "pose": "upper-standing-grip-both",
+    "root": [
+      0,
+      -0.04,
+      -0.0128
+    ],
+    "joints": {
+      "bothUpperArm": [
+        32.26,
+        -56.03,
+        -14.75
+      ],
+      "bothForearm": [
+        -106.31,
+        23.33,
+        34.43
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -15.45,
+        2.1,
+        9.28
+      ],
+      "bothShin": [
+        31.48,
+        0.11,
+        -1.56
+      ],
+      "bothFoot": [
+        -15.62,
+        -3.83,
+        -6.96
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "secure-band-anchor",
+      "position": [
+        0.98,
+        0,
+        0.12
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.22,
+          0
+        ]
+      }
+    },
+    {
+      "id": "grip",
+      "kind": "cable-handle",
+      "position": [
+        0,
+        1.23313,
+        0.1472
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.027,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.027,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.066,
+        0.03,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.066,
+        0.03,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "kind": "band",
+      "from": {
+        "item": "station",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "grip",
+        "socket": "center"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-anti-rotation-press",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "grip": {
+          "position": [
+            0,
+            1.23313,
+            0.4972
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.6,
+      "actions": [],
+      "items": {
+        "grip": {
+          "position": [
+            0,
+            1.23313,
+            0.1472
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    63,
+    17
+  ]
+}

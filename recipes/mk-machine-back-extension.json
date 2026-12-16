@@ -1,0 +1,122 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        -45,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -103,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "spine": [
+        28,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "upright-bench",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "abdominal-pad",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.1,
+          -0.12
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-3",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -8,
+            0,
+            0
+          ],
+          "chest": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "spinalErectors"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "instructions": "Keep the pelvis against the seat. Move the torso against the pad and return under control.",
+  "id": "mk-machine-back-extension",
+  "title": "Machine Back Extension"
+}

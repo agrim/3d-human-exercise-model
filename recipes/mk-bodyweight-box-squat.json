@@ -1,0 +1,110 @@
+{
+  "eml": "1.1",
+  "id": "mk-bodyweight-box-squat",
+  "title": "Bodyweight Box Squat",
+  "instructions": "Reach the hips back toward the box, pause on contact and stand.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.43
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 1
+        },
+        {
+          "use": "lower-counterbalance",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "pause",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 1
+        },
+        {
+          "use": "lower-counterbalance",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

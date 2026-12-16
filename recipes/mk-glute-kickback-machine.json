@@ -1,0 +1,116 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -62,
+        0,
+        11
+      ],
+      "bothForearm": [
+        -33,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "spine": [
+        12,
+        0,
+        0
+      ],
+      "leftThigh": [
+        -22,
+        0,
+        4
+      ],
+      "leftShin": [
+        36,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "abdominal-pad",
+      "follow": {
+        "joint": "leftThigh",
+        "offset": [
+          0,
+          -0.17,
+          -0.06
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "rack",
+      "position": [
+        0,
+        0,
+        0.65
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "drive",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            25,
+            0,
+            7
+          ],
+          "leftShin": [
+            23,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "instructions": "Stand on one leg and move the other thigh against the pad. Return without turning the hips.",
+  "id": "mk-glute-kickback-machine",
+  "title": "Glute Kickback Machine"
+}

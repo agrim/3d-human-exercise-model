@@ -1,0 +1,87 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -164,
+        0,
+        8
+      ],
+      "bothForearm": [
+        -9,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lengthen",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -12,
+            0,
+            0
+          ],
+          "chest": [
+            -15,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2.4,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -12,
+            0,
+            0
+          ],
+          "chest": [
+            -15,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "instructions": "Reach both arms overhead. Let the chest open gradually, hold the stretch and return slowly.",
+  "id": "mk-abdominals-stretch-variation-one",
+  "title": "Abdominals Stretch Variation One"
+}

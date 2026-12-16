@@ -1,0 +1,118 @@
+{
+  "eml": "1.1",
+  "id": "mk-towel-hang",
+  "title": "Towel Hang",
+  "instructions": "Grip the towels at the bar and hang still with straight elbows.",
+  "start": {
+    "pose": "upper-overhand-hang-start",
+    "root": [
+      0,
+      0.164,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [
+        0,
+        2.11605,
+        0.15
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.31,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.31,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "rolled-towel",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "rolled-towel",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "forearms",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ]
+}

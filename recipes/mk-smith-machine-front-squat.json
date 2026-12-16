@@ -1,0 +1,112 @@
+{
+  "eml": "1.1",
+  "id": "mk-smith-machine-front-squat",
+  "title": "Smith Machine Front Squat",
+  "instructions": "Hold the guided bar across the front of the shoulders. Descend with both feet planted and stand.",
+  "start": {
+    "pose": "lower-front-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.275,
+          0.099
+        ]
+      }
+    },
+    {
+      "id": "rack",
+      "kind": "smith-machine",
+      "position": [
+        0,
+        0,
+        -0.48
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-upright",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

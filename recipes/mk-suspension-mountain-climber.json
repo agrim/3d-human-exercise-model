@@ -1,0 +1,598 @@
+{
+  "eml": "1.1",
+  "id": "mk-suspension-mountain-climber",
+  "title": "Suspension Mountain Climber",
+  "instructions": "With the feet suspended, drive the knees forward one at a time.",
+  "start": {
+    "pose": "high-plank",
+    "joints": {
+      "bothToe": [
+        -63,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.003,
+          -0.66
+        ]
+      },
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.109,
+          0.003,
+          -0.66
+        ]
+      },
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "set",
+      "seconds": 0.13,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advance-left",
+      "seconds": 0.45,
+      "actions": [
+        {
+          "use": "lower-climber-left",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.15,
+              0.15,
+              -0.047
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.275,
+          -0.02
+        ],
+        "joints": {
+          "pelvis": [
+            100,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "replace-left",
+      "seconds": 0.45,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advance-right",
+      "seconds": 0.45,
+      "actions": [
+        {
+          "use": "lower-climber-right",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.15,
+              0.15,
+              -0.047
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.275,
+          -0.02
+        ],
+        "joints": {
+          "pelvis": [
+            100,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "replace-right",
+      "seconds": 0.45,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.66
+            ]
+          },
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques",
+      "hipFlexors"
+    ],
+    "secondary": [
+      "anteriorDeltoids",
+      "lateralDeltoids",
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ]
+  },
+  "camera": [
+    62,
+    14
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
+}

@@ -1,0 +1,1125 @@
+{
+  "eml": "1.1",
+  "id": "mk-suspension-burpee",
+  "title": "Suspension Burpee",
+  "instructions": "Keep one foot in the strap. Fold to plant the hands, extend into a plank and return to standing.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.24,
+      "toeOut": 3
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0.003,
+          0.1
+        ]
+      }
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0.003,
+          0.1
+        ]
+      }
+    },
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.24,
+          0.86,
+          0.13
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.24,
+          0.86,
+          0.13
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "set",
+      "seconds": 0.13,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.24,
+              0.86,
+              0.13
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.24,
+              0.86,
+              0.13
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fold",
+      "seconds": 0.5,
+      "actions": [
+        {
+          "use": "lower-burpee-crouch",
+          "amount": 0.52
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.212,
+              0.555,
+              0.405
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.212,
+              0.555,
+              0.405
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            -27.04,
+            0,
+            0
+          ],
+          "bothToe": [
+            -6,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "plant-palms",
+      "seconds": 0.45,
+      "actions": [
+        {
+          "use": "lower-burpee-crouch",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            -44.0,
+            0,
+            0
+          ],
+          "bothToe": [
+            -14,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "float-back",
+      "seconds": 0.405,
+      "actions": [
+        {
+          "use": "lower-burpee-crouch",
+          "amount": 0.5
+        },
+        {
+          "use": "lower-burpee-plank",
+          "amount": 0.5
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.125,
+              0.14,
+              -0.27
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.125,
+              0.14,
+              -0.27
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.24,
+          -0.15
+        ],
+        "joints": {
+          "pelvis": [
+            100,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -56.0,
+            0,
+            0
+          ],
+          "bothToe": [
+            -40,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "land-back",
+      "seconds": 0.405,
+      "actions": [
+        {
+          "use": "lower-burpee-plank",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.858
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.858
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothToe": [
+            -68,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower-chest",
+      "seconds": 0.65,
+      "actions": [
+        {
+          "use": "lower-burpee-plank",
+          "amount": 1
+        },
+        {
+          "use": "burpee-planted-lower",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.858
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.858
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.67659,
+          -0.05263
+        ],
+        "joints": {
+          "bothFoot": [
+            -17.2,
+            0,
+            0
+          ],
+          "bothToe": [
+            -68,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "press-up",
+      "seconds": 0.65,
+      "actions": [
+        {
+          "use": "lower-burpee-plank",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.003,
+              -0.858
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.003,
+              -0.858
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothToe": [
+            -68,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "float-forward",
+      "seconds": 0.455,
+      "actions": [
+        {
+          "use": "lower-burpee-crouch",
+          "amount": 0.5
+        },
+        {
+          "use": "lower-burpee-plank",
+          "amount": 0.5
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.125,
+              0.14,
+              -0.27
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.125,
+              0.14,
+              -0.27
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.24,
+          -0.15
+        ],
+        "joints": {
+          "pelvis": [
+            100,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -56.0,
+            0,
+            0
+          ],
+          "bothToe": [
+            -40,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "land-forward",
+      "seconds": 0.455,
+      "actions": [
+        {
+          "use": "lower-burpee-crouch",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "engage": "reach"
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.55
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            -44.0,
+            0,
+            0
+          ],
+          "bothToe": [
+            -14,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "unfold",
+      "seconds": 0.715,
+      "actions": [
+        {
+          "use": "lower-burpee-crouch",
+          "amount": 0.52
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.212,
+              0.555,
+              0.405
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.212,
+              0.555,
+              0.405
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            -27.04,
+            0,
+            0
+          ],
+          "bothToe": [
+            -6,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 0.715,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          }
+        },
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.24,
+              0.86,
+              0.13
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.24,
+              0.86,
+              0.13
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "hamstrings",
+      "pectorals",
+      "upperPectorals",
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "anteriorDeltoids",
+      "triceps"
+    ]
+  },
+  "camera": [
+    62,
+    14
+  ],
+  "definitions": {
+    "motions": {
+      "burpee-planted-lower": {
+        "root": [
+          0,
+          -0.16412,
+          0.0354
+        ],
+        "joints": {
+          "pelvis": [
+            12.200000000000003,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            47,
+            0,
+            0
+          ],
+          "bothForearm": [
+            -76,
+            0,
+            0
+          ],
+          "neck": [
+            -7,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
+}

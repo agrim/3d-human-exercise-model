@@ -1,0 +1,134 @@
+{
+  "eml": "1.1",
+  "id": "mk-dip-bar-knee-raise",
+  "title": "Dip-Bar Knee Raise",
+  "instructions": "Support yourself on the bars. Raise both legs in front, pause, then lower.",
+  "start": {
+    "pose": "upper-assisted-dip-support-grip-both",
+    "joints": {
+      "leftUpperArm": [
+        5.81,
+        0.9,
+        3.23
+      ],
+      "leftForearm": [
+        -4.39,
+        -0.7,
+        0.01
+      ],
+      "leftHand": [
+        -89.93,
+        -67.43,
+        104.17
+      ],
+      "rightUpperArm": [
+        5.68,
+        -0.87,
+        -3.29
+      ],
+      "rightForearm": [
+        -4.27,
+        0.67,
+        -0.03
+      ],
+      "rightHand": [
+        -92.31,
+        67.38,
+        -106.2
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "parallel-bars",
+      "position": [
+        0,
+        0,
+        0.02
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.13,
+          0
+        ],
+        "leftGrip": [
+          0.25,
+          1.11113,
+          0
+        ],
+        "rightGrip": [
+          -0.25,
+          1.11113,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "station",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "station",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -93,
+            0,
+            3
+          ],
+          "bothShin": [
+            92,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "triceps",
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ]
+}

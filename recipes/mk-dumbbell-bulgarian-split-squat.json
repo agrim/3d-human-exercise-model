@@ -1,0 +1,170 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-bulgarian-split-squat",
+  "title": "Dumbbell Bulgarian Split Squat",
+  "instructions": "Let the weights hang beside the hips. Place the right foot on the bench behind you, keep the left foot planted in front, and lower the rear knee before standing.",
+  "start": {
+    "pose": "split-stance",
+    "root": [
+      0,
+      -0.14,
+      0
+    ],
+    "joints": {
+      "rightToe": [
+        -60,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        0,
+        0,
+        9
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        -0.13,
+        0,
+        -0.4
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.003,
+          0.29
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.13,
+          0.444,
+          -0.38
+        ]
+      },
+      "rotation": [
+        60,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-split-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    -74,
+    11
+  ],
+  "supports": [
+    {
+      "body": "rightFoot",
+      "surface": "bench"
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "rightBall",
+      "surface": {
+        "item": "bench",
+        "part": 0
+      },
+      "min": 0,
+      "max": 0.005
+    },
+    {
+      "kind": "support",
+      "landmark": "leftHeel",
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.006
+    }
+  ]
+}

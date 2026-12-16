@@ -1,0 +1,113 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-forearm-support"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "glide-back",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -106,
+            -27,
+            6
+          ]
+        },
+        "root": [
+          0,
+          -0.635,
+          0.016
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Brace on both forearms and glide the torso backward. Pull the shoulders forward over the elbows.",
+  "id": "mk-suspension-body-saw",
+  "title": "Suspension Body Saw"
+}

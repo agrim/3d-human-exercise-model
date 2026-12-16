@@ -1,0 +1,102 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "high-plank",
+    "joints": {
+      "leftThigh": [
+        -108,
+        0,
+        9
+      ],
+      "leftShin": [
+        126,
+        0,
+        0
+      ],
+      "leftFoot": [
+        -27,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.31,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -113,
+            0,
+            21
+          ],
+          "leftShin": [
+            129,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -24,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.5,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -113,
+            0,
+            21
+          ],
+          "leftShin": [
+            129,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -24,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "hamstrings"
+    ],
+    "secondary": []
+  },
+  "instructions": "Bring one foot outside the hand in a long lunge. Settle into the front hip and hold.",
+  "id": "mk-spiderman-stretch",
+  "title": "Spiderman Stretch"
+}

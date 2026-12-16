@@ -1,0 +1,156 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-hip-hinge",
+    "joints": {
+      "bothUpperArm": [
+        -58,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -103,
+        0,
+        19
+      ],
+      "bothShin": [
+        81,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -35,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull-left",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            7,
+            0,
+            8
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "set-left",
+      "seconds": 1.2,
+      "actions": []
+    },
+    {
+      "id": "pull-right",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            7,
+            0,
+            -8
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "set-right",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps"
+    ]
+  },
+  "instructions": "Keep the torso inclined. Draw the elbows back and then reach down without turning the trunk.",
+  "id": "mk-kettlebell-gorilla-row",
+  "title": "Kettlebell Gorilla Row"
+}

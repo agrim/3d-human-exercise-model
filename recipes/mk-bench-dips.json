@@ -1,0 +1,132 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -12,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        6,
+        0,
+        7
+      ],
+      "bothForearm": [
+        -11,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -67,
+        0,
+        7
+      ],
+      "bothShin": [
+        57,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.16,
+      0.29
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.07
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "dip",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            45,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -87,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -79,
+            0,
+            7
+          ],
+          "bothShin": [
+            75,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.37,
+          0.31
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "instructions": "Place the palms on the bench behind the hips. Bend the elbows and press back up.",
+  "id": "mk-bench-dips",
+  "title": "Bench Dips"
+}

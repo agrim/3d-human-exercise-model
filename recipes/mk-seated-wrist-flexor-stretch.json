@@ -1,0 +1,101 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "leftUpperArm": [
+        -90,
+        0,
+        0
+      ],
+      "leftForearm": [
+        -5,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        -55,
+        0,
+        -32
+      ],
+      "rightForearm": [
+        -68,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "stretch",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftHand": [
+            56,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2.4,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftHand": [
+            56,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "instructions": "Reach one arm forward with a long elbow. Ease the wrist into extension and pause before switching sides.",
+  "id": "mk-seated-wrist-flexor-stretch",
+  "title": "Seated Wrist Flexor Stretch"
+}

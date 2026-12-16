@@ -1,0 +1,184 @@
+{
+  "eml": "1.1",
+  "id": "mk-smith-machine-close-grip-bench-press",
+  "title": "Smith Machine Close Grip Bench Press",
+  "instructions": "Hold one bar with a narrower grip. Extend the elbows while keeping the hands on their assigned grip points.",
+  "start": {
+    "pose": "upper-flat-bench-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        39.96,
+        -51.49,
+        27.75
+      ],
+      "bothForearm": [
+        -77.59,
+        43.73,
+        81.34
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "rack",
+      "kind": "smith-machine",
+      "position": [
+        0,
+        0,
+        -0.4
+      ]
+    },
+    {
+      "id": "weight",
+      "kind": "barbell",
+      "position": [
+        -0.00037,
+        0.68533,
+        -0.37288
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.15886,
+          2e-05,
+          -0.00034
+        ],
+        "rightGrip": [
+          -0.15886,
+          -2e-05,
+          0.00034
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        -0.088,
+        0.749,
+        0.657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0.088,
+        0.749,
+        0.657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "weight",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "weight",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "bench"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "horizontal-press",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            96.9,
+            -170.74,
+            -84.03
+          ],
+          "bothForearm": [
+            -27.3,
+            -81.09,
+            45.36
+          ]
+        }
+      },
+      "items": {
+        "weight": {
+          "position": [
+            -0.00037,
+            1.13834,
+            -0.49288
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": [],
+      "items": {
+        "weight": {
+          "position": [
+            -0.00037,
+            0.68533,
+            -0.37288
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "triceps",
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ]
+}

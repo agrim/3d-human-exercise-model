@@ -1,0 +1,120 @@
+{
+  "eml": "1.1",
+  "id": "mk-parralel-bar-dips",
+  "title": "Parallel Bar Dips",
+  "instructions": "Hold the rails at your sides, lower by bending the elbows and press to the top.",
+  "start": {
+    "pose": "upper-assisted-dip-support-grip-both",
+    "joints": {
+      "leftUpperArm": [
+        5.81,
+        0.9,
+        3.23
+      ],
+      "leftForearm": [
+        -4.39,
+        -0.7,
+        0.01
+      ],
+      "leftHand": [
+        -89.93,
+        -67.43,
+        104.17
+      ],
+      "rightUpperArm": [
+        5.68,
+        -0.87,
+        -3.29
+      ],
+      "rightForearm": [
+        -4.27,
+        0.67,
+        -0.03
+      ],
+      "rightHand": [
+        -92.31,
+        67.38,
+        -106.2
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "parallel-bars",
+      "position": [
+        0,
+        0,
+        0.02
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.13,
+          0
+        ],
+        "leftGrip": [
+          0.25,
+          1.11113,
+          0
+        ],
+        "rightGrip": [
+          -0.25,
+          1.11113,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "station",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "station",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-dip",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "triceps",
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ]
+}

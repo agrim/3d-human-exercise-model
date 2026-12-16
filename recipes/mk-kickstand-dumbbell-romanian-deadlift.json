@@ -1,0 +1,121 @@
+{
+  "eml": "1.1",
+  "id": "mk-kickstand-dumbbell-romanian-deadlift",
+  "title": "Kickstand Dumbbell Romanian Deadlift",
+  "instructions": "Keep the knees soft. Push the hips back and tip the trunk forward, then extend the hips to stand.",
+  "start": {
+    "pose": "lower-farm",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.24,
+      "toeOut": 6
+    },
+    "joints": {
+      "bothUpperArm": [
+        -5,
+        0,
+        9
+      ],
+      "rightThigh": [
+        -10,
+        0,
+        0
+      ],
+      "rightShin": [
+        37,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "hip-hinge",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "abdominals",
+      "obliques",
+      "forearms"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ]
+}

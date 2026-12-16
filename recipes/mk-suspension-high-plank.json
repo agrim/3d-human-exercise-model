@@ -1,0 +1,177 @@
+{
+  "eml": "1.1",
+  "id": "mk-suspension-high-plank",
+  "title": "Suspension High Plank",
+  "instructions": "Keep the hands under the shoulders and hold the trunk steady with the feet suspended.",
+  "start": {
+    "pose": "high-plank"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    54,
+    14
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
+}

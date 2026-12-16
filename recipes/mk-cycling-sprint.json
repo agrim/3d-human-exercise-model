@@ -1,0 +1,774 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -62,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -29,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "spine": [
+        12,
+        0,
+        0
+      ],
+      "pelvis": [
+        21,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0.108,
+      -0.15
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "pedal-cycle",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "pedal",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          -0.06,
+          0.085
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "pedal",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          -0.06,
+          0.085
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "engage",
+      "seconds": 0.12,
+      "actions": []
+    },
+    {
+      "id": "pedal-1",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.4925,
+              0.2183
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.3015,
+              0.0217
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-2",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.397,
+              0.259
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.397,
+              -0.019
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-3",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.3015,
+              0.2183
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.4925,
+              0.0217
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-4",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.262,
+              0.12
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.532,
+              0.12
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-5",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.3015,
+              0.0217
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.4925,
+              0.2183
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-6",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.397,
+              -0.019
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.397,
+              0.259
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-7",
+      "seconds": 0.14,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "leftForearm": [
+            -29,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -62,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -29,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.4925,
+              0.0217
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.3015,
+              0.2183
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "pedal-8",
+      "seconds": 0.14,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.532,
+              0.12
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.262,
+              0.12
+            ]
+          },
+          "rotation": [
+            6,
+            0,
+            0
+          ],
+          "pole": [
+            -0.065,
+            0.66,
+            1
+          ],
+          "engage": "reach"
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    64,
+    9
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings",
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0.532,
+          0.12
+        ]
+      },
+      "rotation": [
+        6,
+        0,
+        0
+      ],
+      "pole": [
+        0.065,
+        0.66,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0.262,
+          0.12
+        ]
+      },
+      "rotation": [
+        6,
+        0,
+        0
+      ],
+      "pole": [
+        -0.065,
+        0.66,
+        1
+      ]
+    }
+  ],
+  "instructions": "Rise slightly out of the saddle. Alternate pressure between the pedals through one complete turn. Keep the hips level.",
+  "id": "mk-cycling-sprint",
+  "title": "Cycling Sprint"
+}

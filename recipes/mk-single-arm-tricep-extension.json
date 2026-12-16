@@ -1,0 +1,91 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftUpperArm": [
+        -163,
+        0,
+        8
+      ],
+      "leftForearm": [
+        -108,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -163,
+            0,
+            8
+          ],
+          "leftForearm": [
+            -10,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "instructions": "Hold the upper arms steady. Bend at the elbows and straighten them against the load.",
+  "id": "mk-single-arm-tricep-extension",
+  "title": "Single-Arm Tricep Extension"
+}

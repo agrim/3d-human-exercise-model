@@ -1,0 +1,50 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "weight-plate",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "instructions": "Hold the rim of the plate at one side and keep the trunk vertical.",
+  "id": "mk-plate-pinch",
+  "title": "One-Hand Plate Hold"
+}

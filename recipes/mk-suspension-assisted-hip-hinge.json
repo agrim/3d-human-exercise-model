@@ -1,0 +1,182 @@
+{
+  "eml": "1.1",
+  "id": "mk-suspension-assisted-hip-hinge",
+  "title": "Suspension Assisted Hip Hinge",
+  "instructions": "Hold the suspension handles. Keep the knees softly bent and the hands close to the thighs. Send the hips backwards, then stand without curling the arms.",
+  "start": {
+    "pose": "lower-farm",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.24,
+      "toeOut": 6
+    },
+    "joints": {
+      "bothUpperArm": [
+        -74,
+        0,
+        3
+      ],
+      "bothForearm": [
+        -18,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        1.12
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "hip-hinge",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -106,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -15,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "abdominals",
+      "obliques",
+      "forearms"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
+}

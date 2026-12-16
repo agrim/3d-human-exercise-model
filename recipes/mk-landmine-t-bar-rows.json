@@ -1,0 +1,140 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-hip-hinge",
+    "joints": {
+      "bothUpperArm": [
+        -65,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "position": [
+        0,
+        0.24458565275335942,
+        1.5466205905625257
+      ],
+      "rotation": [
+        0,
+        -76.33,
+        -90
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "landmine-base",
+      "position": [
+        0,
+        0,
+        2.546620590562526
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "v-handle",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0,
+          0,
+          0
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            3,
+            0,
+            -11
+          ],
+          "bothForearm": [
+            -80,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "bar": {
+          "position": [
+            0,
+            0.32431289010451303,
+            1.285264682676687
+          ],
+          "rotation": [
+            0,
+            -71.74,
+            -90
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [
+            0,
+            0.24458565275335942,
+            1.5466205905625257
+          ],
+          "rotation": [
+            0,
+            -76.33,
+            -90
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps"
+    ]
+  },
+  "instructions": "Hold the free end of the anchored bar. Pull the loaded end toward the ribs and return it under control.",
+  "id": "mk-landmine-t-bar-rows",
+  "title": "Landmine T Bar Rows"
+}

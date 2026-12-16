@@ -1,0 +1,139 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -158,
+        0,
+        3
+      ],
+      "bothForearm": [
+        -116,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        1.5244,
+        -0.1978
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.21,
+        0,
+        -1.1
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.65,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -156,
+            0,
+            3
+          ],
+          "bothForearm": [
+            -11,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.9606,
+            0.09399
+          ],
+          "controlPosition": [
+            0.0,
+            1.88516,
+            -0.274
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.5244,
+            -0.1978
+          ],
+          "controlPosition": [
+            0.0,
+            1.88516,
+            -0.274
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "With elbows up, straighten the arms against the cable, then bend behind the head.",
+  "id": "mk-cable-overhead-straight-bar-extensions",
+  "title": "Cable Overhead Straight Bar Extensions"
+}

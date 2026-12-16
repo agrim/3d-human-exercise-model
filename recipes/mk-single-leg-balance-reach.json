@@ -1,0 +1,100 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        -24,
+        0,
+        7
+      ],
+      "leftShin": [
+        57,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            41,
+            0,
+            5
+          ],
+          "leftShin": [
+            19,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            42,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -70,
+            0,
+            5
+          ],
+          "rightForearm": [
+            -7,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": [
+      "glutes",
+      "abdominals",
+      "obliques",
+      "gastrocnemius",
+      "soleus",
+      "hamstrings",
+      "tibialisAnterior"
+    ]
+  },
+  "instructions": "Balance on one foot, reach forward as the free leg extends behind and return to balance.",
+  "id": "mk-single-leg-balance-reach",
+  "title": "Single-Leg Balance Reach"
+}

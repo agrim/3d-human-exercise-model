@@ -1,0 +1,102 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        -30,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "incline-bench",
+      "position": [
+        0,
+        0,
+        0.19
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -33,
+            0,
+            4
+          ],
+          "leftForearm": [
+            -111,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "instructions": "Set the upper arm against the sloping pad. Flex and extend at the elbow while the shoulder stays still.",
+  "id": "mk-dumbbell-single-arm-incline-bench-preacher-curl",
+  "title": "Single-Arm Dumbbell Preacher Curl on an Incline Bench Backrest"
+}

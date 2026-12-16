@@ -1,0 +1,526 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -18,
+        0,
+        15
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothIndex3": [
+        -29.48,
+        -5.7,
+        2.79
+      ],
+      "bothThumbBase": [
+        -5.13,
+        -11.65,
+        -16.22
+      ],
+      "bothThumb1": [
+        -8.47,
+        -16.03,
+        -27.72
+      ],
+      "bothThumb2": [
+        -5.8,
+        -20.86,
+        -25.33
+      ],
+      "bothIndex1": [
+        -48.59,
+        -6.98,
+        5.0
+      ],
+      "bothIndex2": [
+        -63.41,
+        -10.86,
+        10.13
+      ],
+      "bothMiddle1": [
+        -48.8,
+        -4.86,
+        3.49
+      ],
+      "bothMiddle2": [
+        -63.89,
+        -4.75,
+        4.47
+      ],
+      "bothMiddle3": [
+        -29.9,
+        -2.46,
+        1.21
+      ],
+      "bothRing1": [
+        -48.97,
+        -1.92,
+        1.38
+      ],
+      "bothRing2": [
+        -63.99,
+        -1.39,
+        1.31
+      ],
+      "bothRing3": [
+        -29.92,
+        -2.26,
+        1.12
+      ],
+      "bothLittle1": [
+        -48.88,
+        3.88,
+        -2.79
+      ],
+      "bothLittle2": [
+        -63.89,
+        4.76,
+        -4.48
+      ],
+      "bothLittle3": [
+        -29.81,
+        3.45,
+        -1.7
+      ]
+    },
+    "root": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0.0,
+        0.93992,
+        0.29742
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hang",
+      "seconds": 0.84,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -47,
+            0,
+            17
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -73,
+            0,
+            8
+          ],
+          "bothShin": [
+            59,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -19,
+            0,
+            0
+          ],
+          "pelvis": [
+            33,
+            0,
+            0
+          ],
+          "neck": [
+            -21,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.151,
+          -0.189
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.6693,
+            0.37114
+          ],
+          "controlPosition": [
+            0.0,
+            0.84981,
+            0.349
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 0.55,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -18,
+            0,
+            15
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothClavicle": [
+            0,
+            0,
+            18
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.002,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.07904,
+            0.29742
+          ],
+          "controlPosition": [
+            0.0,
+            0.89765,
+            0.38318
+          ]
+        }
+      }
+    },
+    {
+      "id": "high-pull",
+      "seconds": 0.47,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -12,
+            0,
+            55
+          ],
+          "bothForearm": [
+            -114,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.47348,
+            0.24603
+          ],
+          "controlPosition": [
+            0.0,
+            1.34542,
+            0.50442
+          ]
+        }
+      }
+    },
+    {
+      "id": "turnover",
+      "seconds": 0.36,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -88,
+            0,
+            16
+          ],
+          "bothForearm": [
+            -65,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.7135,
+            0.32548
+          ],
+          "controlPosition": [
+            0.0,
+            1.50655,
+            0.37815
+          ]
+        }
+      }
+    },
+    {
+      "id": "receive",
+      "seconds": 0.63,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -171,
+            0,
+            -24
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -35,
+            0,
+            7
+          ],
+          "bothShin": [
+            47,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -16,
+            0,
+            0
+          ],
+          "pelvis": [
+            4,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.079,
+          -0.052
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.80233,
+            -0.01013
+          ],
+          "controlPosition": [
+            0.0,
+            1.89892,
+            0.2626
+          ]
+        }
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 0.92,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -171,
+            0,
+            -24
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.88199,
+            -0.0287
+          ],
+          "controlPosition": [
+            0.0,
+            1.8434,
+            -0.0194
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "once",
+    "count": 1
+  },
+  "camera": [
+    51,
+    10
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "trapezius"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "hamstrings",
+      "lats",
+      "rhomboids",
+      "abdominals",
+      "obliques",
+      "triceps"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "pole": [
+        0.06,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "pole": [
+        -0.06,
+        0,
+        1
+      ]
+    }
+  ],
+  "instructions": "Extend the hips and knees, keeping the bar close. Pull under the bar with a wide grip, receive overhead and stand tall.",
+  "id": "mk-hang-snatch",
+  "title": "Hang Snatch"
+}

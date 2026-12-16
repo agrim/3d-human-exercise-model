@@ -1,0 +1,112 @@
+{
+  "eml": "1.1",
+  "id": "mk-zercher-squat",
+  "title": "Zercher Squat",
+  "instructions": "Cradle the bar in the elbows. Bend the hips and knees together. Drive back up through the full foot.",
+  "start": {
+    "pose": "lower-front-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.045,
+          0.18
+        ]
+      }
+    },
+    {
+      "id": "rack",
+      "kind": "squat-rack",
+      "position": [
+        0,
+        0,
+        -0.48
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-upright",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

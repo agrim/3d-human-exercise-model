@@ -1,0 +1,124 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "leftThigh": [
+        -67,
+        0,
+        5
+      ],
+      "leftShin": [
+        8,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        0.87
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            32,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -86,
+            0,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            32,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -86,
+            0,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Support one heel in the straps. Fold forward toward the raised leg, hold, then lift the chest.",
+  "id": "mk-suspension-hamstring-stretch",
+  "title": "Suspension Hamstring Stretch"
+}

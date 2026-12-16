@@ -1,0 +1,114 @@
+{
+  "eml": "1.1",
+  "id": "mk-standing-neutral-grip-dumbbell-overhead-press",
+  "title": "Standing Palms-In Dumbbell Press",
+  "instructions": "Start at the shoulders. Press the load overhead and return to the rack position.",
+  "start": {
+    "pose": "paired-dumbbell-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 10
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "right-bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.2,
+      "actions": [
+        {
+          "use": "paired-dumbbell-press",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "rack",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

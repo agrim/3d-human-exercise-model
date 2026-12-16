@@ -1,0 +1,121 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-incline-front-raise",
+  "title": "Dumbbell Incline Front Raise",
+  "instructions": "Lift both dumbbells in front of the body to shoulder level and lower with long arms.",
+  "start": {
+    "pose": "upper-incline-bench",
+    "joints": {
+      "leftUpperArm": [
+        -54.35,
+        63.57,
+        -56.47
+      ],
+      "rightUpperArm": [
+        -54.35,
+        -63.57,
+        56.47
+      ],
+      "leftForearm": [
+        -40.84,
+        -77.92,
+        58.69
+      ],
+      "rightForearm": [
+        -40.84,
+        77.92,
+        -58.69
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -0.31,
+        3.1,
+        -11.58
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -37.75,
+        3.99,
+        -168.38
+      ]
+    },
+    {
+      "id": "bench",
+      "kind": "incline-bench",
+      "position": [
+        0,
+        0,
+        -0.0803
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-anterior-elevation",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "anteriorDeltoids"
+    ],
+    "secondary": [
+      "upperPectorals"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ]
+}

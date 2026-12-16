@@ -1,0 +1,167 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -9,
+        0,
+        -8
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.29,
+        0,
+        0.92
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.085,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "cable-machine",
+      "position": [
+        -0.29,
+        0,
+        0.92
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.085,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -19,
+            0,
+            -7
+          ],
+          "bothForearm": [
+            -111,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Keep the upper arm still and bend the elbow to bring the handle toward the shoulder. Extend slowly.",
+  "id": "mk-cable-rope-hammer-curl",
+  "title": "Cable Rope Hammer Curl"
+}

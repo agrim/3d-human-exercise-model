@@ -1,0 +1,121 @@
+{
+  "eml": "1.1",
+  "id": "mk-overhead-hold-with-load",
+  "title": "Overhead Hold with Load",
+  "instructions": "Stand with both loads overhead. Hold the elbows long and keep the ribs stacked over the pelvis.",
+  "start": {
+    "pose": "paired-dumbbell-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 10
+    },
+    "joints": {
+      "bothUpperArm": [
+        -171,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        3,
+        -11.5
+      ]
+    },
+    {
+      "id": "right-bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        -3,
+        11.5
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

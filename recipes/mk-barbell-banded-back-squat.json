@@ -1,0 +1,182 @@
+{
+  "eml": "1.1",
+  "id": "mk-barbell-banded-back-squat",
+  "title": "Barbell Banded Back Squat",
+  "instructions": "Keep tension on both sides of the band. Bend the hips and knees together. Drive back up through the full foot.",
+  "start": {
+    "pose": "lower-back-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.275,
+          -0.083
+        ]
+      }
+    },
+    {
+      "id": "rack",
+      "kind": "squat-rack",
+      "position": [
+        0,
+        0,
+        -0.48
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-3",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0.47,
+          0.275,
+          -0.083
+        ]
+      }
+    },
+    {
+      "id": "item-4",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-5",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          -0.47,
+          0.275,
+          -0.083
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "kind": "band"
+    },
+    {
+      "from": {
+        "item": "item-4",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-5",
+        "socket": "center"
+      },
+      "kind": "band"
+    }
+  ]
+}

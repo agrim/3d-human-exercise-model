@@ -1,0 +1,176 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "chest": [
+        0,
+        -32,
+        0
+      ],
+      "bothUpperArm": [
+        -57,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -17,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        -1.04,
+        0,
+        0.26
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.12,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "cable-machine",
+      "position": [
+        1.04,
+        0,
+        0.26
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.12,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "rotate",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            0,
+            40,
+            0
+          ],
+          "bothUpperArm": [
+            -119,
+            0,
+            -12
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Turn the ribs and move both hands diagonally across the body. Reverse the path under tension.",
+  "id": "mk-cable-standing-low-to-high-wood-chopper",
+  "title": "Cable Standing Low To High Wood Chopper"
+}

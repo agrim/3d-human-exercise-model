@@ -1,0 +1,131 @@
+{
+  "eml": "1.1",
+  "id": "mk-bodyweight-squat-to-stand",
+  "title": "Bodyweight Squat to Stand",
+  "instructions": "Sit into a deep squat, reach toward the feet and lift the hips before standing.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      }
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 1
+        },
+        {
+          "use": "lower-counterbalance",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "fold",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            66,
+            0,
+            0
+          ],
+          "spine": [
+            19,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -99,
+            0,
+            11
+          ],
+          "bothShin": [
+            55,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -21,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -82,
+            0,
+            7
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.115,
+          -0.18
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

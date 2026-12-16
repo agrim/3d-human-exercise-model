@@ -1,0 +1,97 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "neck": [
+        20,
+        0,
+        0
+      ],
+      "head": [
+        -12,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "head",
+        "offset": [
+          0,
+          0.05,
+          -0.07
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "secure-band-anchor",
+      "position": [
+        0,
+        1.55,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "retract",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            -7,
+            0,
+            0
+          ],
+          "head": [
+            8,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "band"
+    }
+  ],
+  "instructions": "Draw the chin back gently against the band. Keep the eyes level as you return.",
+  "id": "studio-band-resisted-neck-retraction",
+  "title": "Band Resisted Neck Retraction"
+}

@@ -1,0 +1,205 @@
+{
+  "eml": "1.1",
+  "id": "mk-standing-alternating-dumbbell-overhead-press",
+  "title": "Standing Alternating Dumbbell Press",
+  "instructions": "Press one arm overhead while keeping the other in the rack. Return and switch sides.",
+  "start": {
+    "pose": "paired-dumbbell-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 10
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        3,
+        -11.5
+      ]
+    },
+    {
+      "id": "right-bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        -3,
+        11.5
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "left-press",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftForearm": [
+            -84.36000000000001,
+            27.619999999999997,
+            -82.94999999999999
+          ],
+          "leftUpperArm": [
+            -136.30999999999997,
+            32.88,
+            1.7400000000000002
+          ],
+          "leftHand": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "leftClavicle": [
+            0.0,
+            0.0,
+            10.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "left-rack",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftForearm": [
+            -144.34,
+            -43.62,
+            -21.08
+          ],
+          "leftUpperArm": [
+            -1.42,
+            -21.58,
+            -9.56
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-press",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightForearm": [
+            -84.36000000000001,
+            -27.619999999999997,
+            82.94999999999999
+          ],
+          "rightUpperArm": [
+            -136.30999999999997,
+            -32.88,
+            -1.7400000000000002
+          ],
+          "rightHand": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rightClavicle": [
+            0.0,
+            0.0,
+            -10.0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-rack",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightForearm": [
+            -144.34,
+            43.62,
+            21.08
+          ],
+          "rightUpperArm": [
+            -1.42,
+            21.58,
+            9.56
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

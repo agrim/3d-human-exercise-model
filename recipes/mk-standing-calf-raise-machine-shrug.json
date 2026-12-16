@@ -1,0 +1,76 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -14,
+        0,
+        1
+      ],
+      "bothForearm": [
+        -6,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "calf-raise-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "elevate",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothClavicle": [
+            0,
+            0,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "trapezius"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "instructions": "Keep the elbows extended. Raise the shoulders straight toward the ears, pause and lower.",
+  "id": "mk-standing-calf-raise-machine-shrug",
+  "title": "Shrug on a standing calf raise machine"
+}

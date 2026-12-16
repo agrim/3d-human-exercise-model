@@ -1,0 +1,181 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftUpperArm": [
+        -166,
+        0,
+        5
+      ],
+      "leftForearm": [
+        -6,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -8,
+        0,
+        19
+      ],
+      "bothShin": [
+        15,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -7,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 2.1,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            15,
+            23,
+            32
+          ],
+          "chest": [
+            8,
+            0,
+            11
+          ],
+          "leftUpperArm": [
+            -161,
+            0,
+            49
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -26,
+            0,
+            26
+          ],
+          "rightForearm": [
+            -6,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.88,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            15,
+            23,
+            32
+          ],
+          "chest": [
+            8,
+            0,
+            11
+          ],
+          "leftUpperArm": [
+            -161,
+            0,
+            49
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -26,
+            0,
+            26
+          ],
+          "rightForearm": [
+            -6,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 2.1,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings",
+      "spinalErectors"
+    ]
+  },
+  "instructions": "Keep the loaded arm overhead. Hinge and rotate, reaching the free hand down the opposite leg. Rise slowly.",
+  "id": "mk-dumbbell-windmill",
+  "title": "Dumbbell Windmill"
+}

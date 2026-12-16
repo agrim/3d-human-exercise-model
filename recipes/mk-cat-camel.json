@@ -1,0 +1,118 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "quadruped",
+    "joints": {
+      "spine": [
+        -4,
+        0,
+        0
+      ],
+      "chest": [
+        -3,
+        0,
+        0
+      ],
+      "neck": [
+        -13,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "round",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            7,
+            0,
+            0
+          ],
+          "chest": [
+            6,
+            0,
+            0
+          ],
+          "neck": [
+            26,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "spinalErectors",
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "instructions": "On hands and knees, gently alternate between arching and rounding the spine.",
+  "id": "mk-cat-camel",
+  "title": "Cat-Camel",
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.18,
+          0.03,
+          0.296
+        ]
+      },
+      "rotation": [
+        -73.2,
+        -10.28,
+        176.92
+      ],
+      "pole": [
+        0.1,
+        0,
+        -1
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.18,
+          0.03,
+          0.296
+        ]
+      },
+      "rotation": [
+        -73.64,
+        10.29,
+        -177.0
+      ],
+      "pole": [
+        -0.1,
+        0,
+        -1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "eml": "1.1",
+  "id": "mk-suspension-atomic-push-up",
+  "title": "Suspension Atomic Push-Up",
+  "instructions": "From a plank with the feet elevated, lower the chest and press the floor away. Tuck both knees toward the chest before extending again.",
+  "start": {
+    "pose": "high-plank"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-pushup-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 1.7,
+      "actions": []
+    },
+    {
+      "id": "tuck",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -95,
+            0,
+            6
+          ],
+          "bothShin": [
+            86,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "contacts": [
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ]
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ]
+        },
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.275,
+              -0.29
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.275,
+              -0.29
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        }
+      ]
+    },
+    {
+      "id": "extend",
+      "seconds": 1.2,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.22,
+              -0.645
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.22,
+              -0.645
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    54,
+    14
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -80,
+        0,
+        -13
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "wrist-spindle",
+      "position": [
+        0.0,
+        1.40577,
+        0.57471
+      ]
+    },
+    {
+      "id": "plate",
+      "kind": "weight-plate",
+      "position": [
+        0,
+        0.36,
+        0.65
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "roll",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftHand": [
+            -32,
+            0,
+            0
+          ],
+          "rightHand": [
+            30,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.00824,
+            1.39985,
+            0.56367
+          ],
+          "controlPosition": [
+            0.00448,
+            1.40637,
+            0.57415
+          ]
+        },
+        "plate": {
+          "position": [
+            0,
+            0.5,
+            0.65
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.40577,
+            0.57471
+          ],
+          "controlPosition": [
+            0.00448,
+            1.40637,
+            0.57415
+          ]
+        },
+        "plate": {
+          "position": [
+            0,
+            0.36,
+            0.65
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "plate",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Keep the forearms steady and roll the handle with alternating wrist turns.",
+  "id": "mk-wrist-roller",
+  "title": "Wrist Roller"
+}

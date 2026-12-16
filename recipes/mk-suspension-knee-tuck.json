@@ -1,0 +1,195 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "high-plank",
+    "joints": {
+      "bothThigh": [
+        -1,
+        0,
+        3
+      ],
+      "bothShin": [
+        4,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "pelvis": [
+        84,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.391,
+      0.12
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "tuck",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -118,
+            0,
+            4
+          ],
+          "bothShin": [
+            99,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            111,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.215,
+          0.12
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "lateralDeltoids"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Draw both knees toward the chest and straighten back into a plank.",
+  "id": "mk-suspension-knee-tuck",
+  "title": "Suspension Knee Tuck",
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    }
+  ]
+}

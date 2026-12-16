@@ -1,0 +1,196 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-standing-single-arm-hammer-curl",
+  "title": "Dumbbell Standing Single Arm Hammer Curl",
+  "instructions": "Work one side at a time. Keep the elbows close to the ribs. Curl the handles toward the shoulders, then extend the elbows under control.",
+  "start": {
+    "pose": "upper-standing-grip-both",
+    "root": [
+      0,
+      -0.025,
+      -0.008
+    ],
+    "joints": {
+      "bothUpperArm": [
+        6.73,
+        -11.58,
+        8.93
+      ],
+      "bothForearm": [
+        -42.27,
+        -77.4,
+        60.09
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -12.74,
+        0.84,
+        5.74
+      ],
+      "bothShin": [
+        26.27,
+        0.31,
+        -1.89
+      ],
+      "bothFoot": [
+        -13.43,
+        -1.6,
+        -3.55
+      ],
+      "rightUpperArm": [
+        0,
+        0,
+        6
+      ],
+      "rightForearm": [
+        -10,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -0.31,
+        3.1,
+        -11.58
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.068,
+        0.019,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.068,
+        0.019,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "hammer-curl-flexion",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "biceps",
+      "brachialis"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ],
+  "definitions": {
+    "motions": {
+      "hammer-curl-flexion": {
+        "joints": {
+          "bothForearm": [
+            -33.35,
+            110.15,
+            22.48
+          ]
+        }
+      }
+    }
+  }
+}

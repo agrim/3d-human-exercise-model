@@ -1,0 +1,79 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothThigh": [
+        -85,
+        0,
+        7
+      ],
+      "bothShin": [
+        92,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "turn",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -85,
+            24,
+            11
+          ],
+          "leftShin": [
+            92,
+            0,
+            -22
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "instructions": "Keep the knee over the seat edge. Rotate the thigh to sweep the lower leg in an arc.",
+  "id": "mk-seated-hip-rotation-range-test",
+  "title": "Seated Hip Rotation (internal/external rotation range)"
+}

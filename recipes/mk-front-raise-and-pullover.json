@@ -1,0 +1,137 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-flat-bench",
+    "joints": {
+      "bothUpperArm": [
+        -90,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "toward-thighs",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -32,
+            0,
+            4
+          ],
+          "bothForearm": [
+            -10,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "reach",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -159,
+            0,
+            4
+          ],
+          "bothForearm": [
+            -17,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids",
+      "pectorals"
+    ],
+    "secondary": [
+      "lats",
+      "rhomboids",
+      "triceps"
+    ]
+  },
+  "instructions": "Sweep the load back over the head with a soft elbow. Bring it back over the rib cage.",
+  "id": "mk-front-raise-and-pullover",
+  "title": "Front Raise And Pullover"
+}

@@ -1,0 +1,129 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftUpperArm": [
+        -43,
+        0,
+        3
+      ],
+      "leftForearm": [
+        -94,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "position": [
+        0.2560721406551563,
+        0.7576733072658278,
+        0.9963547179533178
+      ],
+      "rotation": [
+        0,
+        -42.96,
+        -90
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "landmine-base",
+      "position": [
+        0.2560721406551563,
+        0,
+        1.9963547179533179
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -112,
+            0,
+            3
+          ],
+          "leftForearm": [
+            -10,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "bar": {
+          "position": [
+            0.24312201695672267,
+            0.8836958782763567,
+            0.9816625611200007
+          ],
+          "rotation": [
+            0,
+            -31.4,
+            -90
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [
+            0.2560721406551563,
+            0.7576733072658278,
+            0.9963547179533178
+          ],
+          "rotation": [
+            0,
+            -42.96,
+            -90
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "trapezius",
+      "triceps"
+    ]
+  },
+  "instructions": "Hold the free end of the anchored bar. Press up and away, then return to the shoulder.",
+  "id": "mk-single-arm-landmine-press",
+  "title": "Single-Arm Landmine Press"
+}

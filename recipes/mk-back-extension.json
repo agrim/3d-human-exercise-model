@@ -1,0 +1,90 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        44,
+        0,
+        0
+      ],
+      "spine": [
+        48,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -44,
+        0,
+        -8
+      ],
+      "bothForearm": [
+        -121,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0.048,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "prone-support",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "spinalErectors"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings"
+    ]
+  },
+  "instructions": "With the hips supported, hinge down and raise the torso until it aligns with the legs.",
+  "id": "mk-back-extension",
+  "title": "Back Extension"
+}

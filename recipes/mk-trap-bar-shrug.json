@@ -1,0 +1,102 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        0,
+        0,
+        8
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "trap-bar",
+      "position": [
+        0.0,
+        0.79031,
+        0.12432
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "elevate",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothClavicle": [
+            0,
+            0,
+            28
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.00702,
+            0.12432
+          ],
+          "controlPosition": [
+            0.0,
+            0.87145,
+            0.12432
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.79031,
+            0.12432
+          ],
+          "controlPosition": [
+            0.0,
+            0.87145,
+            0.12432
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "trapezius"
+    ],
+    "secondary": [
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "Keep the elbows extended. Raise the shoulders straight toward the ears, pause and lower.",
+  "id": "mk-trap-bar-shrug",
+  "title": "Trap Bar Shrug"
+}

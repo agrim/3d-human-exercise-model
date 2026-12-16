@@ -1,0 +1,99 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        -66,
+        0,
+        32
+      ],
+      "bothForearm": [
+        -115,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -18,
+            0,
+            0
+          ],
+          "spine": [
+            -8,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.5,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -18,
+            0,
+            0
+          ],
+          "spine": [
+            -8,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  "instructions": "Support the head and extend over the chair back. Return the ribs over the pelvis.",
+  "id": "mk-seated-thoracic-extension-chest-opener",
+  "title": "Seated Thoracic Extension (Chest Opener)"
+}

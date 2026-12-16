@@ -1,0 +1,83 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-decline-bench",
+    "joints": {
+      "bothUpperArm": [
+        -45,
+        0,
+        -7
+      ],
+      "bothForearm": [
+        -126,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "decline-bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            21,
+            0,
+            0
+          ],
+          "chest": [
+            15,
+            0,
+            0
+          ],
+          "neck": [
+            12,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "instructions": "Keep the legs quiet as you curl the shoulders off the support. Lower the back in sequence.",
+  "id": "mk-decline-crunch",
+  "title": "Decline Crunch"
+}

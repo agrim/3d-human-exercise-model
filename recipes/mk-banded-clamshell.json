@@ -1,0 +1,128 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        0,
+        0,
+        90
+      ],
+      "bothThigh": [
+        -46,
+        0,
+        0
+      ],
+      "bothShin": [
+        85,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        -158,
+        0,
+        -10
+      ],
+      "rightForearm": [
+        -6,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.635,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftThigh",
+        "offset": [
+          0,
+          -0.33,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightThigh",
+        "offset": [
+          0,
+          -0.33,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -45,
+            28,
+            34
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "band"
+    }
+  ],
+  "instructions": "Lie on one side with knees bent. Rotate the top knee away from the lower leg against the loop.",
+  "id": "mk-banded-clamshell",
+  "title": "Banded Clamshell"
+}

@@ -1,0 +1,62 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "retract",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothClavicle": [
+            0,
+            24,
+            7
+          ],
+          "bothUpperArm": [
+            12,
+            0,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "trapezius"
+    ],
+    "secondary": [
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "Draw the shoulders back and gently bring the shoulder blades together. Release slowly.",
+  "id": "mk-seated-shoulder-rolls-scapular-retraction",
+  "title": "Seated Scapular Retraction"
+}

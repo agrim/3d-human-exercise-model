@@ -1,0 +1,617 @@
+{
+  "eml": "1.1",
+  "id": "mk-barbell-walking-lunge",
+  "title": "Barbell Walking Lunge",
+  "instructions": "Brace the bar across the upper back. In the in-place demonstration frame, alternate left and right lead steps. Lower the rear knee after each landing, then rise and bring the trailing leg through.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.26,
+      "toeOut": 5
+    },
+    "joints": {
+      "leftForearm": [
+        -97.61,
+        55.67,
+        60.83
+      ],
+      "rightForearm": [
+        -97.61,
+        -55.67,
+        -60.83
+      ],
+      "leftUpperArm": [
+        10.01,
+        109.47,
+        9.95
+      ],
+      "rightUpperArm": [
+        10.01,
+        -109.47,
+        -9.95
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.275,
+          -0.083
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0.003,
+          0.1
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0.003,
+          0.1
+        ]
+      },
+      "pole": [
+        -0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        -5,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "set",
+      "seconds": 0.13,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "step-left",
+      "seconds": 0.73,
+      "actions": [
+        {
+          "use": "lower-stride-left",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.087,
+              0.21
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lower-left",
+      "seconds": 1.14,
+      "actions": [
+        {
+          "use": "lower-lunge-left",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.37
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              -0.17
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pass-left",
+      "seconds": 1.03,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "step-right",
+      "seconds": 0.73,
+      "actions": [
+        {
+          "use": "lower-stride-right",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.087,
+              0.21
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lower-right",
+      "seconds": 1.14,
+      "actions": [
+        {
+          "use": "lower-lunge-right",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              -0.17
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.37
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pass-right",
+      "seconds": 1.03,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.145,
+              0.003,
+              0.1
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftGrip",
+          "target": {
+            "item": "bar",
+            "socket": "leftGrip"
+          }
+        },
+        {
+          "effector": "rightGrip",
+          "target": {
+            "item": "bar",
+            "socket": "rightGrip"
+          }
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "sideFocus": {
+    "groups": [
+      "glutes",
+      "quadriceps",
+      "hamstrings"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 0.5,
+        "side": "left"
+      },
+      {
+        "start": 0.5,
+        "end": 1,
+        "side": "right"
+      }
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ]
+}

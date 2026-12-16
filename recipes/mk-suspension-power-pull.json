@@ -1,0 +1,185 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "pelvis": [
+        -36,
+        0,
+        0
+      ],
+      "bothFoot": [
+        36,
+        0,
+        0
+      ],
+      "leftUpperArm": [
+        -81,
+        0,
+        4
+      ],
+      "leftForearm": [
+        -8,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        0,
+        0,
+        6
+      ],
+      "rightForearm": [
+        -11,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ],
+      "chest": [
+        0,
+        -46,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.13188721756191757,
+      -0.47669383960919576
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        1.12
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "draw",
+      "seconds": 1.38,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -16,
+            0,
+            0
+          ],
+          "bothFoot": [
+            16,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            7,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -82,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "chest": [
+            0,
+            24,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.008416764594023407,
+          -0.22354189556758633
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.38,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids",
+      "trapezius"
+    ],
+    "secondary": [
+      "biceps",
+      "abdominals",
+      "obliques",
+      "lateralDeltoids"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Rotate away with a long arm and pull the chest back toward the working hand.",
+  "id": "mk-suspension-power-pull",
+  "title": "Suspension Power Pull"
+}

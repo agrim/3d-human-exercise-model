@@ -1,0 +1,142 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -76,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -138,
+        0,
+        3
+      ],
+      "bothForearm": [
+        -9,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -48,
+        0,
+        8
+      ],
+      "bothShin": [
+        86,
+        0,
+        0
+      ],
+      "bothFoot": [
+        32,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.283,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "stability-ball",
+      "position": [
+        0,
+        0.289,
+        -0.18
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -21,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -169,
+            0,
+            7
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -21,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -169,
+            0,
+            7
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "instructions": "Reach both arms overhead. Let the chest open gradually, hold the stretch and return slowly.",
+  "id": "mk-abdominals-stretch-variation-four",
+  "title": "Abdominals Stretch Variation Four"
+}

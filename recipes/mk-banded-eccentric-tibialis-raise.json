@@ -1,0 +1,97 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothThigh": [
+        -9,
+        0,
+        5
+      ],
+      "bothShin": [
+        13,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -4,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0.11
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "secure-band-anchor",
+      "position": [
+        0.1,
+        0.015,
+        0.95
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise-toes",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            -32,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "tibialisAnterior"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "band"
+    }
+  ],
+  "instructions": "Lift the front of the foot, then lower slowly against the band.",
+  "id": "mk-banded-eccentric-tibialis-raise",
+  "title": "Banded Eccentric Tibialis Raise"
+}

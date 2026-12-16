@@ -1,0 +1,168 @@
+{
+  "eml": "1.1",
+  "id": "mk-double-kettlebell-clean-and-press",
+  "title": "Kettlebell Clean & Press (Double)",
+  "instructions": "Drive through the legs and guide the load up close to the body. Finish overhead, then return under control.",
+  "start": {
+    "pose": "paired-dumbbell-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 10
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-bell",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        3,
+        -11.5
+      ]
+    },
+    {
+      "id": "right-bell",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        -3,
+        11.5
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.45,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -45,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -75,
+            0,
+            7
+          ],
+          "bothShin": [
+            70,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -30,
+            0,
+            0
+          ],
+          "pelvis": [
+            41,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.2,
+          -0.16
+        ]
+      }
+    },
+    {
+      "id": "clean",
+      "seconds": 0.72,
+      "actions": []
+    },
+    {
+      "id": "press",
+      "seconds": 1.2,
+      "actions": [
+        {
+          "use": "paired-dumbbell-press",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "rack",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

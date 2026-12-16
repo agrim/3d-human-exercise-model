@@ -1836,30 +1836,78 @@
   ]
  },
  "stable-raised-surface": {
-   "category": "support",
-   "dimensions": [0.7, 0.44, 0.5],
-   "shape": "box",
-   "sockets": {
-     "center": [0, 0, 0],
-     "support": [0, 0.44, 0],
-     "leftFoot": [0.13, 0, 0],
-     "rightFoot": [-0.13, 0, 0],
-     "leftGrip": [0.15, 0, 0],
-     "rightGrip": [-0.15, 0, 0],
-     "leftPalm": [0.20398, 0.46798523853691776, 0.03996],
-     "rightPalm": [-0.20402, 0.4680069072014478, 0.04002]
-   },
-   "description": "A floor-mounted training platform with a level padded top and calibrated palm target sockets.",
-   "visual": [
-     {
-       "shape": "box",
-       "dimensions": [0.7, 0.44, 0.5],
-       "position": [0, 0.22, 0],
-       "rotation": [0, 0, 0],
-       "material": "pad"
-     }
+  "category": "support",
+  "dimensions": [
+   0.7,
+   0.44,
+   0.5
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
    ],
-   "origin": "floor midpoint underneath the contact face"
+   "support": [
+    0,
+    0.44,
+    0
+   ],
+   "leftFoot": [
+    0.13,
+    0,
+    0
+   ],
+   "rightFoot": [
+    -0.13,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.15,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.15,
+    0,
+    0
+   ],
+   "leftPalm": [
+    0.20398,
+    0.46798523853691776,
+    0.03996
+   ],
+   "rightPalm": [
+    -0.20402,
+    0.4680069072014478,
+    0.04002
+   ]
+  },
+  "description": "A floor-mounted training platform with a level padded top and calibrated palm target sockets.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.7,
+     0.44,
+     0.5
+    ],
+    "position": [
+     0,
+     0.22,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ],
+  "origin": "floor midpoint underneath the contact face"
  },
  "wall": {
   "category": "support",
@@ -2944,30 +2992,78 @@
    },
    {
     "shape": "box",
-    "dimensions": [0.34, 0.065, 0.8],
-    "position": [0.0, 0.67286, -0.3919],
-    "rotation": [45, 0, 0],
+    "dimensions": [
+     0.34,
+     0.065,
+     0.8
+    ],
+    "position": [
+     0.0,
+     0.67286,
+     -0.3919
+    ],
+    "rotation": [
+     45,
+     0,
+     0
+    ],
     "material": "pad"
    },
    {
     "shape": "box",
-    "dimensions": [0.065, 0.31, 0.065],
-    "position": [0, 0.19, 0.12],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.065,
+     0.31,
+     0.065
+    ],
+    "position": [
+     0,
+     0.19,
+     0.12
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    },
    {
     "shape": "box",
-    "dimensions": [0.85, 0.05, 0.065],
-    "position": [0, 0.055, 0.12],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.85,
+     0.05,
+     0.065
+    ],
+    "position": [
+     0,
+     0.055,
+     0.12
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    },
    {
     "shape": "box",
-    "dimensions": [0.06, 0.37, 0.06],
-    "position": [0, 0.56, -0.41],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.06,
+     0.37,
+     0.06
+    ],
+    "position": [
+     0,
+     0.56,
+     -0.41
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    }
   ]
@@ -5609,6 +5705,44 @@
      0
     ],
     "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.07,
+     0.4,
+     0.07
+    ],
+    "position": [
+     0,
+     0.2,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.98,
+     0.055,
+     0.05
+    ],
+    "position": [
+     0,
+     0.031,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
    }
   ]
  },
@@ -8498,101 +8632,269 @@
   ]
  },
  "incline-hand-platforms": {
-    "category": "support",
-    "dimensions": [0.7, 0.44, 0.48],
-    "shape": "box",
-    "sockets": {
-      "center": [0, 0, 0],
-      "support": [0.22, 0.44, 0.048],
-      "leftFoot": [0.13, 0, 0],
-      "rightFoot": [-0.13, 0, 0],
-      "leftGrip": [0.15, 0, 0],
-      "rightGrip": [-0.15, 0, 0],
-      "leftPalm": [0.20398, 0.46798523853691776, 0.03996],
-      "rightPalm": [-0.20402, 0.4680069072014478, 0.04002]
-    },
-    "description": "Two raised palm pads on a braced floor frame. The open channel between the pads provides chest clearance at the bottom of an incline push-up.",
-    "visual": [
-      {
-        "shape": "box",
-        "dimensions": [0.168, 0.058, 0.32],
-        "position": [0.22, 0.411, 0.048],
-        "rotation": [0, 0, 0],
-        "material": "pad"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.168, 0.058, 0.32],
-        "position": [-0.22, 0.411, 0.048],
-        "rotation": [0, 0, 0],
-        "material": "pad"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.062, 0.365, 0.06],
-        "position": [0.226, 0.198, 0.0],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.065, 0.365, 0.06],
-        "position": [0.226, 0.198, 0.134],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.196, 0.046, 0.465],
-        "position": [0.226, 0.023, 0.046],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.133, 0.04, 0.296],
-        "position": [0.22, 0.365, 0.048],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.062, 0.365, 0.06],
-        "position": [-0.226, 0.198, 0.0],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.065, 0.365, 0.06],
-        "position": [-0.226, 0.198, 0.134],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.196, 0.046, 0.465],
-        "position": [-0.226, 0.023, 0.046],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.133, 0.04, 0.296],
-        "position": [-0.22, 0.365, 0.048],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      },
-      {
-        "shape": "box",
-        "dimensions": [0.445, 0.038, 0.052],
-        "position": [0, 0.055, 0.12],
-        "rotation": [0, 0, 0],
-        "material": "steel"
-      }
-    ],
-    "origin": "floor midpoint between the two pads"
+  "category": "support",
+  "dimensions": [
+   0.7,
+   0.44,
+   0.48
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0.22,
+    0.44,
+    0.048
+   ],
+   "leftFoot": [
+    0.13,
+    0,
+    0
+   ],
+   "rightFoot": [
+    -0.13,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.15,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.15,
+    0,
+    0
+   ],
+   "leftPalm": [
+    0.20398,
+    0.46798523853691776,
+    0.03996
+   ],
+   "rightPalm": [
+    -0.20402,
+    0.4680069072014478,
+    0.04002
+   ]
   },
+  "description": "Two raised palm pads on a braced floor frame. The open channel between the pads provides chest clearance at the bottom of an incline push-up.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.168,
+     0.058,
+     0.32
+    ],
+    "position": [
+     0.22,
+     0.411,
+     0.048
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.168,
+     0.058,
+     0.32
+    ],
+    "position": [
+     -0.22,
+     0.411,
+     0.048
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.062,
+     0.365,
+     0.06
+    ],
+    "position": [
+     0.226,
+     0.198,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.365,
+     0.06
+    ],
+    "position": [
+     0.226,
+     0.198,
+     0.134
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.196,
+     0.046,
+     0.465
+    ],
+    "position": [
+     0.226,
+     0.023,
+     0.046
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.133,
+     0.04,
+     0.296
+    ],
+    "position": [
+     0.22,
+     0.365,
+     0.048
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.062,
+     0.365,
+     0.06
+    ],
+    "position": [
+     -0.226,
+     0.198,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.365,
+     0.06
+    ],
+    "position": [
+     -0.226,
+     0.198,
+     0.134
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.196,
+     0.046,
+     0.465
+    ],
+    "position": [
+     -0.226,
+     0.023,
+     0.046
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.133,
+     0.04,
+     0.296
+    ],
+    "position": [
+     -0.22,
+     0.365,
+     0.048
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.445,
+     0.038,
+     0.052
+    ],
+    "position": [
+     0,
+     0.055,
+     0.12
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ],
+  "origin": "floor midpoint between the two pads"
+ },
  "hack-squat-carriage": {
   "category": "support",
   "shape": "box",
@@ -8776,59 +9078,2163 @@
  },
  "prone-row-bench": {
   "category": "support",
-  "dimensions": [0.45, 0.94, 0.91],
+  "dimensions": [
+   0.45,
+   0.94,
+   0.91
+  ],
   "shape": "box",
   "sockets": {
-   "center": [0, 0, 0],
-   "support": [0.0, 0.79628, -0.48739],
-   "leftFoot": [0.13, 0, 0],
-   "rightFoot": [-0.13, 0, 0],
-   "leftGrip": [0.15, 0, 0],
-   "rightGrip": [-0.15, 0, 0]
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0.0,
+    0.79628,
+    -0.48739
+   ],
+   "leftFoot": [
+    0.13,
+    0,
+    0
+   ],
+   "rightFoot": [
+    -0.13,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.15,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.15,
+    0,
+    0
+   ]
   },
   "description": "A compact angled chest pad on a steel stand, open below the hips for a prone dumbbell row.",
   "origin": "floor midpoint under seat",
   "visual": [
    {
     "shape": "box",
-    "dimensions": [0.3, 0.07, 0.45],
-    "position": [0.0, 0.76761, -0.50747],
-    "rotation": [35, 0, 0],
+    "dimensions": [
+     0.3,
+     0.07,
+     0.45
+    ],
+    "position": [
+     0.0,
+     0.76761,
+     -0.50747
+    ],
+    "rotation": [
+     35,
+     0,
+     0
+    ],
     "material": "pad"
    },
    {
     "shape": "box",
-    "dimensions": [0.06, 0.06, 0.86],
-    "position": [0, 0.345, 0],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.06,
+     0.06,
+     0.86
+    ],
+    "position": [
+     0,
+     0.345,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    },
    {
     "shape": "box",
-    "dimensions": [0.055, 0.6396, 0.055],
-    "position": [0, 0.3548, -0.44],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.055,
+     0.6396,
+     0.055
+    ],
+    "position": [
+     0,
+     0.3548,
+     -0.44
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    },
    {
     "shape": "box",
-    "dimensions": [0.45, 0.035, 0.065],
-    "position": [0, 0.018, -0.44],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.45,
+     0.035,
+     0.065
+    ],
+    "position": [
+     0,
+     0.018,
+     -0.44
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    },
    {
     "shape": "box",
-    "dimensions": [0.055, 0.32, 0.055],
-    "position": [0, 0.17, 0.39],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.055,
+     0.32,
+     0.055
+    ],
+    "position": [
+     0,
+     0.17,
+     0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    },
    {
     "shape": "box",
-    "dimensions": [0.45, 0.035, 0.065],
-    "position": [0, 0.018, 0.39],
-    "rotation": [0, 0, 0],
+    "dimensions": [
+     0.45,
+     0.035,
+     0.065
+    ],
+    "position": [
+     0,
+     0.018,
+     0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "training-chair": {
+  "category": "support",
+  "dimensions": [
+   0.45,
+   0.06,
+   0.42
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Training chair.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.45,
+     0.06,
+     0.42
+    ],
+    "position": [
+     0,
+     0.41,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.44,
+     0.42,
+     0.04
+    ],
+    "position": [
+     0,
+     0.72,
+     -0.21
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.42,
+     0.04
+    ],
+    "position": [
+     -0.18,
+     0.21,
+     -0.17
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.42,
+     0.04
+    ],
+    "position": [
+     -0.18,
+     0.21,
+     0.17
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.42,
+     0.04
+    ],
+    "position": [
+     0.18,
+     0.21,
+     -0.17
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.42,
+     0.04
+    ],
+    "position": [
+     0.18,
+     0.21,
+     0.17
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "raised-platform": {
+  "category": "support",
+  "dimensions": [
+   0.7,
+   0.09,
+   0.46
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Raised platform.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.7,
+     0.09,
+     0.46
+    ],
+    "position": [
+     0,
+     0.045,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "balance-block": {
+  "category": "support",
+  "dimensions": [
+   0.2,
+   0.05,
+   0.22
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Balance block.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.2,
+     0.05,
+     0.22
+    ],
+    "position": [
+     0,
+     0.025,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "training-slider": {
+  "category": "support",
+  "dimensions": [
+   0.18,
+   0.012,
+   0.24
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Training slider.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.18,
+     0.012,
+     0.24
+    ],
+    "position": [
+     0,
+     0.006,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "rolled-towel": {
+  "category": "support",
+  "dimensions": [
+   0.45,
+   0.035,
+   0.12
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Rolled towel.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.45,
+     0.035,
+     0.12
+    ],
+    "position": [
+     0,
+     0.018,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "foam-roll": {
+  "category": "support",
+  "dimensions": [
+   0.6,
+   0.15,
+   0.15
+  ],
+  "shape": "rod",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Foam roll.",
+  "visual": [
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.6,
+     0.15,
+     0.15
+    ],
+    "position": [
+     0,
+     0.075,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "weighted-pack": {
+  "category": "support",
+  "dimensions": [
+   0.27,
+   0.32,
+   0.15
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Weighted pack.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.27,
+     0.32,
+     0.15
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.15,
+     0.08,
+     0.04
+    ],
+    "position": [
+     0,
+     0.16,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "wrist-spindle": {
+  "category": "support",
+  "dimensions": [
+   0.38,
+   0.04,
+   0.04
+  ],
+  "shape": "rod",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Wrist spindle.",
+  "visual": [
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.38,
+     0.04,
+     0.04
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "long-dowel": {
+  "category": "support",
+  "dimensions": [
+   1.35,
+   0.026,
+   0.026
+  ],
+  "shape": "rod",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Long dowel.",
+  "visual": [
+   {
+    "shape": "rod",
+    "dimensions": [
+     1.35,
+     0.026,
+     0.026
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "short-grip": {
+  "category": "support",
+  "dimensions": [
+   0.13,
+   0.027,
+   0.027
+  ],
+  "shape": "rod",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Short grip.",
+  "visual": [
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.13,
+     0.027,
+     0.027
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "strap-cuff": {
+  "category": "support",
+  "dimensions": [
+   0.105,
+   0.046,
+   0.095
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Strap cuff.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.105,
+     0.046,
+     0.095
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "parallel-bars": {
+  "category": "support",
+  "dimensions": [
+   0.046,
+   0.046,
+   0.82
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.27,
+    1.19,
+    0
+   ],
+   "rightGrip": [
+    -0.27,
+    1.19,
+    0
+   ]
+  },
+  "description": "Parallel bars.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.046,
+     0.046,
+     0.82
+    ],
+    "position": [
+     -0.27,
+     1.19,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.045,
+     1.19,
+     0.045
+    ],
+    "position": [
+     -0.27,
+     0.595,
+     0.31
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.045,
+     1.19,
+     0.045
+    ],
+    "position": [
+     -0.27,
+     0.595,
+     -0.31
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.11,
+     0.04,
+     0.9
+    ],
+    "position": [
+     -0.27,
+     0.02,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.046,
+     0.046,
+     0.82
+    ],
+    "position": [
+     0.27,
+     1.19,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.045,
+     1.19,
+     0.045
+    ],
+    "position": [
+     0.27,
+     0.595,
+     0.31
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.045,
+     1.19,
+     0.045
+    ],
+    "position": [
+     0.27,
+     0.595,
+     -0.31
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.11,
+     0.04,
+     0.9
+    ],
+    "position": [
+     0.27,
+     0.02,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "prone-support": {
+  "category": "support",
+  "dimensions": [
+   0.5,
+   0.065,
+   0.42
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Prone support.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.5,
+     0.065,
+     0.42
+    ],
+    "position": [
+     0,
+     0.87,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.45,
+     0.12,
+     0.12
+    ],
+    "position": [
+     0,
+     0.37,
+     -0.68
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     1.02,
+     0.065
+    ],
+    "position": [
+     0,
+     0.45,
+     -0.29
+    ],
+    "rotation": [
+     38,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.48,
+     0.05,
+     1
+    ],
+    "position": [
+     0,
+     0.025,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "run-deck": {
+  "category": "support",
+  "dimensions": [
+   0.7,
+   0.09,
+   1.64
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Run deck.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.7,
+     0.09,
+     1.64
+    ],
+    "position": [
+     0,
+     -0.045,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.1,
+     0.04
+    ],
+    "position": [
+     -0.34,
+     0.55,
+     0.68
+    ],
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.1,
+     0.04
+    ],
+    "position": [
+     0.34,
+     0.55,
+     0.68
+    ],
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.7,
+     0.12,
+     0.18
+    ],
+    "position": [
+     0,
+     1.1,
+     0.58
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "pedal-cycle": {
+  "category": "support",
+  "dimensions": [
+   0.23,
+   0.075,
+   0.25
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Pedal cycle.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.23,
+     0.075,
+     0.25
+    ],
+    "position": [
+     0,
+     0.88,
+     -0.16
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.69,
+     0.04
+    ],
+    "position": [
+     0,
+     0.55,
+     -0.11
+    ],
+    "rotation": [
+     -10,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.7,
+     0.06
+    ],
+    "position": [
+     0,
+     0.5,
+     0.16
+    ],
+    "rotation": [
+     -45,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.82,
+     0.04
+    ],
+    "position": [
+     0,
+     0.78,
+     0.49
+    ],
+    "rotation": [
+     9,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.6,
+     0.035,
+     0.04
+    ],
+    "position": [
+     0,
+     1.17,
+     0.55
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "ball",
+    "dimensions": [
+     0.052,
+     0.63,
+     0.63
+    ],
+    "position": [
+     0,
+     0.315,
+     -0.51
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "ball",
+    "dimensions": [
+     0.052,
+     0.63,
+     0.63
+    ],
+    "position": [
+     0,
+     0.315,
+     0.51
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.046,
+     0.043,
+     0.61
+    ],
+    "position": [
+     0,
+     0.32,
+     -0.237
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.046,
+     0.043,
+     0.56
+    ],
+    "position": [
+     0,
+     0.32,
+     0.245
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "elliptical-trainer": {
+  "category": "support",
+  "dimensions": [
+   0.55,
+   0.08,
+   1.45
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Elliptical trainer.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.55,
+     0.08,
+     1.45
+    ],
+    "position": [
+     0,
+     0.04,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.1,
+     1.35,
+     0.1
+    ],
+    "position": [
+     0,
+     0.7,
+     0.56
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.42,
+     0.1,
+     0.18
+    ],
+    "position": [
+     0,
+     1.38,
+     0.56
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "ergometer": {
+  "category": "support",
+  "dimensions": [
+   0.09,
+   0.085,
+   1.9
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Ergometer.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.09,
+     0.085,
+     1.9
+    ],
+    "position": [
+     0,
+     0.22,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "ball",
+    "dimensions": [
+     0.3,
+     0.46,
+     0.46
+    ],
+    "position": [
+     0,
+     0.36,
+     0.82
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.43,
+     0.35,
+     0.07
+    ],
+    "position": [
+     0,
+     0.24,
+     0.47
+    ],
+    "rotation": [
+     25,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "sliding-seat": {
+  "category": "support",
+  "dimensions": [
+   0.35,
+   0.09,
+   0.3
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Sliding seat.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.09,
+     0.3
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "pedal": {
+  "category": "support",
+  "dimensions": [
+   0.14,
+   0.035,
+   0.24
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Pedal.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.14,
+     0.035,
+     0.24
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "push-sled": {
+  "category": "support",
+  "dimensions": [
+   0.58,
+   0.075,
+   0.78
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Push sled.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.58,
+     0.075,
+     0.78
+    ],
+    "position": [
+     0,
+     0.05,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.14,
+     0.04
+    ],
+    "position": [
+     -0.23,
+     0.57,
+     -0.31
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.14,
+     0.04
+    ],
+    "position": [
+     0.23,
+     0.57,
+     -0.31
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "ball",
+    "dimensions": [
+     0.43,
+     0.28,
+     0.43
+    ],
+    "position": [
+     0,
+     0.19,
+     0.09
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "climb-frame": {
+  "category": "support",
+  "dimensions": [
+   0.7,
+   0.04,
+   0.91
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Climb frame.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.7,
+     0.04,
+     0.91
+    ],
+    "position": [
+     0,
+     0.02,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     2.2,
+     0.06
+    ],
+    "position": [
+     -0.31,
+     1.1,
+     0.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     2.2,
+     0.06
+    ],
+    "position": [
+     0.31,
+     1.1,
+     0.38
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "belt-pad": {
+  "category": "support",
+  "dimensions": [
+   0.31,
+   0.12,
+   0.18
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Belt pad.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.31,
+     0.12,
+     0.18
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "abdominal-pad": {
+  "category": "support",
+  "dimensions": [
+   0.43,
+   0.14,
+   0.13
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Abdominal pad.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.43,
+     0.14,
+     0.13
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "ski-tower": {
+  "category": "support",
+  "dimensions": [
+   0.7,
+   0.05,
+   1.3
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    0,
+    0
+   ]
+  },
+  "description": "Ski tower.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.7,
+     0.05,
+     1.3
+    ],
+    "position": [
+     0,
+     0.025,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.09,
+     2.27,
+     0.09
+    ],
+    "position": [
+     0,
+     1.135,
+     0.56
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.62,
+     0.07,
+     0.08
+    ],
+    "position": [
+     0,
+     2.27,
+     0.56
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
     "material": "steel"
    }
   ]

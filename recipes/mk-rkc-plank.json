@@ -1,0 +1,114 @@
+{
+  "eml": "1.1",
+  "id": "mk-rkc-plank",
+  "title": "RKC Plank",
+  "instructions": "Brace the abdomen and squeeze the glutes while pressing the forearms into the floor. Keep the body still.",
+  "start": {
+    "pose": "upper-forearm-support",
+    "root": [
+      0,
+      -0.62577,
+      0.14611
+    ]
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start",
+      "pole": [
+        -0.33,
+        -0.934,
+        0.136
+      ],
+      "rotation": [
+        65.0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "start",
+      "pole": [
+        0.33,
+        -0.934,
+        0.136
+      ],
+      "rotation": [
+        65.0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "bothForearm",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 6.15,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "anteriorDeltoids",
+      "glutes"
+    ]
+  },
+  "camera": [
+    64,
+    17
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftForearm",
+      "offset": [
+        0.0498,
+        -0.027,
+        0.0173
+      ],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "support",
+      "landmark": "rightForearm",
+      "offset": [
+        -0.0495,
+        -0.0299,
+        0.0205
+      ],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "hinge",
+      "joint": "bothForearm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "min": -108,
+      "max": -73,
+      "maxSwing": 12
+    }
+  ]
+}

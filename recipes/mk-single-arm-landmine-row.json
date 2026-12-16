@@ -1,0 +1,144 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-hip-hinge",
+    "joints": {
+      "bothUpperArm": [
+        -58,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "leftUpperArm": [
+        -65,
+        0,
+        4
+      ],
+      "leftForearm": [
+        -7,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "position": [
+        0.26958652250691506,
+        0.2516925648609868,
+        1.566401041001812
+      ],
+      "rotation": [
+        0,
+        -75.93,
+        -90
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "landmine-base",
+      "position": [
+        0.26958652250691506,
+        0,
+        2.566401041001812
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            3,
+            0,
+            4
+          ],
+          "leftForearm": [
+            -80,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "bar": {
+          "position": [
+            0.27790431709035546,
+            0.3305345324045899,
+            1.3020665841309786
+          ],
+          "rotation": [
+            0,
+            -71.38,
+            -90
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [
+            0.26958652250691506,
+            0.2516925648609868,
+            1.566401041001812
+          ],
+          "rotation": [
+            0,
+            -75.93,
+            -90
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "trapezius",
+      "spinalErectors"
+    ]
+  },
+  "instructions": "Hold the free end of the anchored bar. Pull the loaded end toward the ribs and return it under control.",
+  "id": "mk-single-arm-landmine-row",
+  "title": "Bent Over One-Arm Long Bar Row"
+}

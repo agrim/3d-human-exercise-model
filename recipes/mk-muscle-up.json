@@ -1,0 +1,199 @@
+{
+  "eml": "1.1",
+  "id": "mk-muscle-up",
+  "title": "Muscle-up",
+  "instructions": "Pull the chest up to the bar. Pass the shoulders forward above it and press to a straight arm support. Reverse the transition.",
+  "start": {
+    "pose": "upper-overhand-hang-start",
+    "root": [
+      0,
+      0.164,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [
+        0,
+        2.11605,
+        0.15
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.31,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.31,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull-up",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-vertical-body-pull",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "turnover",
+      "seconds": 1.3,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            14,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            26,
+            0,
+            11
+          ],
+          "bothForearm": [
+            -92,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.97,
+          0.003
+        ]
+      }
+    },
+    {
+      "id": "support",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            15,
+            0,
+            7
+          ],
+          "bothForearm": [
+            -16,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          1.263,
+          0.037
+        ]
+      }
+    },
+    {
+      "id": "lower-chest",
+      "seconds": 1.3,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            14,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            26,
+            0,
+            11
+          ],
+          "bothForearm": [
+            -92,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.97,
+          0.003
+        ]
+      }
+    },
+    {
+      "id": "lower-chin",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-vertical-body-pull",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "forearms",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ]
+}

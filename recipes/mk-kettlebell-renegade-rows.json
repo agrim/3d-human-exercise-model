@@ -1,0 +1,116 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "high-plank",
+    "joints": {
+      "bothUpperArm": [
+        -73,
+        0,
+        6
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "pelvis": [
+        64,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.38,
+      0.12
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            6,
+            0,
+            9
+          ],
+          "leftForearm": [
+            -86,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "biceps",
+      "lateralDeltoids",
+      "forearms"
+    ]
+  },
+  "instructions": "Brace over the handles and pull one weight toward the hip. Reset it before changing sides.",
+  "id": "mk-kettlebell-renegade-rows",
+  "title": "Kettlebell Renegade Rows"
+}

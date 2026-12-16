@@ -1,0 +1,139 @@
+{
+  "eml": "1.1",
+  "id": "mk-smith-machine-bent-over-row",
+  "title": "Smith Machine Bent-Over Row",
+  "instructions": "Maintain the hinge. Pull the bar toward the lower ribs, then lower with straightening elbows.",
+  "start": {
+    "pose": "upper-barbell-row-start"
+  },
+  "equipment": [
+    {
+      "id": "weight",
+      "kind": "barbell",
+      "position": [
+        -0.00037,
+        0.43784,
+        0.3689
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.13886,
+          -2e-05,
+          0.00034
+        ],
+        "rightGrip": [
+          -0.13886,
+          2e-05,
+          -0.00034
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "smith-machine",
+      "position": [
+        0,
+        0,
+        0.25
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.066,
+        0.043,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.066,
+        0.043,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "weight",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "weight",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "row-to-torso",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "weight": {
+          "position": [
+            -0.00037,
+            0.81559,
+            0.1789
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.6,
+      "actions": [],
+      "items": {
+        "weight": {
+          "position": [
+            -0.00037,
+            0.43784,
+            0.3689
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "posteriorDeltoids"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ]
+}

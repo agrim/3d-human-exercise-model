@@ -1,0 +1,125 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        0,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -84,
+        0,
+        0
+      ],
+      "bothHand": [
+        16,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        0,
+        0,
+        0
+      ],
+      "rightForearm": [
+        -84,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            0,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -84,
+            0,
+            0
+          ],
+          "bothHand": [
+            -32,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            0,
+            0,
+            0
+          ],
+          "rightForearm": [
+            -84,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "instructions": "Rest the forearms over the thighs. Move the load through the wrists while keeping the elbows still.",
+  "id": "mk-loaded-wrist-flexor-eccentric",
+  "title": "Loaded Wrist-Flexor Eccentric"
+}

@@ -1,0 +1,220 @@
+{
+  "eml": "1.1",
+  "id": "mk-barbell-hack-squat",
+  "title": "Barbell Hack Squat",
+  "instructions": "Hold the bar behind the thighs and bend the knees to lower it. Stand with the arms long.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      },
+      "bothUpperArm": [
+        27,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -5,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothIndex3": [
+        -29.48,
+        -5.7,
+        2.79
+      ],
+      "bothThumbBase": [
+        -5.13,
+        -11.65,
+        -16.22
+      ],
+      "bothThumb1": [
+        -8.47,
+        -16.03,
+        -27.72
+      ],
+      "bothThumb2": [
+        -5.8,
+        -20.86,
+        -25.33
+      ],
+      "bothIndex1": [
+        -48.59,
+        -6.98,
+        5.0
+      ],
+      "bothIndex2": [
+        -63.41,
+        -10.86,
+        10.13
+      ],
+      "bothMiddle1": [
+        -48.8,
+        -4.86,
+        3.49
+      ],
+      "bothMiddle2": [
+        -63.89,
+        -4.75,
+        4.47
+      ],
+      "bothMiddle3": [
+        -29.9,
+        -2.46,
+        1.21
+      ],
+      "bothRing1": [
+        -48.97,
+        -1.92,
+        1.38
+      ],
+      "bothRing2": [
+        -63.99,
+        -1.39,
+        1.31
+      ],
+      "bothRing3": [
+        -29.92,
+        -2.26,
+        1.12
+      ],
+      "bothLittle1": [
+        -48.88,
+        3.88,
+        -2.79
+      ],
+      "bothLittle2": [
+        -63.89,
+        4.76,
+        -4.48
+      ],
+      "bothLittle3": [
+        -29.81,
+        3.45,
+        -1.7
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0.0,
+        0.81896,
+        -0.15763
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            23,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -5,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.57275,
+            -0.26686
+          ],
+          "controlPosition": [
+            0.0,
+            0.70276,
+            -0.21732
+          ]
+        }
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.81896,
+            -0.15763
+          ],
+          "controlPosition": [
+            0.0,
+            0.70276,
+            -0.21732
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

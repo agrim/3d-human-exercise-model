@@ -1,0 +1,180 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -43,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -105,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bell",
+      "kind": "kettlebell",
+      "position": [
+        0,
+        1.38,
+        0.299
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "left",
+      "seconds": 0.94,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -87,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -97,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "chest": [
+            0,
+            19,
+            -14
+          ]
+        }
+      },
+      "items": {
+        "bell": {
+          "position": [
+            0.299,
+            1.609,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "behind",
+      "seconds": 0.94,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -148,
+            0,
+            12
+          ],
+          "bothForearm": [
+            -101,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "bell": {
+          "position": [
+            0,
+            1.65,
+            -0.262
+          ]
+        }
+      }
+    },
+    {
+      "id": "right",
+      "seconds": 0.94,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -87,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -97,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "chest": [
+            0,
+            -19,
+            14
+          ]
+        }
+      },
+      "items": {
+        "bell": {
+          "position": [
+            -0.299,
+            1.609,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "front",
+      "seconds": 0.94,
+      "actions": [],
+      "items": {
+        "bell": {
+          "position": [
+            0,
+            1.38,
+            0.299
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "trapezius"
+    ]
+  },
+  "instructions": "Bring the weight around one side of the head, pass behind and return in front. Reverse direction on the next turn.",
+  "id": "mk-kettlebell-halo",
+  "title": "Kettlebell Halo"
+}

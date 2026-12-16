@@ -1,0 +1,92 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "supine",
+    "joints": {
+      "bothUpperArm": [
+        -74,
+        0,
+        14
+      ],
+      "bothForearm": [
+        -113,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.676,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "foam-roll",
+      "position": [
+        0,
+        0,
+        -0.34
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -17,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.3,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -17,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": []
+  },
+  "instructions": "Support the upper back on the roller and gently extend over it, then return.",
+  "id": "mk-thoracic-extension-over-foam-roller",
+  "title": "Thoracic Extension over Foam Roller"
+}

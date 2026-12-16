@@ -1,0 +1,156 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        -80,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.23
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        1.0831,
+        0.5972
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "cable-machine",
+      "position": [
+        0.28,
+        0,
+        1.29
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.88,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            14,
+            0,
+            14
+          ],
+          "bothForearm": [
+            -87,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.82447,
+            0.27222
+          ],
+          "controlPosition": [
+            0.0,
+            0.80613,
+            0.52865
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.0831,
+            0.5972
+          ],
+          "controlPosition": [
+            0.0,
+            0.80613,
+            0.52865
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids",
+      "trapezius"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "biceps",
+      "abdominals",
+      "obliques",
+      "spinalErectors"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Reach toward the pulley, then draw the elbow behind the torso. Let the shoulder blade glide as the arm extends.",
+  "id": "mk-wide-grip-seated-cable-row",
+  "title": "Wide-Grip Seated Cable Row"
+}

@@ -1,0 +1,123 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothThigh": [
+        -86,
+        0,
+        5
+      ],
+      "bothShin": [
+        15,
+        0,
+        0
+      ],
+      "bothFoot": [
+        6,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.29,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "leg-press-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "footplate",
+      "position": [
+        0.0,
+        0.51553,
+        0.94909
+      ],
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            39,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.4431,
+            0.9644
+          ],
+          "controlPosition": [
+            0.0,
+            0.48152,
+            0.9673
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.51553,
+            0.94909
+          ],
+          "controlPosition": [
+            0.0,
+            0.48152,
+            0.9673
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": [
+      "quadriceps",
+      "hamstrings"
+    ]
+  },
+  "instructions": "Hold the knee angle still. Point the toes to move the footplate, then lower the heels.",
+  "id": "mk-horizontal-leg-press-calf-press",
+  "title": "Calf Press"
+}

@@ -1,0 +1,120 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-flat-bench",
+    "joints": {
+      "bothUpperArm": [
+        -3,
+        0,
+        23
+      ],
+      "bothForearm": [
+        -87,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "chest-press-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-3",
+      "kind": "machine-handle",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -90,
+            0,
+            3
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "pectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "Press along the line of the handles from the chest and return with the shoulders supported.",
+  "id": "mk-lever-lying-chest-press-plate-loaded",
+  "title": "Lever Lying Chest Press (plate loaded)"
+}

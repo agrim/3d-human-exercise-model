@@ -1,0 +1,86 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "supine",
+    "joints": {
+      "bothUpperArm": [
+        -45,
+        0,
+        -7
+      ],
+      "bothForearm": [
+        -126,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.12,
+          0.18
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            44,
+            0,
+            0
+          ],
+          "chest": [
+            31,
+            0,
+            0
+          ],
+          "neck": [
+            12,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "instructions": "Curl up to a seated position, then roll back down under control.",
+  "id": "mk-dumbbell-situp",
+  "title": "Dumbbell Situp"
+}

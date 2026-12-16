@@ -1,0 +1,163 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "pelvis": [
+        -36,
+        0,
+        0
+      ],
+      "bothFoot": [
+        36,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -81,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.13188721756191757,
+      -0.47669383960919576
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "wall",
+      "position": [
+        0,
+        0,
+        1.14
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "rolled-towel",
+      "position": [
+        0,
+        1.38,
+        1.1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "draw",
+      "seconds": 1.38,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -16,
+            0,
+            0
+          ],
+          "bothFoot": [
+            16,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            7,
+            0,
+            7
+          ],
+          "bothForearm": [
+            -82,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.008416764594023407,
+          -0.22354189556758633
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.38,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "lateralDeltoids",
+      "trapezius",
+      "forearms"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Drive the elbows back, bringing the chest toward the handles. Straighten the arms to return.",
+  "id": "mk-towel-doorframe-row",
+  "title": "Towel Doorframe Row"
+}

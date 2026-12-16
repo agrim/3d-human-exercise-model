@@ -1,0 +1,57 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        -24,
+        0,
+        7
+      ],
+      "leftShin": [
+        57,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes",
+      "quadriceps"
+    ],
+    "secondary": [
+      "gastrocnemius",
+      "soleus",
+      "abdominals",
+      "obliques",
+      "hamstrings",
+      "adductors",
+      "tibialisAnterior"
+    ]
+  },
+  "instructions": "Keep one foot raised. Hold the trunk still over the supporting leg.",
+  "id": "mk-single-leg-balance",
+  "title": "Single-Leg Balance (Ankle Proprioception)"
+}

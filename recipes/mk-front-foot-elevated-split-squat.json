@@ -1,0 +1,150 @@
+{
+  "eml": "1.1",
+  "id": "mk-front-foot-elevated-split-squat",
+  "title": "Front-Foot-Elevated Split Squat",
+  "instructions": "Keep the front foot raised on the support. Let the weights hang beside the hips. Keep the feet in a fixed split stance. Lower vertically between them, then extend the front knee and hip.",
+  "start": {
+    "pose": "split-stance",
+    "root": [
+      0,
+      -0.14,
+      0
+    ],
+    "joints": {
+      "rightToe": [
+        -42,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        0,
+        0,
+        9
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "balance-block",
+      "position": [
+        0.14,
+        0,
+        0.32
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.053000000000000005,
+          0.29
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.13,
+          0.003,
+          -0.28
+        ]
+      },
+      "pole": [
+        -0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        42,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-split-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ]
+}

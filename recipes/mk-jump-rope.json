@@ -1,0 +1,235 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -12,
+        0,
+        7
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "load",
+      "seconds": 0.51,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -9.804999999999998,
+            0,
+            6
+          ],
+          "bothShin": [
+            13.504999999999997,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -3.6999999999999993,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -11,
+            0,
+            22
+          ],
+          "bothForearm": [
+            -22,
+            0,
+            0
+          ],
+          "bothHand": [
+            48,
+            0,
+            0
+          ],
+          "spine": [
+            5.179999999999999,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.012000000000000004,
+          0
+        ]
+      }
+    },
+    {
+      "id": "take-off",
+      "seconds": 0.44,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -3,
+            0,
+            5
+          ],
+          "bothShin": [
+            18,
+            0,
+            0
+          ],
+          "bothFoot": [
+            17,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -11,
+            0,
+            22
+          ],
+          "bothForearm": [
+            -22,
+            0,
+            0
+          ],
+          "bothHand": [
+            -51,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0.0,
+          0.126,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "land",
+      "seconds": 0.45,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -9.804999999999998,
+            0,
+            6
+          ],
+          "bothShin": [
+            13.504999999999997,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -3.6999999999999993,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            22,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -18,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            5.179999999999999,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.012000000000000004,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 0.59,
+      "actions": [],
+      "detail": {
+        "root": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": [
+      "quadriceps",
+      "lateralDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Turn the handles with the wrists and use low, rhythmic hops.",
+  "id": "mk-jump-rope",
+  "title": "Jump Rope"
+}

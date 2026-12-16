@@ -1,0 +1,170 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -91,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -10,
+        0,
+        4
+      ],
+      "bothShin": [
+        5,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -10,
+        0,
+        30
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.71,
+      0.05
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -109,
+            0,
+            0
+          ],
+          "bothThigh": [
+            13,
+            0,
+            4
+          ],
+          "bothShin": [
+            16,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.51,
+          0.04
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "spinalErectors"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Press down through the suspended heels to raise the pelvis. Lower slowly.",
+  "id": "mk-suspension-hip-press",
+  "title": "Suspension Hip Press"
+}

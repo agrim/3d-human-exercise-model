@@ -1,0 +1,184 @@
+{
+  "eml": "1.1",
+  "id": "mk-single-leg-barbell-squat",
+  "title": "One Leg Barbell Squat",
+  "instructions": "Balance the bar across the shoulders. Sit back toward the box on one leg and rise with the other foot clear.",
+  "start": {
+    "pose": "split-stance",
+    "root": [
+      0,
+      -0.14,
+      0
+    ],
+    "joints": {
+      "rightToe": [
+        -42,
+        0,
+        0
+      ],
+      "leftForearm": [
+        -97.61,
+        55.67,
+        60.83
+      ],
+      "rightForearm": [
+        -97.61,
+        -55.67,
+        -60.83
+      ],
+      "leftUpperArm": [
+        10.01,
+        109.47,
+        9.95
+      ],
+      "rightUpperArm": [
+        10.01,
+        -109.47,
+        -9.95
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ],
+      "rightThigh": [
+        -56,
+        0,
+        5
+      ],
+      "rightShin": [
+        17,
+        0,
+        0
+      ],
+      "rightFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.275,
+          -0.083
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.38
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.003,
+          0.29
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-split-lower",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "rightThigh": [
+            -106,
+            0,
+            5
+          ],
+          "rightShin": [
+            14,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ]
+}

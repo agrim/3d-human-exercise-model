@@ -1,0 +1,106 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        90,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -158,
+        0,
+        20
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        0,
+        0,
+        3
+      ],
+      "bothShin": [
+        9,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -17,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.716,
+      0.05
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "spread",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -175,
+            0,
+            78
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "chest": [
+            -6,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "trapezius",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "instructions": "Reach overhead in a Y, open into a T and return overhead with the elbows long.",
+  "id": "mk-prone-y-t-raises",
+  "title": "Prone Y-T Raises"
+}

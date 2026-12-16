@@ -1,0 +1,141 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -9,
+        0,
+        -8
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        73,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        0.83499,
+        0.19262
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.29,
+        0,
+        0.92
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.085,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -19,
+            0,
+            -7
+          ],
+          "bothForearm": [
+            -111,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.39341,
+            0.25922
+          ],
+          "controlPosition": [
+            0.0,
+            1.10642,
+            0.53348
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.83499,
+            0.19262
+          ],
+          "controlPosition": [
+            0.0,
+            1.10642,
+            0.53348
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": [
+      "biceps"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Keep the upper arm still and bend the elbow to bring the handle toward the shoulder. Extend slowly.",
+  "id": "mk-cable-bar-reverse-grip-curl",
+  "title": "Cable Bar Reverse Grip Curl"
+}

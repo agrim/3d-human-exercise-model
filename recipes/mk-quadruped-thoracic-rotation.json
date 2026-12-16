@@ -1,0 +1,82 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "quadruped",
+    "joints": {
+      "leftUpperArm": [
+        -48,
+        0,
+        45
+      ],
+      "leftForearm": [
+        -82,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "rotate",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            0,
+            -37,
+            0
+          ],
+          "leftUpperArm": [
+            -31,
+            0,
+            48
+          ],
+          "leftForearm": [
+            -107,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "instructions": "Place one hand near the head. Rotate that elbow toward the ceiling and return.",
+  "id": "mk-quadruped-thoracic-rotation",
+  "title": "Quadruped Thoracic Rotation"
+}

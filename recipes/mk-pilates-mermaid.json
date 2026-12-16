@@ -1,0 +1,151 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "bothThigh": [
+        -89,
+        0,
+        41
+      ],
+      "bothShin": [
+        89,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "leftThigh": [
+        -82,
+        38,
+        45
+      ],
+      "rightThigh": [
+        -88,
+        -28,
+        -46
+      ],
+      "leftUpperArm": [
+        -50,
+        0,
+        8
+      ],
+      "leftForearm": [
+        -29,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.687,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "arc",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            0,
+            0,
+            -28
+          ],
+          "chest": [
+            0,
+            0,
+            -20
+          ],
+          "rightUpperArm": [
+            -157,
+            0,
+            8
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            0,
+            0,
+            -28
+          ],
+          "chest": [
+            0,
+            0,
+            -20
+          ],
+          "rightUpperArm": [
+            -157,
+            0,
+            8
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques",
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "Sit with the knees folded. Arc one arm overhead as the trunk bends to the side.",
+  "id": "mk-pilates-mermaid",
+  "title": "Mermaid"
+}

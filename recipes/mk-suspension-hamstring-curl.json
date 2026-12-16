@@ -1,0 +1,169 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -91,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -10,
+        0,
+        4
+      ],
+      "bothShin": [
+        5,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -10,
+        0,
+        30
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.71,
+      0.05
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -109,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -19,
+            0,
+            3
+          ],
+          "bothShin": [
+            86,
+            0,
+            0
+          ],
+          "bothFoot": [
+            29,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.51,
+          0.04
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "glutes",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Press the heels into the support. Lift the pelvis and draw the heels toward the hips, then extend.",
+  "id": "mk-suspension-hamstring-curl",
+  "title": "Suspension Hamstring Curl"
+}

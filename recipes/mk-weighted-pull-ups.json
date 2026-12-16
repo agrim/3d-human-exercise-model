@@ -1,0 +1,134 @@
+{
+  "eml": "1.1",
+  "id": "mk-weighted-pull-ups",
+  "title": "Weighted Pull Ups",
+  "instructions": "Keep the hanging load still. Begin with a long hang. Draw the elbows down, bring the chest toward the bar and lower.",
+  "start": {
+    "pose": "upper-overhand-hang-start",
+    "root": [
+      0,
+      0.164,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [
+        0,
+        2.11605,
+        0.15
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.31,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.31,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "weight-plate",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          -0.31,
+          0.134
+        ]
+      },
+      "rotation": [
+        90,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "belt-pad",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull-up",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-vertical-body-pull",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "forearms",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "kind": "cable"
+    }
+  ]
+}

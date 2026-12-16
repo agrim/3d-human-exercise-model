@@ -1,0 +1,176 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-flat-bench",
+    "joints": {
+      "bothUpperArm": [
+        2,
+        0,
+        27
+      ],
+      "bothForearm": [
+        -84,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "cable-machine",
+      "position": [
+        0.91,
+        0,
+        -0.44
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.09,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-3",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-4",
+      "kind": "cable-machine",
+      "position": [
+        -0.91,
+        0,
+        -0.44
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.09,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -87,
+            0,
+            -6
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "pectorals"
+    ],
+    "secondary": [
+      "triceps"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    },
+    {
+      "from": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-4",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Press away from the chest, straighten the working arm and return slowly.",
+  "id": "mk-cable-bench-press",
+  "title": "Cable Bench Press"
+}

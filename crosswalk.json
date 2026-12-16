@@ -3,9 +3,94 @@
   "attribution": "Exercise data by MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into ID and slug links to independent EML recipes.",
   "entries": [
     {
+      "id": "1",
+      "slug": "abdominals-stretch-variation-four",
+      "recipe": "integrations/movekit/recipes/mk-abdominals-stretch-variation-four.json"
+    },
+    {
+      "id": "2",
+      "slug": "abdominals-stretch-variation-one",
+      "recipe": "integrations/movekit/recipes/mk-abdominals-stretch-variation-one.json"
+    },
+    {
+      "id": "3",
+      "slug": "abdominals-stretch-variation-three",
+      "recipe": "integrations/movekit/recipes/mk-abdominals-stretch-variation-three.json"
+    },
+    {
+      "id": "4",
+      "slug": "abdominals-stretch-variation-two",
+      "recipe": "integrations/movekit/recipes/mk-abdominals-stretch-variation-two.json"
+    },
+    {
+      "id": "5",
+      "slug": "band-curl",
+      "recipe": "integrations/movekit/recipes/mk-band-curl.json"
+    },
+    {
+      "id": "6",
+      "slug": "band-high-face-pull",
+      "recipe": "integrations/movekit/recipes/mk-band-high-face-pull.json"
+    },
+    {
+      "id": "7",
+      "slug": "band-hip-abduction",
+      "recipe": "integrations/movekit/recipes/mk-band-hip-abduction.json"
+    },
+    {
+      "id": "8",
+      "slug": "band-kneeling-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-band-kneeling-pulldown.json"
+    },
+    {
+      "id": "9",
+      "slug": "band-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-band-lateral-raise.json"
+    },
+    {
+      "id": "10",
+      "slug": "band-pullover",
+      "recipe": "integrations/movekit/recipes/mk-band-pullover.json"
+    },
+    {
+      "id": "11",
+      "slug": "band-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-band-romanian-deadlift.json"
+    },
+    {
       "id": "12",
       "slug": "band-row",
       "recipe": "exercises/band-row.json"
+    },
+    {
+      "id": "13",
+      "slug": "band-seated-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-band-seated-pulldown.json"
+    },
+    {
+      "id": "14",
+      "slug": "band-shrug",
+      "recipe": "integrations/movekit/recipes/mk-band-shrug.json"
+    },
+    {
+      "id": "15",
+      "slug": "band-single-arm-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-band-single-arm-lateral-raise.json"
+    },
+    {
+      "id": "16",
+      "slug": "band-wood-chopper",
+      "recipe": "integrations/movekit/recipes/mk-band-wood-chopper.json"
+    },
+    {
+      "id": "17",
+      "slug": "barbell-banded-back-squat",
+      "recipe": "integrations/movekit/recipes/mk-barbell-banded-back-squat.json"
+    },
+    {
+      "id": "18",
+      "slug": "barbell-behind-the-back-30-degree-shrug",
+      "recipe": "integrations/movekit/recipes/mk-barbell-behind-the-back-30-degree-shrug.json"
     },
     {
       "id": "19",
@@ -16,6 +101,11 @@
       "id": "20",
       "slug": "barbell-bent-over-row",
       "recipe": "exercises/row.json"
+    },
+    {
+      "id": "21",
+      "slug": "barbell-clean-and-press",
+      "recipe": "integrations/movekit/recipes/mk-barbell-clean-and-press.json"
     },
     {
       "id": "22",
@@ -33,9 +123,29 @@
       "recipe": "exercises/deadlift.json"
     },
     {
+      "id": "25",
+      "slug": "barbell-drag-curl",
+      "recipe": "integrations/movekit/recipes/mk-barbell-drag-curl.json"
+    },
+    {
+      "id": "26",
+      "slug": "barbell-front-rack-step-up-knee-drive",
+      "recipe": "integrations/movekit/recipes/mk-barbell-front-rack-step-up-knee-drive.json"
+    },
+    {
+      "id": "27",
+      "slug": "barbell-high-incline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-barbell-high-incline-bench-press.json"
+    },
+    {
       "id": "28",
       "slug": "barbell-incline-bench-press",
       "recipe": "exercises/incline-bench-press.json"
+    },
+    {
+      "id": "29",
+      "slug": "barbell-muscle-snatch",
+      "recipe": "integrations/movekit/recipes/mk-barbell-muscle-snatch.json"
     },
     {
       "id": "30",
@@ -43,9 +153,109 @@
       "recipe": "exercises/overhead-press.json"
     },
     {
+      "id": "31",
+      "slug": "barbell-power-snatch",
+      "recipe": "integrations/movekit/recipes/mk-barbell-power-snatch.json"
+    },
+    {
+      "id": "32",
+      "slug": "barbell-pullover",
+      "recipe": "integrations/movekit/recipes/mk-barbell-pullover.json"
+    },
+    {
+      "id": "33",
+      "slug": "barbell-rack-pull",
+      "recipe": "integrations/movekit/recipes/mk-barbell-rack-pull.json"
+    },
+    {
+      "id": "34",
+      "slug": "barbell-shrug",
+      "recipe": "integrations/movekit/recipes/mk-barbell-shrug.json"
+    },
+    {
+      "id": "35",
+      "slug": "barbell-snatch",
+      "recipe": "integrations/movekit/recipes/mk-barbell-snatch.json"
+    },
+    {
+      "id": "36",
+      "slug": "barbell-spinal-jefferson-curl",
+      "recipe": "integrations/movekit/recipes/mk-barbell-spinal-jefferson-curl.json"
+    },
+    {
+      "id": "37",
+      "slug": "barbell-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-barbell-split-squat.json"
+    },
+    {
       "id": "38",
       "slug": "barbell-squat",
       "recipe": "exercises/squat.json"
+    },
+    {
+      "id": "39",
+      "slug": "barbell-step-up-knee-drive",
+      "recipe": "integrations/movekit/recipes/mk-barbell-step-up-knee-drive.json"
+    },
+    {
+      "id": "40",
+      "slug": "barbell-stiff-leg-deadlifts",
+      "recipe": "integrations/movekit/recipes/mk-barbell-stiff-leg-deadlifts.json"
+    },
+    {
+      "id": "41",
+      "slug": "barbell-thruster",
+      "recipe": "integrations/movekit/recipes/mk-barbell-thruster.json"
+    },
+    {
+      "id": "42",
+      "slug": "barbell-upright-row",
+      "recipe": "integrations/movekit/recipes/mk-barbell-upright-row.json"
+    },
+    {
+      "id": "43",
+      "slug": "barbell-wrist-curl",
+      "recipe": "integrations/movekit/recipes/mk-barbell-wrist-curl.json"
+    },
+    {
+      "id": "44",
+      "slug": "bench-dips",
+      "recipe": "integrations/movekit/recipes/mk-bench-dips.json"
+    },
+    {
+      "id": "45",
+      "slug": "bodyweight-alternating-lateral-lunge",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-alternating-lateral-lunge.json"
+    },
+    {
+      "id": "46",
+      "slug": "bodyweight-alternating-reverse-lunges",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-alternating-reverse-lunges.json"
+    },
+    {
+      "id": "47",
+      "slug": "bodyweight-box-squat",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-box-squat.json"
+    },
+    {
+      "id": "48",
+      "slug": "bodyweight-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-deadlift.json"
+    },
+    {
+      "id": "49",
+      "slug": "bodyweight-donkey-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-donkey-calf-raise.json"
+    },
+    {
+      "id": "50",
+      "slug": "bodyweight-elevated-push-up",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-elevated-push-up.json"
+    },
+    {
+      "id": "51",
+      "slug": "bodyweight-hip-abduction",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-hip-abduction.json"
     },
     {
       "id": "52",
@@ -63,9 +273,19 @@
       "recipe": "exercises/russian-twist.json"
     },
     {
+      "id": "55",
+      "slug": "bodyweight-spinal-jefferson-curl",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-spinal-jefferson-curl.json"
+    },
+    {
       "id": "56",
       "slug": "bodyweight-squat",
       "recipe": "exercises/bodyweight-squat.json"
+    },
+    {
+      "id": "57",
+      "slug": "box-jump",
+      "recipe": "integrations/movekit/recipes/mk-box-jump.json"
     },
     {
       "id": "58",
@@ -78,14 +298,59 @@
       "recipe": "exercises/burpee.json"
     },
     {
+      "id": "60",
+      "slug": "cable-30-degree-shrug",
+      "recipe": "integrations/movekit/recipes/mk-cable-30-degree-shrug.json"
+    },
+    {
       "id": "61",
       "slug": "cable-bar-curl",
       "recipe": "exercises/cable-curl.json"
     },
     {
+      "id": "62",
+      "slug": "cable-bar-face-pull",
+      "recipe": "integrations/movekit/recipes/mk-cable-bar-face-pull.json"
+    },
+    {
       "id": "63",
       "slug": "cable-bar-pushdown",
       "recipe": "exercises/bar-triceps-pushdown.json"
+    },
+    {
+      "id": "64",
+      "slug": "cable-bench-chest-fly",
+      "recipe": "integrations/movekit/recipes/mk-cable-bench-chest-fly.json"
+    },
+    {
+      "id": "65",
+      "slug": "cable-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-bench-press.json"
+    },
+    {
+      "id": "66",
+      "slug": "cable-bench-straight-leg-kickback",
+      "recipe": "integrations/movekit/recipes/mk-cable-bench-straight-leg-kickback.json"
+    },
+    {
+      "id": "67",
+      "slug": "cable-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-chest-press.json"
+    },
+    {
+      "id": "68",
+      "slug": "cable-decline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-decline-bench-press.json"
+    },
+    {
+      "id": "69",
+      "slug": "cable-incline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-incline-bench-press.json"
+    },
+    {
+      "id": "70",
+      "slug": "cable-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-overhead-press.json"
     },
     {
       "id": "71",
@@ -98,9 +363,64 @@
       "recipe": "exercises/face-pull.json"
     },
     {
+      "id": "73",
+      "slug": "cable-rope-kneeling-face-pull",
+      "recipe": "integrations/movekit/recipes/mk-cable-rope-kneeling-face-pull.json"
+    },
+    {
       "id": "74",
       "slug": "cable-rope-pushdown",
       "recipe": "exercises/rope-triceps-pushdown.json"
+    },
+    {
+      "id": "75",
+      "slug": "cable-row-bar-standing-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-row-bar-standing-row.json"
+    },
+    {
+      "id": "76",
+      "slug": "cable-seated-rope-face-pull",
+      "recipe": "integrations/movekit/recipes/mk-cable-seated-rope-face-pull.json"
+    },
+    {
+      "id": "77",
+      "slug": "cable-side-bend",
+      "recipe": "integrations/movekit/recipes/mk-cable-side-bend.json"
+    },
+    {
+      "id": "78",
+      "slug": "cable-single-arm-neutral-grip-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-single-arm-neutral-grip-row.json"
+    },
+    {
+      "id": "79",
+      "slug": "cable-single-arm-rope-pushdown",
+      "recipe": "integrations/movekit/recipes/mk-cable-single-arm-rope-pushdown.json"
+    },
+    {
+      "id": "80",
+      "slug": "cable-single-arm-underhand-grip-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-single-arm-underhand-grip-row.json"
+    },
+    {
+      "id": "81",
+      "slug": "cable-standing-low-to-high-wood-chopper",
+      "recipe": "integrations/movekit/recipes/mk-cable-standing-low-to-high-wood-chopper.json"
+    },
+    {
+      "id": "82",
+      "slug": "cable-standing-single-arm-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-standing-single-arm-chest-press.json"
+    },
+    {
+      "id": "83",
+      "slug": "cable-supinating-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-supinating-row.json"
+    },
+    {
+      "id": "84",
+      "slug": "cable-wood-chopper",
+      "recipe": "integrations/movekit/recipes/mk-cable-wood-chopper.json"
     },
     {
       "id": "85",
@@ -108,9 +428,29 @@
       "recipe": "exercises/chin-up.json"
     },
     {
+      "id": "86",
+      "slug": "decline-push-up",
+      "recipe": "integrations/movekit/recipes/mk-decline-push-up.json"
+    },
+    {
+      "id": "87",
+      "slug": "diamond-push-ups",
+      "recipe": "integrations/movekit/recipes/mk-diamond-push-ups.json"
+    },
+    {
+      "id": "88",
+      "slug": "dumbbell-alternating-forward-lunge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-alternating-forward-lunge.json"
+    },
+    {
       "id": "89",
       "slug": "dumbbell-bench-press",
       "recipe": "exercises/dumbbell-bench-press.json"
+    },
+    {
+      "id": "90",
+      "slug": "dumbbell-bulgarian-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-bulgarian-split-squat.json"
     },
     {
       "id": "91",
@@ -123,9 +463,39 @@
       "recipe": "exercises/concentration-curl.json"
     },
     {
+      "id": "93",
+      "slug": "dumbbell-cross-body-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-cross-body-romanian-deadlift.json"
+    },
+    {
       "id": "94",
       "slug": "dumbbell-curl",
       "recipe": "exercises/dumbbell-curl.json"
+    },
+    {
+      "id": "95",
+      "slug": "dumbbell-decline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-decline-bench-press.json"
+    },
+    {
+      "id": "96",
+      "slug": "dumbbell-decline-chest-fly",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-decline-chest-fly.json"
+    },
+    {
+      "id": "97",
+      "slug": "dumbbell-decline-skullcrusher",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-decline-skullcrusher.json"
+    },
+    {
+      "id": "98",
+      "slug": "dumbbell-feet-elevated-glute-bridge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-feet-elevated-glute-bridge.json"
+    },
+    {
+      "id": "99",
+      "slug": "dumbbell-figure-four-heels-elevated-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-figure-four-heels-elevated-hip-thrust.json"
     },
     {
       "id": "100",
@@ -133,9 +503,44 @@
       "recipe": "exercises/dumbbell-front-raise.json"
     },
     {
+      "id": "101",
+      "slug": "dumbbell-goblet-alternating-curtsy-lunge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-goblet-alternating-curtsy-lunge.json"
+    },
+    {
+      "id": "102",
+      "slug": "dumbbell-goblet-bulgarian-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-goblet-bulgarian-split-squat.json"
+    },
+    {
+      "id": "103",
+      "slug": "dumbbell-goblet-forward-lunge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-goblet-forward-lunge.json"
+    },
+    {
+      "id": "104",
+      "slug": "dumbbell-goblet-reverse-lunge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-goblet-reverse-lunge.json"
+    },
+    {
+      "id": "105",
+      "slug": "dumbbell-goblet-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-goblet-split-squat.json"
+    },
+    {
+      "id": "106",
+      "slug": "dumbbell-goblet-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-goblet-squat.json"
+    },
+    {
       "id": "107",
       "slug": "dumbbell-hammer-curl",
       "recipe": "exercises/hammer-curl.json"
+    },
+    {
+      "id": "108",
+      "slug": "dumbbell-heels-elevated-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-heels-elevated-hip-thrust.json"
     },
     {
       "id": "109",
@@ -143,9 +548,24 @@
       "recipe": "exercises/incline-dumbbell-press.json"
     },
     {
+      "id": "110",
+      "slug": "dumbbell-incline-chest-fly",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-incline-chest-fly.json"
+    },
+    {
       "id": "111",
       "slug": "dumbbell-incline-curl",
       "recipe": "exercises/incline-dumbbell-curl.json"
+    },
+    {
+      "id": "112",
+      "slug": "dumbbell-incline-front-raise",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-incline-front-raise.json"
+    },
+    {
+      "id": "113",
+      "slug": "dumbbell-incline-hammer-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-incline-hammer-curl.json"
     },
     {
       "id": "114",
@@ -153,9 +573,39 @@
       "recipe": "exercises/dumbbell-lateral-raise.json"
     },
     {
+      "id": "115",
+      "slug": "dumbbell-laying-reverse-fly",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-laying-reverse-fly.json"
+    },
+    {
+      "id": "116",
+      "slug": "dumbbell-leg-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-leg-curl.json"
+    },
+    {
+      "id": "117",
+      "slug": "dumbbell-preacher-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-preacher-curl.json"
+    },
+    {
       "id": "118",
       "slug": "dumbbell-rear-delt-fly",
       "recipe": "exercises/bent-over-rear-delt-fly.json"
+    },
+    {
+      "id": "119",
+      "slug": "dumbbell-row-bilateral",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-row-bilateral.json"
+    },
+    {
+      "id": "120",
+      "slug": "dumbbell-row-unilateral",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-row-unilateral.json"
+    },
+    {
+      "id": "121",
+      "slug": "dumbbell-russian-twist",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-russian-twist.json"
     },
     {
       "id": "122",
@@ -168,9 +618,34 @@
       "recipe": "exercises/overhead-dumbbell-triceps-extension.json"
     },
     {
+      "id": "124",
+      "slug": "dumbbell-seated-rear-delt-fly",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-seated-rear-delt-fly.json"
+    },
+    {
+      "id": "125",
+      "slug": "dumbbell-seated-shrug",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-seated-shrug.json"
+    },
+    {
       "id": "126",
       "slug": "dumbbell-shrug",
       "recipe": "exercises/dumbbell-shrug.json"
+    },
+    {
+      "id": "127",
+      "slug": "dumbbell-side-bend",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-side-bend.json"
+    },
+    {
+      "id": "128",
+      "slug": "dumbbell-single-arm-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-arm-chest-press.json"
+    },
+    {
+      "id": "129",
+      "slug": "dumbbell-single-arm-clean-and-press",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-arm-clean-and-press.json"
     },
     {
       "id": "130",
@@ -178,14 +653,69 @@
       "recipe": "exercises/single-arm-dumbbell-row.json"
     },
     {
+      "id": "131",
+      "slug": "dumbbell-single-leg-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-leg-calf-raise.json"
+    },
+    {
+      "id": "132",
+      "slug": "dumbbell-situp",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-situp.json"
+    },
+    {
       "id": "133",
       "slug": "dumbbell-skullcrusher",
       "recipe": "exercises/lying-dumbbell-triceps-extension.json"
     },
     {
+      "id": "134",
+      "slug": "dumbbell-spinal-jefferson-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-spinal-jefferson-curl.json"
+    },
+    {
+      "id": "135",
+      "slug": "dumbbell-standing-single-arm-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-standing-single-arm-curl.json"
+    },
+    {
+      "id": "136",
+      "slug": "dumbbell-standing-single-arm-hammer-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-standing-single-arm-hammer-curl.json"
+    },
+    {
+      "id": "137",
+      "slug": "dumbbell-sumo-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-sumo-squat.json"
+    },
+    {
+      "id": "138",
+      "slug": "dumbbell-superman",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-superman.json"
+    },
+    {
       "id": "139",
       "slug": "dumbbell-thruster",
       "recipe": "exercises/dumbbell-thruster.json"
+    },
+    {
+      "id": "140",
+      "slug": "dumbbell-tricep-kickback",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-tricep-kickback.json"
+    },
+    {
+      "id": "141",
+      "slug": "dumbbell-upright-row",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-upright-row.json"
+    },
+    {
+      "id": "142",
+      "slug": "dumbbell-wrist-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-wrist-curl.json"
+    },
+    {
+      "id": "143",
+      "slug": "dumbbell-wrist-extension",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-wrist-extension.json"
     },
     {
       "id": "144",
@@ -198,9 +728,19 @@
       "recipe": "exercises/preacher-curl.json"
     },
     {
+      "id": "146",
+      "slug": "ez-bar-reverse-preacher-curl",
+      "recipe": "integrations/movekit/recipes/mk-ez-bar-reverse-preacher-curl.json"
+    },
+    {
       "id": "147",
       "slug": "forward-lunge",
       "recipe": "exercises/lunge.json"
+    },
+    {
+      "id": "148",
+      "slug": "good-mornings",
+      "recipe": "integrations/movekit/recipes/mk-good-mornings.json"
     },
     {
       "id": "149",
@@ -223,14 +763,154 @@
       "recipe": "exercises/inverted-row.json"
     },
     {
+      "id": "153",
+      "slug": "jump-squats",
+      "recipe": "integrations/movekit/recipes/mk-jump-squats.json"
+    },
+    {
+      "id": "154",
+      "slug": "kettlebell-alternating-curtsy-lunge",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-alternating-curtsy-lunge.json"
+    },
+    {
+      "id": "155",
+      "slug": "kettlebell-assisted-bulgarian-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-assisted-bulgarian-split-squat.json"
+    },
+    {
+      "id": "156",
+      "slug": "kettlebell-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-bench-press.json"
+    },
+    {
+      "id": "157",
+      "slug": "kettlebell-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-calf-raise.json"
+    },
+    {
+      "id": "158",
+      "slug": "kettlebell-curl",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-curl.json"
+    },
+    {
+      "id": "159",
+      "slug": "kettlebell-farmers-carry",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-farmers-carry.json"
+    },
+    {
+      "id": "160",
+      "slug": "kettlebell-front-raise",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-front-raise.json"
+    },
+    {
+      "id": "161",
+      "slug": "kettlebell-goblet-curl",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-goblet-curl.json"
+    },
+    {
+      "id": "162",
+      "slug": "kettlebell-gorilla-row",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-gorilla-row.json"
+    },
+    {
+      "id": "163",
+      "slug": "kettlebell-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-hip-thrust.json"
+    },
+    {
+      "id": "164",
+      "slug": "kettlebell-incline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-incline-bench-press.json"
+    },
+    {
+      "id": "165",
+      "slug": "kettlebell-push-press",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-push-press.json"
+    },
+    {
+      "id": "166",
+      "slug": "kettlebell-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-romanian-deadlift.json"
+    },
+    {
+      "id": "167",
+      "slug": "kettlebell-row",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-row.json"
+    },
+    {
+      "id": "168",
+      "slug": "kettlebell-row-single",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-row-single.json"
+    },
+    {
+      "id": "169",
+      "slug": "kettlebell-seated-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-seated-overhead-press.json"
+    },
+    {
+      "id": "170",
+      "slug": "kettlebell-shrug",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-shrug.json"
+    },
+    {
+      "id": "171",
+      "slug": "kettlebell-single-arm-row",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-single-arm-row.json"
+    },
+    {
+      "id": "172",
+      "slug": "kettlebell-spinal-jefferson-curl",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-spinal-jefferson-curl.json"
+    },
+    {
+      "id": "173",
+      "slug": "kettlebell-sumo-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-sumo-deadlift.json"
+    },
+    {
       "id": "174",
       "slug": "kettlebell-swing",
       "recipe": "exercises/kettlebell-swing.json"
     },
     {
+      "id": "175",
+      "slug": "kettlebell-thruster",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-thruster.json"
+    },
+    {
+      "id": "176",
+      "slug": "kettlebell-windmill",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-windmill.json"
+    },
+    {
+      "id": "177",
+      "slug": "landmine-t-bar-rows",
+      "recipe": "integrations/movekit/recipes/mk-landmine-t-bar-rows.json"
+    },
+    {
+      "id": "178",
+      "slug": "machine-45-degree-back-extension",
+      "recipe": "integrations/movekit/recipes/mk-machine-45-degree-back-extension.json"
+    },
+    {
+      "id": "179",
+      "slug": "machine-cable-v-bar-push-downs",
+      "recipe": "integrations/movekit/recipes/mk-machine-cable-v-bar-push-downs.json"
+    },
+    {
       "id": "180",
       "slug": "machine-chest-press",
       "recipe": "exercises/machine-chest-press.json"
+    },
+    {
+      "id": "181",
+      "slug": "machine-crunch",
+      "recipe": "integrations/movekit/recipes/mk-machine-crunch.json"
+    },
+    {
+      "id": "182",
+      "slug": "machine-dips",
+      "recipe": "integrations/movekit/recipes/mk-machine-dips.json"
     },
     {
       "id": "183",
@@ -253,14 +933,54 @@
       "recipe": "exercises/pec-deck.json"
     },
     {
+      "id": "187",
+      "slug": "machine-front-military-press",
+      "recipe": "integrations/movekit/recipes/mk-machine-front-military-press.json"
+    },
+    {
+      "id": "188",
+      "slug": "machine-plate-loaded-leg-extension",
+      "recipe": "integrations/movekit/recipes/mk-machine-plate-loaded-leg-extension.json"
+    },
+    {
+      "id": "189",
+      "slug": "machine-plate-loaded-t-bar-row",
+      "recipe": "integrations/movekit/recipes/mk-machine-plate-loaded-t-bar-row.json"
+    },
+    {
+      "id": "190",
+      "slug": "machine-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-machine-pulldown.json"
+    },
+    {
       "id": "191",
       "slug": "machine-seated-cable-row",
       "recipe": "exercises/seated-cable-row.json"
     },
     {
+      "id": "192",
+      "slug": "machine-underhand-row",
+      "recipe": "integrations/movekit/recipes/mk-machine-underhand-row.json"
+    },
+    {
       "id": "193",
       "slug": "mountain-climber",
       "recipe": "exercises/mountain-climber.json"
+    },
+    {
+      "id": "194",
+      "slug": "narrow-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-narrow-pulldown.json"
+    },
+    {
+      "id": "195",
+      "slug": "parralel-bar-dips",
+      "recipe": "integrations/movekit/recipes/mk-parralel-bar-dips.json"
+    },
+    {
+      "id": "196",
+      "slug": "plate-forward-lunge",
+      "recipe": "integrations/movekit/recipes/mk-plate-forward-lunge.json"
     },
     {
       "id": "197",
@@ -278,6 +998,31 @@
       "recipe": "integrations/movekit/recipes/bodyweight-single-leg-rdl.json"
     },
     {
+      "id": "200",
+      "slug": "smith-machine-close-grip-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-close-grip-bench-press.json"
+    },
+    {
+      "id": "201",
+      "slug": "smith-machine-incline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-incline-bench-press.json"
+    },
+    {
+      "id": "202",
+      "slug": "smith-machine-standing-shrugs",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-standing-shrugs.json"
+    },
+    {
+      "id": "203",
+      "slug": "smith-machine-sumo-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-sumo-romanian-deadlift.json"
+    },
+    {
+      "id": "204",
+      "slug": "supermans",
+      "recipe": "integrations/movekit/recipes/mk-supermans.json"
+    },
+    {
       "id": "205",
       "slug": "lunge-walking",
       "recipe": "exercises/walking-lunge.json"
@@ -288,14 +1033,84 @@
       "recipe": "exercises/wall-sit.json"
     },
     {
+      "id": "207",
+      "slug": "arc-trainer",
+      "recipe": "integrations/movekit/recipes/mk-arc-trainer.json"
+    },
+    {
       "id": "208",
       "slug": "arnold-press",
       "recipe": "exercises/arnold-press.json"
     },
     {
+      "id": "209",
+      "slug": "assault-bike",
+      "recipe": "integrations/movekit/recipes/mk-assault-bike.json"
+    },
+    {
+      "id": "210",
+      "slug": "b-stance-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-b-stance-hip-thrust.json"
+    },
+    {
+      "id": "211",
+      "slug": "back-extension",
+      "recipe": "integrations/movekit/recipes/mk-back-extension.json"
+    },
+    {
+      "id": "212",
+      "slug": "backstroke-swim",
+      "recipe": "integrations/movekit/recipes/mk-backstroke-swim.json"
+    },
+    {
+      "id": "213",
+      "slug": "band-assisted-pull-up",
+      "recipe": "integrations/movekit/recipes/mk-band-assisted-pull-up.json"
+    },
+    {
+      "id": "214",
+      "slug": "band-external-rotation",
+      "recipe": "integrations/movekit/recipes/mk-band-external-rotation.json"
+    },
+    {
+      "id": "215",
+      "slug": "band-glute-bridge",
+      "recipe": "integrations/movekit/recipes/mk-band-glute-bridge.json"
+    },
+    {
+      "id": "216",
+      "slug": "band-leg-curl",
+      "recipe": "integrations/movekit/recipes/mk-band-leg-curl.json"
+    },
+    {
+      "id": "217",
+      "slug": "band-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-band-overhead-press.json"
+    },
+    {
+      "id": "218",
+      "slug": "band-squat",
+      "recipe": "integrations/movekit/recipes/mk-band-squat.json"
+    },
+    {
+      "id": "219",
+      "slug": "barbell-bent-over-row-overhand",
+      "recipe": "integrations/movekit/recipes/mk-barbell-bent-over-row-overhand.json"
+    },
+    {
+      "id": "220",
+      "slug": "barbell-floor-press",
+      "recipe": "integrations/movekit/recipes/mk-barbell-floor-press.json"
+    },
+    {
       "id": "221",
       "slug": "barbell-hip-thrust",
       "recipe": "exercises/hip-thrust.json"
+    },
+    {
+      "id": "222",
+      "slug": "barbell-reverse-lunge",
+      "recipe": "integrations/movekit/recipes/mk-barbell-reverse-lunge.json"
     },
     {
       "id": "223",
@@ -308,9 +1123,59 @@
       "recipe": "exercises/battle-rope-waves.json"
     },
     {
+      "id": "225",
+      "slug": "bayesian-curl",
+      "recipe": "integrations/movekit/recipes/mk-bayesian-curl.json"
+    },
+    {
+      "id": "226",
+      "slug": "behind-the-neck-press",
+      "recipe": "integrations/movekit/recipes/mk-behind-the-neck-press.json"
+    },
+    {
+      "id": "227",
+      "slug": "belt-squat",
+      "recipe": "integrations/movekit/recipes/mk-belt-squat.json"
+    },
+    {
       "id": "228",
       "slug": "bird-dog",
       "recipe": "exercises/bird-dog.json"
+    },
+    {
+      "id": "229",
+      "slug": "breaststroke-swim",
+      "recipe": "integrations/movekit/recipes/mk-breaststroke-swim.json"
+    },
+    {
+      "id": "230",
+      "slug": "butterfly-swim",
+      "recipe": "integrations/movekit/recipes/mk-butterfly-swim.json"
+    },
+    {
+      "id": "231",
+      "slug": "cable-external-rotation",
+      "recipe": "integrations/movekit/recipes/mk-cable-external-rotation.json"
+    },
+    {
+      "id": "232",
+      "slug": "cable-front-raise",
+      "recipe": "integrations/movekit/recipes/mk-cable-front-raise.json"
+    },
+    {
+      "id": "233",
+      "slug": "cable-high-to-low-fly",
+      "recipe": "integrations/movekit/recipes/mk-cable-high-to-low-fly.json"
+    },
+    {
+      "id": "234",
+      "slug": "cable-hip-abduction",
+      "recipe": "integrations/movekit/recipes/mk-cable-hip-abduction.json"
+    },
+    {
+      "id": "235",
+      "slug": "cable-kickback",
+      "recipe": "integrations/movekit/recipes/mk-cable-kickback.json"
     },
     {
       "id": "236",
@@ -318,14 +1183,94 @@
       "recipe": "exercises/cable-lateral-raise.json"
     },
     {
+      "id": "237",
+      "slug": "cable-low-to-high-fly",
+      "recipe": "integrations/movekit/recipes/mk-cable-low-to-high-fly.json"
+    },
+    {
       "id": "238",
       "slug": "cable-pull-through",
       "recipe": "exercises/cable-pull-through.json"
     },
     {
+      "id": "239",
+      "slug": "cable-rope-hammer-curl",
+      "recipe": "integrations/movekit/recipes/mk-cable-rope-hammer-curl.json"
+    },
+    {
+      "id": "240",
+      "slug": "cable-rope-overhead-tricep-extension",
+      "recipe": "integrations/movekit/recipes/mk-cable-rope-overhead-tricep-extension.json"
+    },
+    {
+      "id": "241",
+      "slug": "cable-rope-pullover",
+      "recipe": "integrations/movekit/recipes/mk-cable-rope-pullover.json"
+    },
+    {
+      "id": "242",
+      "slug": "cable-single-leg-laying-leg-curl",
+      "recipe": "integrations/movekit/recipes/mk-cable-single-leg-laying-leg-curl.json"
+    },
+    {
+      "id": "243",
+      "slug": "cable-wrist-curl",
+      "recipe": "integrations/movekit/recipes/mk-cable-wrist-curl.json"
+    },
+    {
+      "id": "244",
+      "slug": "captains-chair-knee-raise",
+      "recipe": "integrations/movekit/recipes/mk-captains-chair-knee-raise.json"
+    },
+    {
       "id": "245",
       "slug": "chest-supported-dumbbell-row",
       "recipe": "exercises/chest-supported-dumbbell-row.json"
+    },
+    {
+      "id": "246",
+      "slug": "chest-supported-t-bar-row",
+      "recipe": "integrations/movekit/recipes/mk-chest-supported-t-bar-row.json"
+    },
+    {
+      "id": "247",
+      "slug": "close-grip-barbell-curl",
+      "recipe": "integrations/movekit/recipes/mk-close-grip-barbell-curl.json"
+    },
+    {
+      "id": "248",
+      "slug": "cossack-squat",
+      "recipe": "integrations/movekit/recipes/mk-cossack-squat.json"
+    },
+    {
+      "id": "249",
+      "slug": "cross-body-hammer-curl",
+      "recipe": "integrations/movekit/recipes/mk-cross-body-hammer-curl.json"
+    },
+    {
+      "id": "250",
+      "slug": "cuban-press",
+      "recipe": "integrations/movekit/recipes/mk-cuban-press.json"
+    },
+    {
+      "id": "251",
+      "slug": "cycling-cooldown",
+      "recipe": "integrations/movekit/recipes/mk-cycling-cooldown.json"
+    },
+    {
+      "id": "252",
+      "slug": "cycling-intervals",
+      "recipe": "integrations/movekit/recipes/mk-cycling-intervals.json"
+    },
+    {
+      "id": "253",
+      "slug": "cycling-sprint",
+      "recipe": "integrations/movekit/recipes/mk-cycling-sprint.json"
+    },
+    {
+      "id": "254",
+      "slug": "cycling-warmup",
+      "recipe": "integrations/movekit/recipes/mk-cycling-warmup.json"
     },
     {
       "id": "255",
@@ -343,9 +1288,104 @@
       "recipe": "exercises/decline-bench-press.json"
     },
     {
+      "id": "258",
+      "slug": "decline-crunch",
+      "recipe": "integrations/movekit/recipes/mk-decline-crunch.json"
+    },
+    {
+      "id": "259",
+      "slug": "decline-machine-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-decline-machine-chest-press.json"
+    },
+    {
+      "id": "260",
+      "slug": "decline-sit-up",
+      "recipe": "integrations/movekit/recipes/mk-decline-sit-up.json"
+    },
+    {
+      "id": "261",
+      "slug": "deficit-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-deficit-deadlift.json"
+    },
+    {
+      "id": "262",
+      "slug": "deficit-dumbbell-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-deficit-dumbbell-romanian-deadlift.json"
+    },
+    {
+      "id": "263",
+      "slug": "dumbbell-back-extension",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-back-extension.json"
+    },
+    {
+      "id": "264",
+      "slug": "dumbbell-cossack-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-cossack-squat.json"
+    },
+    {
+      "id": "265",
+      "slug": "dumbbell-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-deadlift.json"
+    },
+    {
+      "id": "266",
+      "slug": "dumbbell-front-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-front-squat.json"
+    },
+    {
+      "id": "267",
+      "slug": "dumbbell-front-squat-tempo",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-front-squat-tempo.json"
+    },
+    {
+      "id": "268",
+      "slug": "dumbbell-lateral-lunge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-lateral-lunge.json"
+    },
+    {
+      "id": "269",
+      "slug": "dumbbell-overhead-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-overhead-squat.json"
+    },
+    {
+      "id": "270",
+      "slug": "dumbbell-push-press",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-push-press.json"
+    },
+    {
+      "id": "271",
+      "slug": "dumbbell-single-leg-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-leg-hip-thrust.json"
+    },
+    {
+      "id": "272",
+      "slug": "dumbbell-step-up-low",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-step-up-low.json"
+    },
+    {
+      "id": "273",
+      "slug": "elliptical",
+      "recipe": "integrations/movekit/recipes/mk-elliptical.json"
+    },
+    {
       "id": "274",
       "slug": "floor-press",
       "recipe": "exercises/dumbbell-floor-press.json"
+    },
+    {
+      "id": "275",
+      "slug": "freestyle-swim",
+      "recipe": "integrations/movekit/recipes/mk-freestyle-swim.json"
+    },
+    {
+      "id": "276",
+      "slug": "frog-pump",
+      "recipe": "integrations/movekit/recipes/mk-frog-pump.json"
+    },
+    {
+      "id": "277",
+      "slug": "front-foot-elevated-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-front-foot-elevated-split-squat.json"
     },
     {
       "id": "278",
@@ -363,9 +1403,104 @@
       "recipe": "exercises/glute-bridge.json"
     },
     {
+      "id": "281",
+      "slug": "glute-kickback-machine",
+      "recipe": "integrations/movekit/recipes/mk-glute-kickback-machine.json"
+    },
+    {
+      "id": "282",
+      "slug": "hammer-strength-high-row",
+      "recipe": "integrations/movekit/recipes/mk-hammer-strength-high-row.json"
+    },
+    {
+      "id": "283",
+      "slug": "hammer-strength-iso-lateral-row",
+      "recipe": "integrations/movekit/recipes/mk-hammer-strength-iso-lateral-row.json"
+    },
+    {
+      "id": "284",
+      "slug": "hamstring-curl",
+      "recipe": "integrations/movekit/recipes/mk-hamstring-curl.json"
+    },
+    {
+      "id": "285",
+      "slug": "hang-clean",
+      "recipe": "integrations/movekit/recipes/mk-hang-clean.json"
+    },
+    {
+      "id": "286",
+      "slug": "hang-power-clean",
+      "recipe": "integrations/movekit/recipes/mk-hang-power-clean.json"
+    },
+    {
+      "id": "287",
+      "slug": "hang-snatch",
+      "recipe": "integrations/movekit/recipes/mk-hang-snatch.json"
+    },
+    {
+      "id": "288",
+      "slug": "hiking",
+      "recipe": "integrations/movekit/recipes/mk-hiking.json"
+    },
+    {
+      "id": "289",
+      "slug": "hill-climb-repeats",
+      "recipe": "integrations/movekit/recipes/mk-hill-climb-repeats.json"
+    },
+    {
+      "id": "290",
+      "slug": "hip-hinge-speed-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-hip-hinge-speed-romanian-deadlift.json"
+    },
+    {
+      "id": "291",
+      "slug": "horizontal-leg-press-calf-press",
+      "recipe": "integrations/movekit/recipes/mk-horizontal-leg-press-calf-press.json"
+    },
+    {
+      "id": "292",
+      "slug": "incline-machine-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-incline-machine-chest-press.json"
+    },
+    {
+      "id": "293",
+      "slug": "incline-treadmill-walk",
+      "recipe": "integrations/movekit/recipes/mk-incline-treadmill-walk.json"
+    },
+    {
+      "id": "294",
+      "slug": "indoor-cycling-spin",
+      "recipe": "integrations/movekit/recipes/mk-indoor-cycling-spin.json"
+    },
+    {
+      "id": "295",
+      "slug": "jm-press",
+      "recipe": "integrations/movekit/recipes/mk-jm-press.json"
+    },
+    {
+      "id": "296",
+      "slug": "jump-rope",
+      "recipe": "integrations/movekit/recipes/mk-jump-rope.json"
+    },
+    {
+      "id": "297",
+      "slug": "jumping-jack",
+      "recipe": "integrations/movekit/recipes/mk-jumping-jack.json"
+    },
+    {
       "id": "298",
       "slug": "kettlebell-goblet-squat",
       "recipe": "exercises/goblet-squat.json"
+    },
+    {
+      "id": "299",
+      "slug": "kettlebell-turkish-get-up",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-turkish-get-up.json"
+    },
+    {
+      "id": "300",
+      "slug": "kickstand-dumbbell-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-kickstand-dumbbell-romanian-deadlift.json"
     },
     {
       "id": "301",
@@ -373,9 +1508,24 @@
       "recipe": "exercises/cable-crunch.json"
     },
     {
+      "id": "302",
+      "slug": "landmine-press",
+      "recipe": "integrations/movekit/recipes/mk-landmine-press.json"
+    },
+    {
       "id": "303",
       "slug": "lat-pulldown",
       "recipe": "exercises/lat-pulldown.json"
+    },
+    {
+      "id": "304",
+      "slug": "leaning-cable-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-leaning-cable-lateral-raise.json"
+    },
+    {
+      "id": "305",
+      "slug": "long-run",
+      "recipe": "integrations/movekit/recipes/mk-long-run.json"
     },
     {
       "id": "306",
@@ -403,9 +1553,79 @@
       "recipe": "exercises/hip-adduction.json"
     },
     {
+      "id": "311",
+      "slug": "machine-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-machine-hip-thrust.json"
+    },
+    {
+      "id": "312",
+      "slug": "machine-horizontal-leg-press",
+      "recipe": "integrations/movekit/recipes/mk-machine-horizontal-leg-press.json"
+    },
+    {
+      "id": "313",
+      "slug": "machine-lat-pullover",
+      "recipe": "integrations/movekit/recipes/mk-machine-lat-pullover.json"
+    },
+    {
+      "id": "314",
+      "slug": "machine-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-machine-lateral-raise.json"
+    },
+    {
+      "id": "315",
+      "slug": "machine-preacher-curl",
+      "recipe": "integrations/movekit/recipes/mk-machine-preacher-curl.json"
+    },
+    {
+      "id": "316",
+      "slug": "machine-tricep-extension",
+      "recipe": "integrations/movekit/recipes/mk-machine-tricep-extension.json"
+    },
+    {
+      "id": "317",
+      "slug": "man-maker",
+      "recipe": "integrations/movekit/recipes/mk-man-maker.json"
+    },
+    {
+      "id": "318",
+      "slug": "meadows-row",
+      "recipe": "integrations/movekit/recipes/mk-meadows-row.json"
+    },
+    {
+      "id": "319",
+      "slug": "neck-curl",
+      "recipe": "integrations/movekit/recipes/mk-neck-curl.json"
+    },
+    {
+      "id": "320",
+      "slug": "neck-extension",
+      "recipe": "integrations/movekit/recipes/mk-neck-extension.json"
+    },
+    {
+      "id": "321",
+      "slug": "neutral-grip-dumbbell-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-neutral-grip-dumbbell-bench-press.json"
+    },
+    {
       "id": "322",
       "slug": "neutral-grip-lat-pulldown",
       "recipe": "exercises/neutral-grip-lat-pulldown.json"
+    },
+    {
+      "id": "323",
+      "slug": "neutral-grip-pull-up",
+      "recipe": "integrations/movekit/recipes/mk-neutral-grip-pull-up.json"
+    },
+    {
+      "id": "324",
+      "slug": "nordic-hamstring-curl",
+      "recipe": "integrations/movekit/recipes/mk-nordic-hamstring-curl.json"
+    },
+    {
+      "id": "325",
+      "slug": "pallof-press",
+      "recipe": "integrations/movekit/recipes/mk-pallof-press.json"
     },
     {
       "id": "326",
@@ -413,14 +1633,154 @@
       "recipe": "integrations/movekit/recipes/pause-squat.json"
     },
     {
+      "id": "327",
+      "slug": "pendlay-row",
+      "recipe": "integrations/movekit/recipes/mk-pendlay-row.json"
+    },
+    {
+      "id": "328",
+      "slug": "pendulum-squat-v-squat",
+      "recipe": "integrations/movekit/recipes/mk-pendulum-squat-v-squat.json"
+    },
+    {
+      "id": "329",
+      "slug": "plate-front-raise",
+      "recipe": "integrations/movekit/recipes/mk-plate-front-raise.json"
+    },
+    {
+      "id": "330",
+      "slug": "plate-pinch",
+      "recipe": "integrations/movekit/recipes/mk-plate-pinch.json"
+    },
+    {
+      "id": "331",
+      "slug": "power-clean",
+      "recipe": "integrations/movekit/recipes/mk-power-clean.json"
+    },
+    {
+      "id": "332",
+      "slug": "push-jerk",
+      "recipe": "integrations/movekit/recipes/mk-push-jerk.json"
+    },
+    {
+      "id": "333",
+      "slug": "reverse-grip-barbell-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-reverse-grip-barbell-bench-press.json"
+    },
+    {
+      "id": "334",
+      "slug": "reverse-grip-barbell-curl",
+      "recipe": "integrations/movekit/recipes/mk-reverse-grip-barbell-curl.json"
+    },
+    {
+      "id": "335",
+      "slug": "reverse-grip-tricep-pushdown",
+      "recipe": "integrations/movekit/recipes/mk-reverse-grip-tricep-pushdown.json"
+    },
+    {
+      "id": "336",
+      "slug": "reverse-hack-squat",
+      "recipe": "integrations/movekit/recipes/mk-reverse-hack-squat.json"
+    },
+    {
+      "id": "337",
+      "slug": "reverse-hyperextension",
+      "recipe": "integrations/movekit/recipes/mk-reverse-hyperextension.json"
+    },
+    {
       "id": "338",
       "slug": "reverse-pec-deck",
       "recipe": "exercises/reverse-pec-deck.json"
     },
     {
+      "id": "339",
+      "slug": "romanian-deadlift-hamstring-sweeps",
+      "recipe": "integrations/movekit/recipes/mk-romanian-deadlift-hamstring-sweeps.json"
+    },
+    {
+      "id": "340",
+      "slug": "rowing-intervals",
+      "recipe": "integrations/movekit/recipes/mk-rowing-intervals.json"
+    },
+    {
+      "id": "341",
+      "slug": "rowing-machine-steady-state",
+      "recipe": "integrations/movekit/recipes/mk-rowing-machine-steady-state.json"
+    },
+    {
+      "id": "342",
+      "slug": "rowing-sprint",
+      "recipe": "integrations/movekit/recipes/mk-rowing-sprint.json"
+    },
+    {
+      "id": "343",
+      "slug": "running-cooldown",
+      "recipe": "integrations/movekit/recipes/mk-running-cooldown.json"
+    },
+    {
+      "id": "344",
+      "slug": "running-intervals",
+      "recipe": "integrations/movekit/recipes/mk-running-intervals.json"
+    },
+    {
+      "id": "345",
+      "slug": "seal-row",
+      "recipe": "integrations/movekit/recipes/mk-seal-row.json"
+    },
+    {
+      "id": "346",
+      "slug": "seated-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-seated-calf-raise.json"
+    },
+    {
+      "id": "347",
+      "slug": "seated-dumbbell-curl",
+      "recipe": "integrations/movekit/recipes/mk-seated-dumbbell-curl.json"
+    },
+    {
       "id": "348",
       "slug": "seated-leg-curl",
       "recipe": "exercises/seated-leg-curl.json"
+    },
+    {
+      "id": "349",
+      "slug": "shadow-boxing",
+      "recipe": "integrations/movekit/recipes/mk-shadow-boxing.json"
+    },
+    {
+      "id": "350",
+      "slug": "single-arm-cable-fly",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-cable-fly.json"
+    },
+    {
+      "id": "351",
+      "slug": "single-arm-dumbbell-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-dumbbell-overhead-press.json"
+    },
+    {
+      "id": "352",
+      "slug": "single-arm-landmine-press",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-landmine-press.json"
+    },
+    {
+      "id": "353",
+      "slug": "single-arm-lat-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-lat-pulldown.json"
+    },
+    {
+      "id": "354",
+      "slug": "single-arm-overhead-cable-extension",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-overhead-cable-extension.json"
+    },
+    {
+      "id": "355",
+      "slug": "single-arm-tricep-extension",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-tricep-extension.json"
+    },
+    {
+      "id": "356",
+      "slug": "single-leg-back-extension",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-back-extension.json"
     },
     {
       "id": "357",
@@ -433,9 +1793,104 @@
       "recipe": "exercises/single-leg-glute-bridge.json"
     },
     {
+      "id": "359",
+      "slug": "single-leg-hip-thrust",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-hip-thrust.json"
+    },
+    {
+      "id": "360",
+      "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-kettlebell-romanian-deadlift-deficit.json"
+    },
+    {
+      "id": "361",
+      "slug": "single-leg-press",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-press.json"
+    },
+    {
+      "id": "362",
+      "slug": "single-leg-standing-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-standing-calf-raise.json"
+    },
+    {
+      "id": "363",
+      "slug": "single-leg-step-down",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-step-down.json"
+    },
+    {
+      "id": "364",
+      "slug": "sissy-squat",
+      "recipe": "integrations/movekit/recipes/mk-sissy-squat.json"
+    },
+    {
+      "id": "365",
+      "slug": "ski-erg",
+      "recipe": "integrations/movekit/recipes/mk-ski-erg.json"
+    },
+    {
+      "id": "366",
+      "slug": "sled-pull",
+      "recipe": "integrations/movekit/recipes/mk-sled-pull.json"
+    },
+    {
+      "id": "367",
+      "slug": "sled-push",
+      "recipe": "integrations/movekit/recipes/mk-sled-push.json"
+    },
+    {
+      "id": "368",
+      "slug": "smith-machine-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-bench-press.json"
+    },
+    {
+      "id": "369",
+      "slug": "smith-machine-bent-over-row",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-bent-over-row.json"
+    },
+    {
+      "id": "370",
+      "slug": "smith-machine-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-calf-raise.json"
+    },
+    {
+      "id": "371",
+      "slug": "smith-machine-front-squat",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-front-squat.json"
+    },
+    {
+      "id": "372",
+      "slug": "smith-machine-seated-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-seated-overhead-press.json"
+    },
+    {
       "id": "373",
       "slug": "smith-machine-squat",
       "recipe": "exercises/smith-machine-squat.json"
+    },
+    {
+      "id": "374",
+      "slug": "snatch-grip-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-snatch-grip-deadlift.json"
+    },
+    {
+      "id": "375",
+      "slug": "snatch-grip-high-pull",
+      "recipe": "integrations/movekit/recipes/mk-snatch-grip-high-pull.json"
+    },
+    {
+      "id": "376",
+      "slug": "snatch-pull",
+      "recipe": "integrations/movekit/recipes/mk-snatch-pull.json"
+    },
+    {
+      "id": "377",
+      "slug": "spider-curl",
+      "recipe": "integrations/movekit/recipes/mk-spider-curl.json"
+    },
+    {
+      "id": "378",
+      "slug": "split-jerk",
+      "recipe": "integrations/movekit/recipes/mk-split-jerk.json"
     },
     {
       "id": "379",
@@ -443,9 +1898,29 @@
       "recipe": "integrations/movekit/recipes/split-squat-hold.json"
     },
     {
+      "id": "380",
+      "slug": "stability-ball-leg-curl",
+      "recipe": "integrations/movekit/recipes/mk-stability-ball-leg-curl.json"
+    },
+    {
+      "id": "381",
+      "slug": "stair-climber",
+      "recipe": "integrations/movekit/recipes/mk-stair-climber.json"
+    },
+    {
+      "id": "382",
+      "slug": "standing-cable-hip-abduction",
+      "recipe": "integrations/movekit/recipes/mk-standing-cable-hip-abduction.json"
+    },
+    {
       "id": "383",
       "slug": "standing-calf-raise-machine",
       "recipe": "exercises/standing-calf-raise.json"
+    },
+    {
+      "id": "384",
+      "slug": "steady-state-ride",
+      "recipe": "integrations/movekit/recipes/mk-steady-state-ride.json"
     },
     {
       "id": "385",
@@ -453,19 +1928,294 @@
       "recipe": "exercises/straight-arm-pulldown.json"
     },
     {
+      "id": "386",
+      "slug": "swim-kick-drill",
+      "recipe": "integrations/movekit/recipes/mk-swim-kick-drill.json"
+    },
+    {
+      "id": "387",
+      "slug": "swim-pull-drill",
+      "recipe": "integrations/movekit/recipes/mk-swim-pull-drill.json"
+    },
+    {
+      "id": "388",
+      "slug": "swim-sprint-intervals",
+      "recipe": "integrations/movekit/recipes/mk-swim-sprint-intervals.json"
+    },
+    {
+      "id": "389",
+      "slug": "tate-press",
+      "recipe": "integrations/movekit/recipes/mk-tate-press.json"
+    },
+    {
+      "id": "390",
+      "slug": "tempo-run",
+      "recipe": "integrations/movekit/recipes/mk-tempo-run.json"
+    },
+    {
+      "id": "391",
+      "slug": "tibialis-raise",
+      "recipe": "integrations/movekit/recipes/mk-tibialis-raise.json"
+    },
+    {
+      "id": "392",
+      "slug": "toes-to-bar",
+      "recipe": "integrations/movekit/recipes/mk-toes-to-bar.json"
+    },
+    {
+      "id": "393",
+      "slug": "towel-slide-leg-curl",
+      "recipe": "integrations/movekit/recipes/mk-towel-slide-leg-curl.json"
+    },
+    {
+      "id": "394",
+      "slug": "trail-run",
+      "recipe": "integrations/movekit/recipes/mk-trail-run.json"
+    },
+    {
       "id": "395",
       "slug": "trap-bar-deadlift",
       "recipe": "exercises/trap-bar-deadlift.json"
     },
     {
+      "id": "396",
+      "slug": "trap-bar-shrug",
+      "recipe": "integrations/movekit/recipes/mk-trap-bar-shrug.json"
+    },
+    {
+      "id": "397",
+      "slug": "treadmill-run",
+      "recipe": "integrations/movekit/recipes/mk-treadmill-run.json"
+    },
+    {
+      "id": "398",
+      "slug": "underhand-barbell-row",
+      "recipe": "integrations/movekit/recipes/mk-underhand-barbell-row.json"
+    },
+    {
+      "id": "399",
+      "slug": "v-up",
+      "recipe": "integrations/movekit/recipes/mk-v-up.json"
+    },
+    {
+      "id": "400",
+      "slug": "versaclimber",
+      "recipe": "integrations/movekit/recipes/mk-versaclimber.json"
+    },
+    {
+      "id": "401",
+      "slug": "wall-ball",
+      "recipe": "integrations/movekit/recipes/mk-wall-ball.json"
+    },
+    {
+      "id": "402",
+      "slug": "weighted-pull-ups",
+      "recipe": "integrations/movekit/recipes/mk-weighted-pull-ups.json"
+    },
+    {
+      "id": "403",
+      "slug": "wide-grip-barbell-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-wide-grip-barbell-bench-press.json"
+    },
+    {
+      "id": "404",
+      "slug": "wide-grip-barbell-curl",
+      "recipe": "integrations/movekit/recipes/mk-wide-grip-barbell-curl.json"
+    },
+    {
       "id": "405",
       "slug": "wide-grip-lat-pulldown",
-      "recipe": "exercises/lat-pulldown.json"
+      "recipe": "integrations/movekit/recipes/mk-wide-grip-lat-pulldown.json"
     },
     {
       "id": "406",
       "slug": "wide-grip-pull-up",
-      "recipe": "exercises/pull-up.json"
+      "recipe": "integrations/movekit/recipes/mk-wide-grip-pull-up.json"
+    },
+    {
+      "id": "407",
+      "slug": "wide-grip-seated-cable-row",
+      "recipe": "integrations/movekit/recipes/mk-wide-grip-seated-cable-row.json"
+    },
+    {
+      "id": "408",
+      "slug": "wrist-roller",
+      "recipe": "integrations/movekit/recipes/mk-wrist-roller.json"
+    },
+    {
+      "id": "409",
+      "slug": "yates-row",
+      "recipe": "integrations/movekit/recipes/mk-yates-row.json"
+    },
+    {
+      "id": "410",
+      "slug": "z-press",
+      "recipe": "integrations/movekit/recipes/mk-z-press.json"
+    },
+    {
+      "id": "411",
+      "slug": "zercher-squat",
+      "recipe": "integrations/movekit/recipes/mk-zercher-squat.json"
+    },
+    {
+      "id": "412",
+      "slug": "zottman-curl",
+      "recipe": "integrations/movekit/recipes/mk-zottman-curl.json"
+    },
+    {
+      "id": "413",
+      "slug": "90-90-hip-switches",
+      "recipe": "integrations/movekit/recipes/mk-90-90-hip-switches.json"
+    },
+    {
+      "id": "414",
+      "slug": "adductor-groin-stretch",
+      "recipe": "integrations/movekit/recipes/mk-adductor-groin-stretch.json"
+    },
+    {
+      "id": "415",
+      "slug": "alternating-hammer-curl",
+      "recipe": "integrations/movekit/recipes/mk-alternating-hammer-curl.json"
+    },
+    {
+      "id": "416",
+      "slug": "archer-push-up",
+      "recipe": "integrations/movekit/recipes/mk-archer-push-up.json"
+    },
+    {
+      "id": "417",
+      "slug": "arm-circles-front-back",
+      "recipe": "integrations/movekit/recipes/mk-arm-circles-front-back.json"
+    },
+    {
+      "id": "418",
+      "slug": "assisted-pistol-squat",
+      "recipe": "integrations/movekit/recipes/mk-assisted-pistol-squat.json"
+    },
+    {
+      "id": "419",
+      "slug": "backpack-curls",
+      "recipe": "integrations/movekit/recipes/mk-backpack-curls.json"
+    },
+    {
+      "id": "420",
+      "slug": "backpack-row",
+      "recipe": "integrations/movekit/recipes/mk-backpack-row.json"
+    },
+    {
+      "id": "421",
+      "slug": "band-good-morning",
+      "recipe": "integrations/movekit/recipes/mk-band-good-morning.json"
+    },
+    {
+      "id": "422",
+      "slug": "band-pull-through",
+      "recipe": "integrations/movekit/recipes/mk-band-pull-through.json"
+    },
+    {
+      "id": "423",
+      "slug": "band-shoulder-dislocates",
+      "recipe": "integrations/movekit/recipes/mk-band-shoulder-dislocates.json"
+    },
+    {
+      "id": "424",
+      "slug": "band-straight-arm-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-band-straight-arm-pulldown.json"
+    },
+    {
+      "id": "425",
+      "slug": "band-tricep-kickbacks",
+      "recipe": "integrations/movekit/recipes/mk-band-tricep-kickbacks.json"
+    },
+    {
+      "id": "426",
+      "slug": "banded-ankle-dorsiflexion-mobilization",
+      "recipe": "integrations/movekit/recipes/mk-banded-ankle-dorsiflexion-mobilization.json"
+    },
+    {
+      "id": "427",
+      "slug": "banded-clamshell",
+      "recipe": "integrations/movekit/recipes/mk-banded-clamshell.json"
+    },
+    {
+      "id": "428",
+      "slug": "banded-eccentric-tibialis-raise",
+      "recipe": "integrations/movekit/recipes/mk-banded-eccentric-tibialis-raise.json"
+    },
+    {
+      "id": "429",
+      "slug": "barbell-clean-and-jerk",
+      "recipe": "integrations/movekit/recipes/mk-barbell-clean-and-jerk.json"
+    },
+    {
+      "id": "430",
+      "slug": "barbell-glute-bridge",
+      "recipe": "integrations/movekit/recipes/mk-barbell-glute-bridge.json"
+    },
+    {
+      "id": "431",
+      "slug": "barbell-hack-squat",
+      "recipe": "integrations/movekit/recipes/mk-barbell-hack-squat.json"
+    },
+    {
+      "id": "432",
+      "slug": "barbell-landmine-row",
+      "recipe": "integrations/movekit/recipes/mk-barbell-landmine-row.json"
+    },
+    {
+      "id": "433",
+      "slug": "barbell-lunge",
+      "recipe": "integrations/movekit/recipes/mk-barbell-lunge.json"
+    },
+    {
+      "id": "434",
+      "slug": "barbell-rear-delt-row",
+      "recipe": "integrations/movekit/recipes/mk-barbell-rear-delt-row.json"
+    },
+    {
+      "id": "435",
+      "slug": "barbell-skullcrusher",
+      "recipe": "integrations/movekit/recipes/mk-barbell-skullcrusher.json"
+    },
+    {
+      "id": "436",
+      "slug": "barbell-walking-lunge",
+      "recipe": "integrations/movekit/recipes/mk-barbell-walking-lunge.json"
+    },
+    {
+      "id": "437",
+      "slug": "bent-knee-soleus-raise",
+      "recipe": "integrations/movekit/recipes/mk-bent-knee-soleus-raise.json"
+    },
+    {
+      "id": "438",
+      "slug": "bicycle-crunches",
+      "recipe": "integrations/movekit/recipes/mk-bicycle-crunches.json"
+    },
+    {
+      "id": "439",
+      "slug": "bodyweight-deficit-reverse-lunge",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-deficit-reverse-lunge.json"
+    },
+    {
+      "id": "440",
+      "slug": "bodyweight-squat-to-stand",
+      "recipe": "integrations/movekit/recipes/mk-bodyweight-squat-to-stand.json"
+    },
+    {
+      "id": "441",
+      "slug": "bounds",
+      "recipe": "integrations/movekit/recipes/mk-bounds.json"
+    },
+    {
+      "id": "442",
+      "slug": "bradford-press",
+      "recipe": "integrations/movekit/recipes/mk-bradford-press.json"
+    },
+    {
+      "id": "443",
+      "slug": "broomstick-pass-throughs",
+      "recipe": "integrations/movekit/recipes/mk-broomstick-pass-throughs.json"
     },
     {
       "id": "444",
@@ -473,9 +2223,139 @@
       "recipe": "exercises/cable-woodchop.json"
     },
     {
+      "id": "445",
+      "slug": "cable-overhead-straight-bar-extensions",
+      "recipe": "integrations/movekit/recipes/mk-cable-overhead-straight-bar-extensions.json"
+    },
+    {
       "id": "446",
       "slug": "cable-pallof-press",
       "recipe": "exercises/pallof-press.json"
+    },
+    {
+      "id": "447",
+      "slug": "cable-single-arm-rear-delt-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-single-arm-rear-delt-row.json"
+    },
+    {
+      "id": "448",
+      "slug": "cable-tricep-kickback",
+      "recipe": "integrations/movekit/recipes/mk-cable-tricep-kickback.json"
+    },
+    {
+      "id": "449",
+      "slug": "close-grip-incline-push-up",
+      "recipe": "integrations/movekit/recipes/mk-close-grip-incline-push-up.json"
+    },
+    {
+      "id": "450",
+      "slug": "controlled-forearm-pronation-supination",
+      "recipe": "integrations/movekit/recipes/mk-controlled-forearm-pronation-supination.json"
+    },
+    {
+      "id": "451",
+      "slug": "copenhagen-plank",
+      "recipe": "integrations/movekit/recipes/mk-copenhagen-plank.json"
+    },
+    {
+      "id": "452",
+      "slug": "cross-body-cable-tricep-extension",
+      "recipe": "integrations/movekit/recipes/mk-cross-body-cable-tricep-extension.json"
+    },
+    {
+      "id": "453",
+      "slug": "dead-bug-weighted",
+      "recipe": "integrations/movekit/recipes/mk-dead-bug-weighted.json"
+    },
+    {
+      "id": "454",
+      "slug": "deficit-barbell-romanian-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-deficit-barbell-romanian-deadlift.json"
+    },
+    {
+      "id": "455",
+      "slug": "double-kettlebell-clean-and-press",
+      "recipe": "integrations/movekit/recipes/mk-double-kettlebell-clean-and-press.json"
+    },
+    {
+      "id": "456",
+      "slug": "dumbbell-close-grip-push-up",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-close-grip-push-up.json"
+    },
+    {
+      "id": "457",
+      "slug": "dumbbell-decline-crunch-behind-head",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-decline-crunch-behind-head.json"
+    },
+    {
+      "id": "458",
+      "slug": "dumbbell-halo",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-halo.json"
+    },
+    {
+      "id": "459",
+      "slug": "dumbbell-incline-row",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-incline-row.json"
+    },
+    {
+      "id": "460",
+      "slug": "dumbbell-lying-single-arm-rear-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-lying-single-arm-rear-lateral-raise.json"
+    },
+    {
+      "id": "461",
+      "slug": "dumbbell-neutral-grip-bent-over-row",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-neutral-grip-bent-over-row.json"
+    },
+    {
+      "id": "462",
+      "slug": "dumbbell-neutral-high-incline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-neutral-high-incline-bench-press.json"
+    },
+    {
+      "id": "463",
+      "slug": "dumbbell-pullover",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-pullover.json"
+    },
+    {
+      "id": "464",
+      "slug": "dumbbell-seated-full-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-seated-full-lateral-raise.json"
+    },
+    {
+      "id": "465",
+      "slug": "dumbbell-seated-lateral-raises",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-seated-lateral-raises.json"
+    },
+    {
+      "id": "466",
+      "slug": "dumbbell-side-plank",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-side-plank.json"
+    },
+    {
+      "id": "467",
+      "slug": "dumbbell-single-arm-incline-bench-preacher-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-arm-incline-bench-preacher-curl.json"
+    },
+    {
+      "id": "468",
+      "slug": "dumbbell-single-arm-neutral-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-arm-neutral-overhead-press.json"
+    },
+    {
+      "id": "469",
+      "slug": "dumbbell-single-arm-upright-row",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-single-arm-upright-row.json"
+    },
+    {
+      "id": "470",
+      "slug": "dumbbell-squat",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-squat.json"
+    },
+    {
+      "id": "471",
+      "slug": "dumbbell-stiff-leg-deadlift",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-stiff-leg-deadlift.json"
     },
     {
       "id": "472",
@@ -483,14 +2363,474 @@
       "recipe": "exercises/suitcase-carry.json"
     },
     {
+      "id": "473",
+      "slug": "dumbbell-tibialis-raise",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-tibialis-raise.json"
+    },
+    {
+      "id": "474",
+      "slug": "dumbbell-turkish-get-up",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-turkish-get-up.json"
+    },
+    {
+      "id": "475",
+      "slug": "dumbbell-walking-lunges",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-walking-lunges.json"
+    },
+    {
+      "id": "476",
+      "slug": "dumbbell-windmill",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-windmill.json"
+    },
+    {
+      "id": "477",
+      "slug": "eccentric-calf-lowers",
+      "recipe": "integrations/movekit/recipes/mk-eccentric-calf-lowers.json"
+    },
+    {
+      "id": "478",
+      "slug": "ez-bar-skullcrusher",
+      "recipe": "integrations/movekit/recipes/mk-ez-bar-skullcrusher.json"
+    },
+    {
+      "id": "479",
+      "slug": "fire-hydrants",
+      "recipe": "integrations/movekit/recipes/mk-fire-hydrants.json"
+    },
+    {
+      "id": "480",
+      "slug": "frog-rock-backs",
+      "recipe": "integrations/movekit/recipes/mk-frog-rock-backs.json"
+    },
+    {
+      "id": "481",
+      "slug": "front-raise-and-pullover",
+      "recipe": "integrations/movekit/recipes/mk-front-raise-and-pullover.json"
+    },
+    {
+      "id": "482",
+      "slug": "half-kneeling-hip-flexor-rock",
+      "recipe": "integrations/movekit/recipes/mk-half-kneeling-hip-flexor-rock.json"
+    },
+    {
+      "id": "483",
+      "slug": "heel-and-toe-walks",
+      "recipe": "integrations/movekit/recipes/mk-heel-and-toe-walks.json"
+    },
+    {
+      "id": "484",
+      "slug": "heel-elevated-dumbbell-front-squat",
+      "recipe": "integrations/movekit/recipes/mk-heel-elevated-dumbbell-front-squat.json"
+    },
+    {
+      "id": "485",
+      "slug": "hip-circles",
+      "recipe": "integrations/movekit/recipes/mk-hip-circles.json"
+    },
+    {
+      "id": "486",
+      "slug": "hip-hinge-drill",
+      "recipe": "integrations/movekit/recipes/mk-hip-hinge-drill.json"
+    },
+    {
+      "id": "487",
+      "slug": "incline-dumbbell-fly-with-twist",
+      "recipe": "integrations/movekit/recipes/mk-incline-dumbbell-fly-with-twist.json"
+    },
+    {
+      "id": "488",
+      "slug": "incline-push-up-depth-jump",
+      "recipe": "integrations/movekit/recipes/mk-incline-push-up-depth-jump.json"
+    },
+    {
+      "id": "489",
+      "slug": "kettlebell-halo",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-halo.json"
+    },
+    {
+      "id": "490",
+      "slug": "kettlebell-renegade-rows",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-renegade-rows.json"
+    },
+    {
+      "id": "491",
+      "slug": "kettlebell-suitcase-carry",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-suitcase-carry.json"
+    },
+    {
+      "id": "492",
+      "slug": "kettlebell-walking-lunges",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-walking-lunges.json"
+    },
+    {
+      "id": "493",
+      "slug": "lateral-raise-to-front-raise",
+      "recipe": "integrations/movekit/recipes/mk-lateral-raise-to-front-raise.json"
+    },
+    {
+      "id": "494",
+      "slug": "leaning-single-arm-dumbbell-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-leaning-single-arm-dumbbell-lateral-raise.json"
+    },
+    {
+      "id": "495",
+      "slug": "leg-swings-front-to-back",
+      "recipe": "integrations/movekit/recipes/mk-leg-swings-front-to-back.json"
+    },
+    {
+      "id": "496",
+      "slug": "lever-lateral-wide-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-lever-lateral-wide-pulldown.json"
+    },
+    {
+      "id": "497",
+      "slug": "loaded-wrist-extensor-eccentric",
+      "recipe": "integrations/movekit/recipes/mk-loaded-wrist-extensor-eccentric.json"
+    },
+    {
+      "id": "498",
+      "slug": "loaded-wrist-flexor-eccentric",
+      "recipe": "integrations/movekit/recipes/mk-loaded-wrist-flexor-eccentric.json"
+    },
+    {
+      "id": "499",
+      "slug": "lunge-sprint",
+      "recipe": "integrations/movekit/recipes/mk-lunge-sprint.json"
+    },
+    {
+      "id": "500",
+      "slug": "lying-cambered-barbell-row",
+      "recipe": "integrations/movekit/recipes/mk-lying-cambered-barbell-row.json"
+    },
+    {
+      "id": "501",
+      "slug": "lying-single-arm-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-lying-single-arm-lateral-raise.json"
+    },
+    {
+      "id": "502",
+      "slug": "machine-back-extension",
+      "recipe": "integrations/movekit/recipes/mk-machine-back-extension.json"
+    },
+    {
+      "id": "503",
+      "slug": "machine-goblet-sissy-squat",
+      "recipe": "integrations/movekit/recipes/mk-machine-goblet-sissy-squat.json"
+    },
+    {
+      "id": "504",
+      "slug": "muscle-up",
+      "recipe": "integrations/movekit/recipes/mk-muscle-up.json"
+    },
+    {
+      "id": "505",
+      "slug": "open-book-rotation",
+      "recipe": "integrations/movekit/recipes/mk-open-book-rotation.json"
+    },
+    {
+      "id": "506",
+      "slug": "open-book-rotations",
+      "recipe": "integrations/movekit/recipes/mk-open-book-rotations.json"
+    },
+    {
+      "id": "507",
+      "slug": "pike-push-up",
+      "recipe": "integrations/movekit/recipes/mk-pike-push-up.json"
+    },
+    {
+      "id": "508",
+      "slug": "plyometric-kettlebell-push-up",
+      "recipe": "integrations/movekit/recipes/mk-plyometric-kettlebell-push-up.json"
+    },
+    {
+      "id": "509",
+      "slug": "pogo-hops",
+      "recipe": "integrations/movekit/recipes/mk-pogo-hops.json"
+    },
+    {
+      "id": "510",
+      "slug": "press-sit-up",
+      "recipe": "integrations/movekit/recipes/mk-press-sit-up.json"
+    },
+    {
+      "id": "511",
+      "slug": "prone-lateral-raises",
+      "recipe": "integrations/movekit/recipes/mk-prone-lateral-raises.json"
+    },
+    {
+      "id": "512",
+      "slug": "prone-y-t-raises",
+      "recipe": "integrations/movekit/recipes/mk-prone-y-t-raises.json"
+    },
+    {
+      "id": "513",
+      "slug": "prying-goblet-squat",
+      "recipe": "integrations/movekit/recipes/mk-prying-goblet-squat.json"
+    },
+    {
+      "id": "514",
+      "slug": "quadruped-thoracic-rotation",
+      "recipe": "integrations/movekit/recipes/mk-quadruped-thoracic-rotation.json"
+    },
+    {
       "id": "515",
       "slug": "reverse-crunch",
       "recipe": "exercises/reverse-crunch.json"
     },
     {
+      "id": "516",
+      "slug": "reverse-grip-incline-push-up",
+      "recipe": "integrations/movekit/recipes/mk-reverse-grip-incline-push-up.json"
+    },
+    {
+      "id": "517",
+      "slug": "rkc-plank",
+      "recipe": "integrations/movekit/recipes/mk-rkc-plank.json"
+    },
+    {
+      "id": "518",
+      "slug": "scapular-pull-up",
+      "recipe": "integrations/movekit/recipes/mk-scapular-pull-up.json"
+    },
+    {
+      "id": "519",
+      "slug": "seated-barbell-military-press",
+      "recipe": "integrations/movekit/recipes/mk-seated-barbell-military-press.json"
+    },
+    {
+      "id": "520",
+      "slug": "seated-chin-tuck-neck-retraction",
+      "recipe": "integrations/movekit/recipes/mk-seated-chin-tuck-neck-retraction.json"
+    },
+    {
+      "id": "521",
+      "slug": "seated-lateral-neck-flexion-hold",
+      "recipe": "integrations/movekit/recipes/mk-seated-lateral-neck-flexion-hold.json"
+    },
+    {
+      "id": "522",
+      "slug": "seated-pelvic-tilt-anterior-posterior",
+      "recipe": "integrations/movekit/recipes/mk-seated-pelvic-tilt-anterior-posterior.json"
+    },
+    {
+      "id": "523",
+      "slug": "seated-shoulder-rolls-scapular-retraction",
+      "recipe": "integrations/movekit/recipes/mk-seated-shoulder-rolls-scapular-retraction.json"
+    },
+    {
+      "id": "524",
+      "slug": "seated-thoracic-extension-chest-opener",
+      "recipe": "integrations/movekit/recipes/mk-seated-thoracic-extension-chest-opener.json"
+    },
+    {
+      "id": "525",
+      "slug": "seated-wrist-flexor-stretch",
+      "recipe": "integrations/movekit/recipes/mk-seated-wrist-flexor-stretch.json"
+    },
+    {
       "id": "526",
       "slug": "selectorized-overhead-press-machine",
       "recipe": "exercises/machine-shoulder-press.json"
+    },
+    {
+      "id": "527",
+      "slug": "selectorized-torso-rotation-machine",
+      "recipe": "integrations/movekit/recipes/mk-selectorized-torso-rotation-machine.json"
+    },
+    {
+      "id": "528",
+      "slug": "side-plank-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-side-plank-lateral-raise.json"
+    },
+    {
+      "id": "529",
+      "slug": "single-arm-dumbbell-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-dumbbell-bench-press.json"
+    },
+    {
+      "id": "530",
+      "slug": "single-arm-incline-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-incline-lateral-raise.json"
+    },
+    {
+      "id": "531",
+      "slug": "single-arm-kettlebell-military-press-to-side",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-kettlebell-military-press-to-side.json"
+    },
+    {
+      "id": "532",
+      "slug": "single-arm-landmine-row",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-landmine-row.json"
+    },
+    {
+      "id": "533",
+      "slug": "single-leg-balance",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-balance.json"
+    },
+    {
+      "id": "534",
+      "slug": "single-leg-balance-reach",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-balance-reach.json"
+    },
+    {
+      "id": "535",
+      "slug": "single-leg-bound",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-bound.json"
+    },
+    {
+      "id": "536",
+      "slug": "single-leg-hop",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-hop.json"
+    },
+    {
+      "id": "537",
+      "slug": "skater-bound",
+      "recipe": "integrations/movekit/recipes/mk-skater-bound.json"
+    },
+    {
+      "id": "538",
+      "slug": "slider-leg-curl",
+      "recipe": "integrations/movekit/recipes/mk-slider-leg-curl.json"
+    },
+    {
+      "id": "539",
+      "slug": "smith-machine-decline-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-decline-bench-press.json"
+    },
+    {
+      "id": "540",
+      "slug": "smith-machine-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-overhead-press.json"
+    },
+    {
+      "id": "541",
+      "slug": "snap-down-landing",
+      "recipe": "integrations/movekit/recipes/mk-snap-down-landing.json"
+    },
+    {
+      "id": "542",
+      "slug": "spiderman-stretch",
+      "recipe": "integrations/movekit/recipes/mk-spiderman-stretch.json"
+    },
+    {
+      "id": "543",
+      "slug": "squat-thrusts",
+      "recipe": "integrations/movekit/recipes/mk-squat-thrusts.json"
+    },
+    {
+      "id": "544",
+      "slug": "standing-alternating-dumbbell-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-standing-alternating-dumbbell-overhead-press.json"
+    },
+    {
+      "id": "545",
+      "slug": "standing-dumbbell-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-standing-dumbbell-overhead-press.json"
+    },
+    {
+      "id": "546",
+      "slug": "standing-neutral-grip-dumbbell-overhead-press",
+      "recipe": "integrations/movekit/recipes/mk-standing-neutral-grip-dumbbell-overhead-press.json"
+    },
+    {
+      "id": "547",
+      "slug": "standing-wall-shoulder-opening-stretch",
+      "recipe": "integrations/movekit/recipes/mk-standing-wall-shoulder-opening-stretch.json"
+    },
+    {
+      "id": "548",
+      "slug": "step-down-to-balance",
+      "recipe": "integrations/movekit/recipes/mk-step-down-to-balance.json"
+    },
+    {
+      "id": "549",
+      "slug": "straight-arm-rope-pulldown-light",
+      "recipe": "integrations/movekit/recipes/mk-straight-arm-rope-pulldown-light.json"
+    },
+    {
+      "id": "550",
+      "slug": "straight-bar-bench-mid-row",
+      "recipe": "integrations/movekit/recipes/mk-straight-bar-bench-mid-row.json"
+    },
+    {
+      "id": "551",
+      "slug": "thoracic-extension-over-foam-roller",
+      "recipe": "integrations/movekit/recipes/mk-thoracic-extension-over-foam-roller.json"
+    },
+    {
+      "id": "552",
+      "slug": "towel-doorframe-row",
+      "recipe": "integrations/movekit/recipes/mk-towel-doorframe-row.json"
+    },
+    {
+      "id": "553",
+      "slug": "towel-isometric-curls",
+      "recipe": "integrations/movekit/recipes/mk-towel-isometric-curls.json"
+    },
+    {
+      "id": "554",
+      "slug": "trap-bar-carry",
+      "recipe": "integrations/movekit/recipes/mk-trap-bar-carry.json"
+    },
+    {
+      "id": "555",
+      "slug": "suspension-row",
+      "recipe": "integrations/movekit/recipes/mk-suspension-row.json"
+    },
+    {
+      "id": "556",
+      "slug": "suspension-squat",
+      "recipe": "integrations/movekit/recipes/mk-suspension-squat.json"
+    },
+    {
+      "id": "557",
+      "slug": "tuck-jump",
+      "recipe": "integrations/movekit/recipes/mk-tuck-jump.json"
+    },
+    {
+      "id": "558",
+      "slug": "two-arm-kettlebell-military-press",
+      "recipe": "integrations/movekit/recipes/mk-two-arm-kettlebell-military-press.json"
+    },
+    {
+      "id": "559",
+      "slug": "walking-knee-hugs",
+      "recipe": "integrations/movekit/recipes/mk-walking-knee-hugs.json"
+    },
+    {
+      "id": "560",
+      "slug": "walking-lunge-with-twist",
+      "recipe": "integrations/movekit/recipes/mk-walking-lunge-with-twist.json"
+    },
+    {
+      "id": "561",
+      "slug": "weighted-parallel-bar-straight-leg-raise",
+      "recipe": "integrations/movekit/recipes/mk-weighted-parallel-bar-straight-leg-raise.json"
+    },
+    {
+      "id": "562",
+      "slug": "wide-incline-push-up",
+      "recipe": "integrations/movekit/recipes/mk-wide-incline-push-up.json"
+    },
+    {
+      "id": "563",
+      "slug": "wide-push-up",
+      "recipe": "integrations/movekit/recipes/mk-wide-push-up.json"
+    },
+    {
+      "id": "564",
+      "slug": "wide-push-ups",
+      "recipe": "integrations/movekit/recipes/mk-wide-push-ups.json"
+    },
+    {
+      "id": "565",
+      "slug": "worlds-greatest-stretch",
+      "recipe": "integrations/movekit/recipes/mk-worlds-greatest-stretch.json"
+    },
+    {
+      "id": "566",
+      "slug": "broad-jump",
+      "recipe": "integrations/movekit/recipes/mk-broad-jump.json"
     },
     {
       "id": "567",
@@ -503,9 +2843,69 @@
       "recipe": "exercises/farmer-carry.json"
     },
     {
+      "id": "569",
+      "slug": "dumbbell-hammer-preacher-curl",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-hammer-preacher-curl.json"
+    },
+    {
+      "id": "570",
+      "slug": "dumbbell-reverse-lunge",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-reverse-lunge.json"
+    },
+    {
+      "id": "571",
+      "slug": "goblet-squat-prying-hold",
+      "recipe": "integrations/movekit/recipes/mk-goblet-squat-prying-hold.json"
+    },
+    {
+      "id": "572",
+      "slug": "medicine-ball-throw",
+      "recipe": "integrations/movekit/recipes/mk-medicine-ball-throw.json"
+    },
+    {
+      "id": "573",
+      "slug": "pistol-squat",
+      "recipe": "integrations/movekit/recipes/mk-pistol-squat.json"
+    },
+    {
+      "id": "574",
+      "slug": "seated-ankle-circles",
+      "recipe": "integrations/movekit/recipes/mk-seated-ankle-circles.json"
+    },
+    {
+      "id": "575",
+      "slug": "single-leg-barbell-squat",
+      "recipe": "integrations/movekit/recipes/mk-single-leg-barbell-squat.json"
+    },
+    {
+      "id": "576",
+      "slug": "sit-up",
+      "recipe": "integrations/movekit/recipes/mk-sit-up.json"
+    },
+    {
+      "id": "577",
+      "slug": "turkish-get-up",
+      "recipe": "integrations/movekit/recipes/mk-turkish-get-up.json"
+    },
+    {
+      "id": "578",
+      "slug": "anti-gravity-press",
+      "recipe": "integrations/movekit/recipes/mk-anti-gravity-press.json"
+    },
+    {
       "id": "579",
       "slug": "bear-crawl",
       "recipe": "exercises/bear-crawl.json"
+    },
+    {
+      "id": "580",
+      "slug": "cat-camel",
+      "recipe": "integrations/movekit/recipes/mk-cat-camel.json"
+    },
+    {
+      "id": "581",
+      "slug": "leg-press-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-leg-press-calf-raise.json"
     },
     {
       "id": "582",
@@ -513,9 +2913,144 @@
       "recipe": "exercises/sumo-deadlift.json"
     },
     {
+      "id": "583",
+      "slug": "banded-monster-walk",
+      "recipe": "integrations/movekit/recipes/mk-banded-monster-walk.json"
+    },
+    {
+      "id": "584",
+      "slug": "barbell-box-squats",
+      "recipe": "integrations/movekit/recipes/mk-barbell-box-squats.json"
+    },
+    {
+      "id": "585",
+      "slug": "dumbbell-good-morning",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-good-morning.json"
+    },
+    {
+      "id": "586",
+      "slug": "dumbbell-step-up-high",
+      "recipe": "integrations/movekit/recipes/mk-dumbbell-step-up-high.json"
+    },
+    {
+      "id": "587",
+      "slug": "leg-swings",
+      "recipe": "integrations/movekit/recipes/mk-leg-swings.json"
+    },
+    {
+      "id": "588",
+      "slug": "seated-wrist-extensor-stretch",
+      "recipe": "integrations/movekit/recipes/mk-seated-wrist-extensor-stretch.json"
+    },
+    {
+      "id": "589",
+      "slug": "2-to-1-landing",
+      "recipe": "integrations/movekit/recipes/mk-2-to-1-landing.json"
+    },
+    {
+      "id": "590",
+      "slug": "band-internal-rotation-endurance-test",
+      "recipe": "integrations/movekit/recipes/mk-band-internal-rotation-endurance-test.json"
+    },
+    {
+      "id": "591",
+      "slug": "barbell-bulgarian-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-barbell-bulgarian-split-squat.json"
+    },
+    {
+      "id": "592",
+      "slug": "barbell-forward-lunges",
+      "recipe": "integrations/movekit/recipes/mk-barbell-forward-lunges.json"
+    },
+    {
+      "id": "593",
+      "slug": "barbell-front-raise",
+      "recipe": "integrations/movekit/recipes/mk-barbell-front-raise.json"
+    },
+    {
+      "id": "594",
+      "slug": "bench-dragon-flag",
+      "recipe": "integrations/movekit/recipes/mk-bench-dragon-flag.json"
+    },
+    {
+      "id": "595",
+      "slug": "body-saw",
+      "recipe": "integrations/movekit/recipes/mk-body-saw.json"
+    },
+    {
       "id": "596",
       "slug": "bodyweight-step-up",
       "recipe": "exercises/step-up.json"
+    },
+    {
+      "id": "597",
+      "slug": "cable-bar-reverse-grip-curl",
+      "recipe": "integrations/movekit/recipes/mk-cable-bar-reverse-grip-curl.json"
+    },
+    {
+      "id": "598",
+      "slug": "cable-crossover-rear-delt-fly",
+      "recipe": "integrations/movekit/recipes/mk-cable-crossover-rear-delt-fly.json"
+    },
+    {
+      "id": "599",
+      "slug": "cable-overhead-tricep-press",
+      "recipe": "integrations/movekit/recipes/mk-cable-overhead-tricep-press.json"
+    },
+    {
+      "id": "600",
+      "slug": "cable-rope-upright-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-rope-upright-row.json"
+    },
+    {
+      "id": "601",
+      "slug": "cable-seated-single-arm-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-seated-single-arm-row.json"
+    },
+    {
+      "id": "602",
+      "slug": "cable-single-arm-high-row-bench-supported",
+      "recipe": "integrations/movekit/recipes/mk-cable-single-arm-high-row-bench-supported.json"
+    },
+    {
+      "id": "603",
+      "slug": "cable-upright-row",
+      "recipe": "integrations/movekit/recipes/mk-cable-upright-row.json"
+    },
+    {
+      "id": "604",
+      "slug": "dip-bar-knee-raise",
+      "recipe": "integrations/movekit/recipes/mk-dip-bar-knee-raise.json"
+    },
+    {
+      "id": "605",
+      "slug": "eccentric-nordic-assisted",
+      "recipe": "integrations/movekit/recipes/mk-eccentric-nordic-assisted.json"
+    },
+    {
+      "id": "606",
+      "slug": "ez-bar-upright-row",
+      "recipe": "integrations/movekit/recipes/mk-ez-bar-upright-row.json"
+    },
+    {
+      "id": "607",
+      "slug": "hammer-strength-iso-lateral-bench-press",
+      "recipe": "integrations/movekit/recipes/mk-hammer-strength-iso-lateral-bench-press.json"
+    },
+    {
+      "id": "608",
+      "slug": "hammer-strength-single-arm-high-row",
+      "recipe": "integrations/movekit/recipes/mk-hammer-strength-single-arm-high-row.json"
+    },
+    {
+      "id": "609",
+      "slug": "hammer-strength-single-arm-iso-lateral-row",
+      "recipe": "integrations/movekit/recipes/mk-hammer-strength-single-arm-iso-lateral-row.json"
+    },
+    {
+      "id": "610",
+      "slug": "high-knees-running",
+      "recipe": "integrations/movekit/recipes/mk-high-knees-running.json"
     },
     {
       "id": "611",
@@ -523,19 +3058,434 @@
       "recipe": "exercises/hollow-body-hold.json"
     },
     {
+      "id": "612",
+      "slug": "knee-flexion-extension-range-of-motion",
+      "recipe": "integrations/movekit/recipes/mk-knee-flexion-extension-range-of-motion.json"
+    },
+    {
+      "id": "613",
+      "slug": "lever-incline-single-arm-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-lever-incline-single-arm-chest-press.json"
+    },
+    {
+      "id": "614",
+      "slug": "lever-lying-chest-press-plate-loaded",
+      "recipe": "integrations/movekit/recipes/mk-lever-lying-chest-press-plate-loaded.json"
+    },
+    {
+      "id": "615",
+      "slug": "lever-romanian-deadlift-plate-loaded",
+      "recipe": "integrations/movekit/recipes/mk-lever-romanian-deadlift-plate-loaded.json"
+    },
+    {
+      "id": "616",
+      "slug": "machine-45-degree-single-leg-press",
+      "recipe": "integrations/movekit/recipes/mk-machine-45-degree-single-leg-press.json"
+    },
+    {
       "id": "617",
       "slug": "machine-seated-calf-raises",
       "recipe": "exercises/seated-calf-raise.json"
     },
     {
+      "id": "618",
+      "slug": "overhead-hold-with-load",
+      "recipe": "integrations/movekit/recipes/mk-overhead-hold-with-load.json"
+    },
+    {
+      "id": "619",
+      "slug": "parallel-bar-support-hold",
+      "recipe": "integrations/movekit/recipes/mk-parallel-bar-support-hold.json"
+    },
+    {
+      "id": "620",
+      "slug": "plyometric-push-up-test",
+      "recipe": "integrations/movekit/recipes/mk-plyometric-push-up-test.json"
+    },
+    {
+      "id": "621",
+      "slug": "prone-press-up-spinal-extension",
+      "recipe": "integrations/movekit/recipes/mk-prone-press-up-spinal-extension.json"
+    },
+    {
+      "id": "622",
+      "slug": "push-up-plus",
+      "recipe": "integrations/movekit/recipes/mk-push-up-plus.json"
+    },
+    {
+      "id": "623",
+      "slug": "quadruped-bent-knee-hip-extension",
+      "recipe": "integrations/movekit/recipes/mk-quadruped-bent-knee-hip-extension.json"
+    },
+    {
+      "id": "624",
+      "slug": "roman-chair-45-degree-side-bend",
+      "recipe": "integrations/movekit/recipes/mk-roman-chair-45-degree-side-bend.json"
+    },
+    {
+      "id": "625",
+      "slug": "slider-adductor-slide",
+      "recipe": "integrations/movekit/recipes/mk-slider-adductor-slide.json"
+    },
+    {
+      "id": "626",
+      "slug": "smith-machine-bulgarian-split-squat",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-bulgarian-split-squat.json"
+    },
+    {
+      "id": "627",
+      "slug": "smith-machine-single-arm-shoulder-press-seated-side-on",
+      "recipe": "integrations/movekit/recipes/mk-smith-machine-single-arm-shoulder-press-seated-side-on.json"
+    },
+    {
+      "id": "628",
+      "slug": "squat-to-calf-raise",
+      "recipe": "integrations/movekit/recipes/mk-squat-to-calf-raise.json"
+    },
+    {
+      "id": "629",
+      "slug": "standing-calf-raise-machine-shrug",
+      "recipe": "integrations/movekit/recipes/mk-standing-calf-raise-machine-shrug.json"
+    },
+    {
+      "id": "630",
+      "slug": "timed-side-hop-test",
+      "recipe": "integrations/movekit/recipes/mk-timed-side-hop-test.json"
+    },
+    {
+      "id": "631",
+      "slug": "suspension-assisted-hip-hinge",
+      "recipe": "integrations/movekit/recipes/mk-suspension-assisted-hip-hinge.json"
+    },
+    {
+      "id": "632",
+      "slug": "suspension-assisted-jump-squat",
+      "recipe": "integrations/movekit/recipes/mk-suspension-assisted-jump-squat.json"
+    },
+    {
+      "id": "633",
+      "slug": "suspension-assisted-lateral-lunge",
+      "recipe": "integrations/movekit/recipes/mk-suspension-assisted-lateral-lunge.json"
+    },
+    {
+      "id": "634",
+      "slug": "suspension-assisted-reverse-lunge",
+      "recipe": "integrations/movekit/recipes/mk-suspension-assisted-reverse-lunge.json"
+    },
+    {
+      "id": "635",
+      "slug": "suspension-assisted-single-leg-hinge",
+      "recipe": "integrations/movekit/recipes/mk-suspension-assisted-single-leg-hinge.json"
+    },
+    {
+      "id": "636",
+      "slug": "suspension-assisted-single-leg-squat",
+      "recipe": "integrations/movekit/recipes/mk-suspension-assisted-single-leg-squat.json"
+    },
+    {
+      "id": "637",
+      "slug": "suspension-atomic-push-up",
+      "recipe": "integrations/movekit/recipes/mk-suspension-atomic-push-up.json"
+    },
+    {
+      "id": "638",
+      "slug": "suspension-biceps-curl",
+      "recipe": "integrations/movekit/recipes/mk-suspension-biceps-curl.json"
+    },
+    {
+      "id": "639",
+      "slug": "suspension-body-saw",
+      "recipe": "integrations/movekit/recipes/mk-suspension-body-saw.json"
+    },
+    {
+      "id": "640",
+      "slug": "suspension-chest-fly",
+      "recipe": "integrations/movekit/recipes/mk-suspension-chest-fly.json"
+    },
+    {
+      "id": "641",
+      "slug": "suspension-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-suspension-chest-press.json"
+    },
+    {
+      "id": "642",
+      "slug": "suspension-chest-stretch",
+      "recipe": "integrations/movekit/recipes/mk-suspension-chest-stretch.json"
+    },
+    {
+      "id": "643",
+      "slug": "suspension-clock-press",
+      "recipe": "integrations/movekit/recipes/mk-suspension-clock-press.json"
+    },
+    {
+      "id": "644",
+      "slug": "suspension-crossing-balance-lunge",
+      "recipe": "integrations/movekit/recipes/mk-suspension-crossing-balance-lunge.json"
+    },
+    {
+      "id": "645",
+      "slug": "suspension-face-pull",
+      "recipe": "integrations/movekit/recipes/mk-suspension-face-pull.json"
+    },
+    {
+      "id": "646",
+      "slug": "suspension-feet-elevated-push-up",
+      "recipe": "integrations/movekit/recipes/mk-suspension-feet-elevated-push-up.json"
+    },
+    {
+      "id": "647",
+      "slug": "suspension-half-kneeling-hip-flexor-stretch",
+      "recipe": "integrations/movekit/recipes/mk-suspension-half-kneeling-hip-flexor-stretch.json"
+    },
+    {
+      "id": "648",
+      "slug": "suspension-hamstring-curl",
+      "recipe": "integrations/movekit/recipes/mk-suspension-hamstring-curl.json"
+    },
+    {
+      "id": "649",
+      "slug": "suspension-hamstring-stretch",
+      "recipe": "integrations/movekit/recipes/mk-suspension-hamstring-stretch.json"
+    },
+    {
+      "id": "650",
+      "slug": "suspension-i-raise",
+      "recipe": "integrations/movekit/recipes/mk-suspension-i-raise.json"
+    },
+    {
+      "id": "651",
+      "slug": "suspension-inverted-biceps-curl",
+      "recipe": "integrations/movekit/recipes/mk-suspension-inverted-biceps-curl.json"
+    },
+    {
+      "id": "652",
+      "slug": "suspension-inverted-row",
+      "recipe": "integrations/movekit/recipes/mk-suspension-inverted-row.json"
+    },
+    {
+      "id": "653",
+      "slug": "suspension-inverted-shoulder-press",
+      "recipe": "integrations/movekit/recipes/mk-suspension-inverted-shoulder-press.json"
+    },
+    {
+      "id": "654",
+      "slug": "suspension-kneeling-rollout",
+      "recipe": "integrations/movekit/recipes/mk-suspension-kneeling-rollout.json"
+    },
+    {
+      "id": "655",
+      "slug": "suspension-kneeling-triceps-extension",
+      "recipe": "integrations/movekit/recipes/mk-suspension-kneeling-triceps-extension.json"
+    },
+    {
+      "id": "656",
+      "slug": "suspension-pike",
+      "recipe": "integrations/movekit/recipes/mk-suspension-pike.json"
+    },
+    {
+      "id": "657",
+      "slug": "suspension-power-pull",
+      "recipe": "integrations/movekit/recipes/mk-suspension-power-pull.json"
+    },
+    {
+      "id": "658",
+      "slug": "suspension-resisted-rotation",
+      "recipe": "integrations/movekit/recipes/mk-suspension-resisted-rotation.json"
+    },
+    {
+      "id": "659",
+      "slug": "suspension-reverse-biceps-curl",
+      "recipe": "integrations/movekit/recipes/mk-suspension-reverse-biceps-curl.json"
+    },
+    {
+      "id": "660",
+      "slug": "suspension-shoulder-scarecrow",
+      "recipe": "integrations/movekit/recipes/mk-suspension-shoulder-scarecrow.json"
+    },
+    {
+      "id": "661",
+      "slug": "suspension-single-arm-biceps-curl",
+      "recipe": "integrations/movekit/recipes/mk-suspension-single-arm-biceps-curl.json"
+    },
+    {
+      "id": "662",
+      "slug": "suspension-single-arm-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-suspension-single-arm-chest-press.json"
+    },
+    {
+      "id": "663",
+      "slug": "suspension-single-arm-row",
+      "recipe": "integrations/movekit/recipes/mk-suspension-single-arm-row.json"
+    },
+    {
+      "id": "664",
+      "slug": "suspension-single-leg-chest-press",
+      "recipe": "integrations/movekit/recipes/mk-suspension-single-leg-chest-press.json"
+    },
+    {
+      "id": "665",
+      "slug": "suspension-split-fly",
+      "recipe": "integrations/movekit/recipes/mk-suspension-split-fly.json"
+    },
+    {
+      "id": "666",
+      "slug": "suspension-sprinter-start",
+      "recipe": "integrations/movekit/recipes/mk-suspension-sprinter-start.json"
+    },
+    {
+      "id": "667",
+      "slug": "suspension-squat-row",
+      "recipe": "integrations/movekit/recipes/mk-suspension-squat-row.json"
+    },
+    {
+      "id": "668",
+      "slug": "suspension-standing-triceps-extension",
+      "recipe": "integrations/movekit/recipes/mk-suspension-standing-triceps-extension.json"
+    },
+    {
+      "id": "669",
+      "slug": "suspension-burpee",
+      "recipe": "integrations/movekit/recipes/mk-suspension-burpee.json"
+    },
+    {
+      "id": "670",
+      "slug": "suspension-high-plank",
+      "recipe": "integrations/movekit/recipes/mk-suspension-high-plank.json"
+    },
+    {
+      "id": "671",
+      "slug": "suspension-hip-press",
+      "recipe": "integrations/movekit/recipes/mk-suspension-hip-press.json"
+    },
+    {
+      "id": "672",
+      "slug": "suspension-knee-tuck",
+      "recipe": "integrations/movekit/recipes/mk-suspension-knee-tuck.json"
+    },
+    {
+      "id": "673",
+      "slug": "suspension-lunge",
+      "recipe": "integrations/movekit/recipes/mk-suspension-lunge.json"
+    },
+    {
+      "id": "674",
+      "slug": "suspension-mountain-climber",
+      "recipe": "integrations/movekit/recipes/mk-suspension-mountain-climber.json"
+    },
+    {
+      "id": "675",
+      "slug": "suspension-side-plank",
+      "recipe": "integrations/movekit/recipes/mk-suspension-side-plank.json"
+    },
+    {
+      "id": "676",
+      "slug": "suspension-t-fly",
+      "recipe": "integrations/movekit/recipes/mk-suspension-t-fly.json"
+    },
+    {
+      "id": "677",
+      "slug": "suspension-w-fly",
+      "recipe": "integrations/movekit/recipes/mk-suspension-w-fly.json"
+    },
+    {
+      "id": "678",
+      "slug": "suspension-y-raise",
+      "recipe": "integrations/movekit/recipes/mk-suspension-y-raise.json"
+    },
+    {
+      "id": "679",
+      "slug": "calf-raise-seated",
+      "recipe": "integrations/movekit/recipes/mk-calf-raise-seated.json"
+    },
+    {
+      "id": "680",
+      "slug": "devil-press",
+      "recipe": "integrations/movekit/recipes/mk-devil-press.json"
+    },
+    {
+      "id": "681",
+      "slug": "foot-assisted-pull-up",
+      "recipe": "integrations/movekit/recipes/mk-foot-assisted-pull-up.json"
+    },
+    {
+      "id": "682",
+      "slug": "hanging-leg-raise",
+      "recipe": "integrations/movekit/recipes/mk-hanging-leg-raise.json"
+    },
+    {
+      "id": "683",
+      "slug": "kettlebell-floor-press",
+      "recipe": "integrations/movekit/recipes/mk-kettlebell-floor-press.json"
+    },
+    {
+      "id": "684",
+      "slug": "knee-to-wall-ankle-dorsiflexion-test",
+      "recipe": "integrations/movekit/recipes/mk-knee-to-wall-ankle-dorsiflexion-test.json"
+    },
+    {
+      "id": "685",
+      "slug": "l-sit-hold-parallel-bars",
+      "recipe": "integrations/movekit/recipes/mk-l-sit-hold-parallel-bars.json"
+    },
+    {
+      "id": "686",
+      "slug": "l-sit-pull-up",
+      "recipe": "integrations/movekit/recipes/mk-l-sit-pull-up.json"
+    },
+    {
+      "id": "687",
+      "slug": "lying-straight-leg-raise",
+      "recipe": "integrations/movekit/recipes/mk-lying-straight-leg-raise.json"
+    },
+    {
+      "id": "688",
+      "slug": "pilates-mermaid",
+      "recipe": "integrations/movekit/recipes/mk-pilates-mermaid.json"
+    },
+    {
+      "id": "689",
+      "slug": "seated-hip-rotation-range-test",
+      "recipe": "integrations/movekit/recipes/mk-seated-hip-rotation-range-test.json"
+    },
+    {
+      "id": "690",
+      "slug": "single-arm-dumbbell-snatch",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-dumbbell-snatch.json"
+    },
+    {
+      "id": "691",
+      "slug": "stability-ball-feet-elevated-push-up",
+      "recipe": "integrations/movekit/recipes/mk-stability-ball-feet-elevated-push-up.json"
+    },
+    {
       "id": "692",
       "slug": "standing-cable-chop",
-      "recipe": "exercises/cable-woodchop.json"
+      "recipe": "integrations/movekit/recipes/mk-standing-cable-chop.json"
     },
     {
       "id": "693",
       "slug": "step-up",
-      "recipe": "exercises/step-up.json"
+      "recipe": "integrations/movekit/recipes/mk-step-up.json"
+    },
+    {
+      "id": "694",
+      "slug": "supine-overhead-shoulder-flexion-test",
+      "recipe": "integrations/movekit/recipes/mk-supine-overhead-shoulder-flexion-test.json"
+    },
+    {
+      "id": "695",
+      "slug": "thomas-test-hip-extension",
+      "recipe": "integrations/movekit/recipes/mk-thomas-test-hip-extension.json"
+    },
+    {
+      "id": "696",
+      "slug": "towel-hang",
+      "recipe": "integrations/movekit/recipes/mk-towel-hang.json"
+    },
+    {
+      "id": "697",
+      "slug": "vertical-jump",
+      "recipe": "integrations/movekit/recipes/mk-vertical-jump.json"
     }
   ]
 }

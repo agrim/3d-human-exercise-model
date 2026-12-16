@@ -1,0 +1,151 @@
+{
+  "eml": "1.1",
+  "id": "mk-neutral-grip-dumbbell-bench-press",
+  "title": "Neutral-Grip Dumbbell Bench Press",
+  "instructions": "Start with palms facing each other. Press both weights above the chest and lower with control.",
+  "start": {
+    "pose": "upper-flat-dumbbell-press-start"
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      }
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        -0.088,
+        0.749,
+        0.657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0.088,
+        0.749,
+        0.657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "bench"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-horizontal-press-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "horizontal-press",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out"
+    },
+    {
+      "id": "lower-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-horizontal-press-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ]
+}

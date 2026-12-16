@@ -1,0 +1,107 @@
+{
+  "eml": "1.1",
+  "id": "mk-single-leg-standing-calf-raise",
+  "title": "Single-Leg Standing Calf Raise",
+  "instructions": "Press the forefoot down to lift the heel. Pause at the top and lower slowly.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      0.044,
+      0
+    ],
+    "joints": {
+      "rightShin": [
+        72,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "raised-platform",
+      "position": [
+        0,
+        -0.01,
+        0.22
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.08,
+          0.11
+        ]
+      },
+      "pole": [
+        0.12,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise-heels",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "rise-on-toes",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower-heels",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    146,
+    8
+  ]
+}

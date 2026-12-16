@@ -1,0 +1,105 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-leg-curl",
+  "title": "Dumbbell Leg Curl",
+  "instructions": "Hold one dumbbell between the feet while face down on the bench. Bend the knees to bring the weight toward the hips.",
+  "start": {
+    "pose": "prone-on-bench",
+    "joints": {
+      "bothUpperArm": {
+        "z": 14
+      },
+      "bothForearm": {
+        "x": -68
+      }
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        0.23
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "dumbbell",
+      "position": [
+        0.0,
+        0.59313,
+        -0.793
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-curl-prone",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.96078,
+            -0.43842
+          ],
+          "controlPosition": [
+            0.0,
+            0.91843,
+            -0.76239
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.7,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.59313,
+            -0.793
+          ],
+          "controlPosition": [
+            0.0,
+            0.91843,
+            -0.76239
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "camera": [
+    45,
+    12
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "eml": "1.1",
+  "id": "mk-machine-front-military-press",
+  "title": "Machine Plate Loaded Front Military Press",
+  "instructions": "Press the handles up from shoulder level and lower both sides evenly.",
+  "start": {
+    "pose": "upper-seated-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        -5.3,
+        3.26,
+        6.38
+      ],
+      "bothForearm": [
+        -78.79,
+        48.9,
+        80.48
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "shoulder-press-machine",
+      "position": [
+        0,
+        0,
+        0.01
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
+    },
+    {
+      "id": "left-load",
+      "kind": "machine-handle",
+      "rotation": [
+        16.82,
+        0,
+        -180.0
+      ],
+      "position": [
+        0.23349,
+        1.08435,
+        0.18178
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "machine-handle",
+      "rotation": [
+        -54.63,
+        0,
+        -0.01
+      ],
+      "position": [
+        -0.23423,
+        1.0843,
+        0.18245
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "weight-plate",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.14,
+          0,
+          0
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-4",
+      "kind": "weight-plate",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.14,
+          0,
+          0
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        -0.002,
+        0.593,
+        0.805
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0.002,
+        0.593,
+        0.805
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "left-load",
+        "socket": "center"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "right-load",
+        "socket": "center"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "station",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "left-load",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "station",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "right-load",
+        "socket": "center"
+      }
+    },
+    {
+      "from": {
+        "item": "left-load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "kind": "link"
+    },
+    {
+      "from": {
+        "item": "right-load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-4",
+        "socket": "center"
+      },
+      "kind": "link"
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "station"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-overhead-press-midrange",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "left-load": {
+          "position": [
+            0.22099,
+            1.37247,
+            0.16428
+          ],
+          "rotation": [
+            16.82,
+            0,
+            -180.0
+          ]
+        },
+        "right-load": {
+          "position": [
+            -0.22173,
+            1.37242,
+            0.16495
+          ],
+          "rotation": [
+            -54.63,
+            0,
+            -0.01
+          ]
+        }
+      },
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            1.35,
+            48.23,
+            100.49
+          ],
+          "bothForearm": [
+            -73.58,
+            13.4,
+            82.23
+          ]
+        }
+      }
+    },
+    {
+      "id": "press",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "overhead-press",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out",
+      "items": {
+        "left-load": {
+          "position": [
+            0.20849,
+            1.68196,
+            0.04678
+          ],
+          "rotation": [
+            16.82,
+            0,
+            -180.0
+          ]
+        },
+        "right-load": {
+          "position": [
+            -0.20923,
+            1.68191,
+            0.04745
+          ],
+          "rotation": [
+            -54.63,
+            0,
+            -0.01
+          ]
+        }
+      },
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -28.95,
+            75.02,
+            120.37
+          ],
+          "bothForearm": [
+            -39.3,
+            -78.42,
+            57.18
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-overhead-press-midrange",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "left-load": {
+          "position": [
+            0.22099,
+            1.37247,
+            0.16428
+          ],
+          "rotation": [
+            16.82,
+            0,
+            -180.0
+          ]
+        },
+        "right-load": {
+          "position": [
+            -0.22173,
+            1.37242,
+            0.16495
+          ],
+          "rotation": [
+            -54.63,
+            0,
+            -0.01
+          ]
+        }
+      },
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            1.35,
+            48.23,
+            100.49
+          ],
+          "bothForearm": [
+            -73.58,
+            13.4,
+            82.23
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out",
+      "items": {
+        "left-load": {
+          "position": [
+            0.23349,
+            1.08435,
+            0.18178
+          ],
+          "rotation": [
+            16.82,
+            0,
+            -180.0
+          ]
+        },
+        "right-load": {
+          "position": [
+            -0.23423,
+            1.0843,
+            0.18245
+          ],
+          "rotation": [
+            -54.63,
+            0,
+            -0.01
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ]
+}

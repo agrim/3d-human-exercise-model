@@ -1,0 +1,115 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-hip-hinge",
+    "joints": {
+      "bothUpperArm": [
+        -58,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "weighted-pack",
+      "position": [
+        0.0,
+        0.47547,
+        0.63364
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            7,
+            0,
+            8
+          ],
+          "bothForearm": [
+            -79,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.65378,
+            0.42963
+          ],
+          "controlPosition": [
+            0.0,
+            0.49333,
+            0.48623
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.47547,
+            0.63364
+          ],
+          "controlPosition": [
+            0.0,
+            0.49333,
+            0.48623
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "lateralDeltoids",
+      "forearms"
+    ]
+  },
+  "instructions": "Keep the torso inclined. Draw the elbows back and then reach down without turning the trunk.",
+  "id": "mk-backpack-row",
+  "title": "Backpack Row"
+}

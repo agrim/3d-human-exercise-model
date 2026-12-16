@@ -1,0 +1,193 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -43,
+        0,
+        -13
+      ],
+      "bothForearm": [
+        -105,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "medicine-ball",
+      "position": [
+        0.0,
+        1.47695,
+        0.32327
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "load",
+      "seconds": 0.92,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -79,
+            0,
+            7
+          ],
+          "bothShin": [
+            99,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -28,
+            0,
+            0
+          ],
+          "pelvis": [
+            14,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.256,
+          -0.104
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.14259,
+            0.35894
+          ],
+          "controlPosition": [
+            0.0,
+            1.31831,
+            0.34615
+          ]
+        }
+      }
+    },
+    {
+      "id": "drive",
+      "seconds": 0.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -92,
+            0,
+            -12
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.50882,
+            0.62153
+          ],
+          "controlPosition": [
+            0.0,
+            1.31237,
+            0.58099
+          ]
+        }
+      }
+    },
+    {
+      "id": "release",
+      "seconds": 0.45,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -94,
+            0,
+            -12
+          ],
+          "bothForearm": [
+            -5,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0,
+            1.39,
+            1.96
+          ],
+          "controlPosition": [
+            0,
+            1.71,
+            1.01
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "once",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "triceps"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "abdominals",
+      "obliques",
+      "forearms"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "instructions": "Bend the knees to load the legs, extend the hips and release the ball straight ahead.",
+  "id": "mk-medicine-ball-throw",
+  "title": "MB Throw"
+}

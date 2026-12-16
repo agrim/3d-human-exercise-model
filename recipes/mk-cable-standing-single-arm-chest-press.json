@@ -1,0 +1,123 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-staggered-stand",
+    "joints": {
+      "bothUpperArm": [
+        2,
+        0,
+        27
+      ],
+      "bothForearm": [
+        -84,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.63,
+        0,
+        -0.81
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.23,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -87,
+            0,
+            -6
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "pectorals"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "triceps"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Press away from the chest, straighten the working arm and return slowly.",
+  "id": "mk-cable-standing-single-arm-chest-press",
+  "title": "Cable Standing Single Arm Chest Press"
+}

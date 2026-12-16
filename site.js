@@ -158,7 +158,9 @@ async function select() {
   pause();
   const params = new URLSearchParams(location.search);
   const key = params.get('movekit');
-  selected = key !== null ? library.find(r => r.movekit.some(m => m.id === key)) :
+  const slug = params.get('slug');
+  selected = key !== null ? library.find(r => r.movekit.some(m =>
+    m.id === key && (slug === null || m.slug === slug))) :
     library.find(r => r.id === (params.get('id') ?? initial));
   filter();
   const current = $('results').querySelector('[aria-current]');

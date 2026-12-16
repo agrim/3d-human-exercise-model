@@ -1,0 +1,193 @@
+{
+  "eml": "1.1",
+  "id": "mk-incline-dumbbell-fly-with-twist",
+  "title": "Incline Dumbbell Flyes With A Twist",
+  "instructions": "Keep the arms softly bent and sweep the weights together over the chest. Open in a wide arc.",
+  "start": {
+    "pose": "upper-incline-bench",
+    "joints": {
+      "leftUpperArm": [
+        -11.49,
+        3.98,
+        78.0
+      ],
+      "rightUpperArm": [
+        -11.49,
+        -3.98,
+        -78.0
+      ],
+      "leftForearm": [
+        -5.3,
+        -0.77,
+        0.31
+      ],
+      "rightForearm": [
+        -5.3,
+        0.77,
+        -0.31
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -0.31,
+        3.1,
+        -11.58
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -37.75,
+        3.99,
+        -168.38
+      ]
+    },
+    {
+      "id": "bench",
+      "kind": "incline-bench",
+      "position": [
+        0,
+        0,
+        -0.0803
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "close-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-horizontal-adduction-midrange",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -56.42,
+            15.86,
+            54.24
+          ],
+          "bothForearm": [
+            -1.57,
+            -1.87,
+            -8.09
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "close",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "upper-horizontal-adduction",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out",
+      "detail": {
+        "joints": {
+          "bothHand": [
+            0,
+            49,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "open-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-horizontal-adduction-midrange",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -56.42,
+            15.86,
+            54.24
+          ],
+          "bothForearm": [
+            -1.57,
+            -1.87,
+            -8.09
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "open",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ]
+}

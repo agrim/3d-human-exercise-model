@@ -1,0 +1,91 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "neck": [
+        19,
+        0,
+        0
+      ],
+      "head": [
+        -13,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "tuck",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            -6,
+            0,
+            0
+          ],
+          "head": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            -6,
+            0,
+            0
+          ],
+          "head": [
+            10,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": []
+  },
+  "instructions": "Sit tall and draw the chin straight back. Pause before releasing.",
+  "id": "mk-seated-chin-tuck-neck-retraction",
+  "title": "Seated Chin Tuck / Neck Retraction"
+}

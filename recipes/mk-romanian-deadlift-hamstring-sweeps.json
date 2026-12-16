@@ -1,0 +1,106 @@
+{
+  "eml": "1.1",
+  "id": "mk-romanian-deadlift-hamstring-sweeps",
+  "title": "Romanian Deadlift Hamstring Sweeps",
+  "instructions": "Keep the supporting leg long. Sweep both arms beside the shin as the free leg reaches back.",
+  "start": {
+    "pose": "lower-farm",
+    "joints": {
+      "rightThigh": [
+        7,
+        0,
+        0
+      ],
+      "rightShin": [
+        39,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0.028,
+      -0.018,
+      0
+    ]
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-balance-hinge",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -72,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -5,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "footStabilizers"
+    ]
+  },
+  "sideFocus": {
+    "groups": [
+      "glutes",
+      "hamstrings"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "camera": [
+    124,
+    9
+  ]
+}

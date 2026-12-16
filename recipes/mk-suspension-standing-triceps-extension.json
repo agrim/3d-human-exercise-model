@@ -1,0 +1,189 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "pelvis": [
+        35,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -35,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -100,
+        0,
+        6
+      ],
+      "bothForearm": [
+        -106,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.12366769208162764,
+      0.46517048988069837
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -1.12
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "draw",
+      "seconds": 1.38,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            17,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -17,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -86,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.012436842913978285,
+          0.23711345253013955
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.38,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "lateralDeltoids",
+      "pectorals",
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Keep elbows forward. Straighten the forearms against the straps, then bend the elbows to return.",
+  "id": "mk-suspension-standing-triceps-extension",
+  "title": "Suspension Standing Triceps Extension"
+}

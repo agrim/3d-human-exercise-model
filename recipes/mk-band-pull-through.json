@@ -1,0 +1,129 @@
+{
+  "eml": "1.1",
+  "id": "mk-band-pull-through",
+  "title": "Band Pull-Through",
+  "instructions": "Face away from the low anchor. Hinge back, then extend the hips against the band.",
+  "start": {
+    "pose": "lower-two-hand-hang",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.37,
+      "toeOut": 9
+    }
+  },
+  "equipment": [
+    {
+      "id": "tower",
+      "kind": "secure-band-anchor",
+      "position": [
+        0,
+        0,
+        -1.0
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.14,
+          0
+        ]
+      }
+    },
+    {
+      "id": "rope",
+      "kind": "rope-attachment",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          -0.11,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "rope",
+        "socket": "rightGrip"
+      },
+      "pole": [
+        -0.4,
+        -0.2,
+        -1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "hip-hinge",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    75,
+    12
+  ],
+  "connections": [
+    {
+      "kind": "band",
+      "from": {
+        "item": "tower",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "rope",
+        "socket": "center"
+      }
+    }
+  ]
+}

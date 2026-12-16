@@ -1,0 +1,141 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -91,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -10,
+        0,
+        4
+      ],
+      "bothShin": [
+        5,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -10,
+        0,
+        30
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.71,
+      0.05
+    ]
+  },
+  "equipment": [
+    {
+      "id": "slide",
+      "kind": "training-slider",
+      "position": [
+        0,
+        0,
+        0.84
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -109,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -19,
+            0,
+            3
+          ],
+          "bothShin": [
+            86,
+            0,
+            0
+          ],
+          "bothFoot": [
+            29,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.51,
+          0.04
+        ]
+      },
+      "items": {
+        "slide": {
+          "position": [
+            0,
+            0,
+            0.56
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "slide": {
+          "position": [
+            0,
+            0,
+            0.84
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "glutes",
+      "gastrocnemius",
+      "soleus",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Press the heels into the support. Lift the pelvis and draw the heels toward the hips, then extend.",
+  "id": "mk-slider-leg-curl",
+  "title": "Slider Leg Curl"
+}

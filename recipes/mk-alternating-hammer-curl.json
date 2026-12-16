@@ -1,0 +1,242 @@
+{
+  "eml": "1.1",
+  "id": "mk-alternating-hammer-curl",
+  "title": "Alternate Hammer Curl",
+  "instructions": "Curl one weight at a time with a neutral grip. Lower completely before switching arms.",
+  "start": {
+    "pose": "upper-standing-grip-both",
+    "root": [
+      0,
+      -0.025,
+      -0.008
+    ],
+    "joints": {
+      "bothUpperArm": [
+        6.73,
+        -11.58,
+        8.93
+      ],
+      "bothForearm": [
+        -42.27,
+        -77.4,
+        60.09
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -12.74,
+        0.84,
+        5.74
+      ],
+      "bothShin": [
+        26.27,
+        0.31,
+        -1.89
+      ],
+      "bothFoot": [
+        -13.43,
+        -1.6,
+        -3.55
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -0.31,
+        3.1,
+        -11.58
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -37.75,
+        3.99,
+        -168.38
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.068,
+        0.019,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.068,
+        0.019,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "left-curl",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            6.73,
+            -11.58,
+            8.93
+          ],
+          "leftForearm": [
+            -75.62,
+            32.75,
+            82.57000000000001
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "left-extend",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            6.73,
+            -11.58,
+            8.93
+          ],
+          "leftForearm": [
+            -42.27,
+            -77.4,
+            60.09
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-curl",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            6.73,
+            11.58,
+            -8.93
+          ],
+          "rightForearm": [
+            -75.62,
+            -32.75,
+            -82.57000000000001
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-extend",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            6.73,
+            11.58,
+            -8.93
+          ],
+          "rightForearm": [
+            -42.27,
+            77.4,
+            -60.09
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "biceps",
+      "brachialis"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ],
+  "definitions": {
+    "motions": {
+      "hammer-curl-flexion": {
+        "joints": {
+          "bothForearm": [
+            -33.35,
+            110.15,
+            22.48
+          ]
+        }
+      }
+    }
+  }
+}

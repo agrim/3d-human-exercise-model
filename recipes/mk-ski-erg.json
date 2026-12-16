@@ -1,0 +1,185 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -146,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "tower",
+      "kind": "ski-tower",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0.23,
+        2.27,
+        0.56
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-3",
+      "kind": "secure-rope-anchor",
+      "position": [
+        -0.23,
+        2.27,
+        0.56
+      ]
+    },
+    {
+      "id": "item-4",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "drive",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            38,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            4,
+            0,
+            9
+          ],
+          "bothForearm": [
+            -15,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -31,
+            0,
+            6
+          ],
+          "bothShin": [
+            47,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -15,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.07,
+          -0.07
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids",
+      "abdominals",
+      "obliques",
+      "triceps"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "pectorals",
+      "quadriceps",
+      "glutes",
+      "trapezius"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-4",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "From an overhead reach, hinge and pull the handles toward the thighs. Stand as the arms recover.",
+  "id": "mk-ski-erg",
+  "title": "Ski Erg"
+}

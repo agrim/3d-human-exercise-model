@@ -1,0 +1,87 @@
+{
+  "eml": "1.1",
+  "id": "mk-machine-plate-loaded-leg-extension",
+  "title": "Machine Plate Loaded Leg Extension",
+  "instructions": "Extend both knees to raise the loaded lever and lower smoothly.",
+  "start": {
+    "pose": "lower-seat"
+  },
+  "equipment": [
+    {
+      "id": "machine",
+      "kind": "leg-extension-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "roller",
+      "kind": "ankle-roller",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          -0.095,
+          0.046,
+          0.035
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "weight-plate",
+      "follow": {
+        "joint": "leftShin",
+        "offset": [
+          0.32,
+          -0.29,
+          0
+        ]
+      },
+      "rotation": [
+        0,
+        0,
+        90
+      ]
+    }
+  ],
+  "contacts": [],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-extend-knees",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    64,
+    10
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "machine"
+    }
+  ]
+}

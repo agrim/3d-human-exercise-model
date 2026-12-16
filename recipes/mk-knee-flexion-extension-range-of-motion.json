@@ -1,0 +1,55 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftShin": [
+            12,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": []
+  },
+  "instructions": "Straighten one knee, pause, then lower the foot under the seat.",
+  "id": "mk-knee-flexion-extension-range-of-motion",
+  "title": "Knee Flexion / Extension Range of Motion"
+}

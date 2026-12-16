@@ -1,0 +1,125 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -90,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -8,
+        0,
+        3
+      ],
+      "bothShin": [
+        4,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -151,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.731,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -73,
+            0,
+            3
+          ],
+          "bothShin": [
+            5,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            43,
+            0,
+            0
+          ],
+          "chest": [
+            24,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -55,
+            0,
+            3
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "quadriceps"
+    ]
+  },
+  "instructions": "Raise both long legs from the hips. Lift the torso and reach toward the toes as the legs rise.",
+  "id": "mk-v-up",
+  "title": "V-Up"
+}

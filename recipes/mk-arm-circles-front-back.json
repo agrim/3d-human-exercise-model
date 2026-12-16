@@ -1,0 +1,144 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -6,
+        0,
+        32
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "forward",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -88,
+            0,
+            35
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "up",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -165,
+            0,
+            39
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "back",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -201,
+            0,
+            31
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "side",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            4,
+            0,
+            77
+          ],
+          "bothForearm": [
+            -9,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": []
+  },
+  "instructions": "Circle the arms forward and overhead, then open out and return to the sides.",
+  "id": "mk-arm-circles-front-back",
+  "title": "Arm Circles (Front & Back)"
+}

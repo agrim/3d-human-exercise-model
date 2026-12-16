@@ -1,0 +1,167 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "kneeling",
+    "joints": {
+      "bothUpperArm": [
+        -88,
+        0,
+        -4
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.21,
+        0,
+        1.25
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.72,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "cable-machine",
+      "position": [
+        -0.21,
+        0,
+        1.25
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.72,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -15,
+            0,
+            58
+          ],
+          "bothForearm": [
+            -115,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Draw the attachment toward the face with high elbows. Reach forward to reset.",
+  "id": "mk-cable-rope-kneeling-face-pull",
+  "title": "Cable Rope Kneeling Face Pull"
+}

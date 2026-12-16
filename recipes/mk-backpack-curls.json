@@ -1,0 +1,112 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -18,
+        0,
+        -14
+      ],
+      "bothForearm": [
+        -23,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "weighted-pack",
+      "position": [
+        0.0,
+        0.94648,
+        0.44179
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -20,
+            0,
+            -14
+          ],
+          "bothForearm": [
+            -109,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.37924,
+            0.3584
+          ],
+          "controlPosition": [
+            0.0,
+            1.19898,
+            0.57919
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.94648,
+            0.44179
+          ],
+          "controlPosition": [
+            0.0,
+            1.19898,
+            0.57919
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "instructions": "Hold one load between both hands. Bend the elbows to bring the load to chest height, then lower.",
+  "id": "mk-backpack-curls",
+  "title": "Backpack Curls"
+}

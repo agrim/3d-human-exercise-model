@@ -1,0 +1,60 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "quadruped"
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            1,
+            0,
+            7
+          ],
+          "leftShin": [
+            87,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques",
+      "spinalErectors"
+    ]
+  },
+  "instructions": "Keep the knee bent and lift the thigh behind you. Return the knee under the hip.",
+  "id": "mk-quadruped-bent-knee-hip-extension",
+  "title": "Quadruped Bent-Knee Hip Extension"
+}

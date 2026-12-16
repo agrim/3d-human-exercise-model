@@ -1,0 +1,134 @@
+{
+  "eml": "1.1",
+  "id": "mk-kettlebell-push-press",
+  "title": "Kettlebell Push Press",
+  "instructions": "Dip at the knees, then extend the legs to assist the overhead press. Return the weights to shoulder level.",
+  "start": {
+    "pose": "paired-dumbbell-rack",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 10
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-bell",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        3,
+        -11.5
+      ]
+    },
+    {
+      "id": "right-bell",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        -3,
+        11.5
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "squat",
+      "seconds": 1.1,
+      "actions": [
+        {
+          "use": "squat-upright",
+          "amount": 0.28
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "seconds": 0.62,
+      "actions": [
+        {
+          "use": "paired-dumbbell-press",
+          "amount": 0.35
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 0.58,
+      "actions": [
+        {
+          "use": "paired-dumbbell-press",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "rack",
+      "seconds": 1.5,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

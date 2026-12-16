@@ -1,0 +1,100 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothThigh": [
+        -9,
+        0,
+        5
+      ],
+      "bothShin": [
+        13,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -4,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "dumbbell",
+      "position": [
+        0.0,
+        0.15653,
+        0.1406
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift-toes",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [
+            -31,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.15653,
+            0.1406
+          ],
+          "controlPosition": [
+            0.0,
+            0.15653,
+            0.1406
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.15653,
+            0.1406
+          ],
+          "controlPosition": [
+            0.0,
+            0.15653,
+            0.1406
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "tibialisAnterior"
+    ],
+    "secondary": []
+  },
+  "instructions": "Keep the heels down and lift the front of both feet. Lower the toes slowly.",
+  "id": "mk-dumbbell-tibialis-raise",
+  "title": "Dumbbell Tibialis Raise"
+}

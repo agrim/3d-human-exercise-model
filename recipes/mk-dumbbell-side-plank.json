@@ -1,0 +1,117 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-side-plank",
+  "title": "Dumbbell Side Plank",
+  "instructions": "Press the supporting forearm down and maintain a straight line through the hips. Stabilize a weight at the top hip.",
+  "start": {
+    "pose": "upper-side-forearm-support"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          0,
+          0.16,
+          0
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "leftForearm",
+      "surface": "floor"
+    },
+    {
+      "body": "leftFoot",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 5,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "obliques",
+      "abdominals"
+    ],
+    "secondary": [
+      "anteriorDeltoids",
+      "lateralDeltoids",
+      "glutes"
+    ]
+  },
+  "camera": [
+    -73,
+    12
+  ],
+  "sideFocus": {
+    "groups": [
+      "obliques",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftForearm",
+      "offset": [
+        0.0089,
+        -0.0506,
+        -0.0286
+      ],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "support",
+      "landmark": "leftFoot",
+      "offset": [
+        0.0983,
+        -0.0663,
+        0.0919
+      ],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "hinge",
+      "joint": "leftForearm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "min": -108,
+      "max": -73,
+      "maxSwing": 12
+    }
+  ]
+}

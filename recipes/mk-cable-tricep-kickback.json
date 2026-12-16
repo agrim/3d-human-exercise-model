@@ -1,0 +1,120 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-hip-hinge",
+    "joints": {
+      "bothUpperArm": [
+        4,
+        0,
+        8
+      ],
+      "bothForearm": [
+        -97,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.29,
+        0,
+        0.92
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.085,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            4,
+            0,
+            8
+          ],
+          "leftForearm": [
+            -8,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Hinge at the hips. Keep the upper arm beside the trunk as you straighten the elbow.",
+  "id": "mk-cable-tricep-kickback",
+  "title": "Cable Tricep Kickback"
+}

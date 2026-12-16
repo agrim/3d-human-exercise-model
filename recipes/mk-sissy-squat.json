@@ -1,0 +1,107 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -74,
+        0,
+        2
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "ankle-roller",
+      "position": [
+        0,
+        0.21,
+        0.11
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lean-back",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -17,
+            0,
+            4
+          ],
+          "bothShin": [
+            76,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -33,
+            0,
+            0
+          ],
+          "pelvis": [
+            -23,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.23,
+          -0.19
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "instructions": "Brace the shins at the roller. Bend the knees as the trunk reclines, then rise.",
+  "id": "mk-sissy-squat",
+  "title": "Sissy Squat"
+}

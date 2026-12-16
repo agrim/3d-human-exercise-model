@@ -1,0 +1,156 @@
+{
+  "eml": "1.1",
+  "id": "mk-suspension-side-plank",
+  "title": "Suspension Side Plank",
+  "instructions": "Support the trunk on one forearm with the feet suspended. Hold the hips steady.",
+  "start": {
+    "pose": "upper-side-forearm-support"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -0.69
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "supports": [
+    {
+      "body": "leftForearm",
+      "surface": "floor"
+    },
+    {
+      "body": "leftFoot",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 5,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "obliques",
+      "abdominals"
+    ],
+    "secondary": [
+      "anteriorDeltoids",
+      "lateralDeltoids",
+      "glutes"
+    ]
+  },
+  "camera": [
+    -73,
+    12
+  ],
+  "sideFocus": {
+    "groups": [
+      "obliques",
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftForearm",
+      "offset": [
+        0.0089,
+        -0.0506,
+        -0.0286
+      ],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "support",
+      "landmark": "leftFoot",
+      "offset": [
+        0.0983,
+        -0.0663,
+        0.0919
+      ],
+      "surface": "floor",
+      "min": -0.004,
+      "max": 0.012
+    },
+    {
+      "kind": "hinge",
+      "joint": "leftForearm",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "min": -108,
+      "max": -73,
+      "maxSwing": 12
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
+}

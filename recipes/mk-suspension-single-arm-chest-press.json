@@ -1,0 +1,173 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "pelvis": [
+        35,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -35,
+        0,
+        0
+      ],
+      "leftUpperArm": [
+        5,
+        0,
+        19
+      ],
+      "leftForearm": [
+        -89,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        0,
+        0,
+        6
+      ],
+      "rightForearm": [
+        -11,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.12366769208162764,
+      0.46517048988069837
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0,
+        2.26,
+        -1.12
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "draw",
+      "seconds": 1.38,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            17,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -17,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -86,
+            0,
+            3
+          ],
+          "leftForearm": [
+            -7,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.012436842913978285,
+          0.23711345253013955
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.38,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "pectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "lateralDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ],
+  "instructions": "Lower the chest between the handles and press away with the body in one line.",
+  "id": "mk-suspension-single-arm-chest-press",
+  "title": "Suspension Single-Arm Chest Press"
+}

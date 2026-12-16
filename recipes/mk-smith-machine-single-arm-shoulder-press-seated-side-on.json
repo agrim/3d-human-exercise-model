@@ -1,0 +1,234 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "rightUpperArm": [
+        -9,
+        0,
+        11
+      ],
+      "rightForearm": [
+        -31,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ],
+      "leftIndex3": [
+        -29.48,
+        -5.7,
+        2.79
+      ],
+      "leftThumbBase": [
+        -5.13,
+        -11.65,
+        -16.22
+      ],
+      "leftThumb1": [
+        -8.47,
+        -16.03,
+        -27.72
+      ],
+      "leftThumb2": [
+        -5.8,
+        -20.86,
+        -25.33
+      ],
+      "leftIndex1": [
+        -48.59,
+        -6.98,
+        5.0
+      ],
+      "leftIndex2": [
+        -63.41,
+        -10.86,
+        10.13
+      ],
+      "leftMiddle1": [
+        -48.8,
+        -4.86,
+        3.49
+      ],
+      "leftMiddle2": [
+        -63.89,
+        -4.75,
+        4.47
+      ],
+      "leftMiddle3": [
+        -29.9,
+        -2.46,
+        1.21
+      ],
+      "leftRing1": [
+        -48.97,
+        -1.92,
+        1.38
+      ],
+      "leftRing2": [
+        -63.99,
+        -1.39,
+        1.31
+      ],
+      "leftRing3": [
+        -29.92,
+        -2.26,
+        1.12
+      ],
+      "leftLittle1": [
+        -48.88,
+        3.88,
+        -2.79
+      ],
+      "leftLittle2": [
+        -63.89,
+        4.76,
+        -4.48
+      ],
+      "leftLittle3": [
+        -29.81,
+        3.45,
+        -1.7
+      ],
+      "leftUpperArm": [
+        -50,
+        0,
+        5
+      ],
+      "leftForearm": [
+        -111,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0.32,
+        1.208,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "smith-machine",
+      "position": [
+        0.32,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -166,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.32,
+            1.59,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.32,
+            1.208,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "triceps"
+    ]
+  },
+  "instructions": "Sit upright with the bar near shoulder height, press it up and lower slowly.",
+  "id": "mk-smith-machine-single-arm-shoulder-press-seated-side-on",
+  "title": "Single-Arm Smith Machine Shoulder Press (seated, side-on)",
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "load",
+        "socket": "center"
+      },
+      "pole": [
+        1,
+        0,
+        0.6
+      ]
+    }
+  ]
+}

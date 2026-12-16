@@ -1,0 +1,58 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "supine",
+    "joints": {
+      "bothUpperArm": [
+        -26,
+        0,
+        9
+      ],
+      "bothForearm": [
+        -54,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "neck": [
+        -4,
+        0,
+        0
+      ],
+      "head": [
+        7,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": []
+  },
+  "instructions": "Rest face up. Tuck the chin slightly and hold without lifting the shoulders.",
+  "id": "studio-lying-neck-retraction-isometric",
+  "title": "Lying Neck Retraction Isometric"
+}

@@ -1,0 +1,155 @@
+{
+  "eml": "1.1",
+  "id": "mk-pike-push-up",
+  "title": "Pike Push-Up",
+  "instructions": "Keep the hips high as the head moves toward the space between the hands.",
+  "start": {
+    "pose": "high-plank",
+    "joints": {
+      "pelvis": [
+        122,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -91,
+        0,
+        4
+      ]
+    },
+    "root": [
+      0,
+      -0.13,
+      0.084
+    ]
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.57,
+        0.37,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.57,
+        0.37,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.003,
+          -0.35
+        ]
+      },
+      "pole": [
+        0.13,
+        0,
+        1
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.109,
+          0.003,
+          -0.35
+        ]
+      },
+      "pole": [
+        -0.13,
+        0,
+        1
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.55,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            136,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.147,
+          0.132
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.55,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    54,
+    14
+  ]
+}

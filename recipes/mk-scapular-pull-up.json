@@ -1,0 +1,92 @@
+{
+  "eml": "1.1",
+  "id": "mk-scapular-pull-up",
+  "title": "Scapular Pull-up",
+  "instructions": "Keep the arms long. Depress the shoulder blades to lift the torso a short distance, then relax.",
+  "start": {
+    "pose": "upper-overhand-hang-start",
+    "root": [
+      0,
+      0.164,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [
+        0,
+        2.11605,
+        0.15
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.31,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.31,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull-up",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-vertical-body-pull",
+          "amount": 0.127
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "forearms",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ]
+}

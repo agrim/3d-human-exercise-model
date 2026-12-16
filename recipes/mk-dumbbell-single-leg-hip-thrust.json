@@ -1,0 +1,150 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-single-leg-hip-thrust",
+  "title": "Dumbbell Single Leg Hip Thrust",
+  "instructions": "Press through the supporting heel and lift the hips until the trunk aligns with the thighs. Lower in control.",
+  "start": {
+    "pose": "lower-thrust",
+    "root": [
+      0,
+      -0.675,
+      0.017
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -6,
+        0,
+        29
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "rightThigh": [
+        -51,
+        0,
+        0
+      ],
+      "rightShin": [
+        27,
+        0,
+        0
+      ],
+      "rightFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.555
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          0.078,
+          0.218
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.143,
+          0.003,
+          0.555
+        ]
+      },
+      "pole": [
+        0.1,
+        1,
+        0.25
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-thrust-raise",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.397,
+          0.162
+        ],
+        "joints": {
+          "rightThigh": [
+            -12,
+            0,
+            0
+          ],
+          "rightShin": [
+            35,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    55,
+    15
+  ]
+}

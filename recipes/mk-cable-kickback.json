@@ -1,0 +1,116 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        -5,
+        0,
+        4
+      ],
+      "leftShin": [
+        18,
+        0,
+        0
+      ],
+      "leftFoot": [
+        -12,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.22,
+        0,
+        1.1
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.08,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "move-leg",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            26,
+            0,
+            6
+          ],
+          "leftShin": [
+            12,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -19,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Brace over the support and extend the working leg behind the hip. Return without twisting.",
+  "id": "mk-cable-kickback",
+  "title": "Cable Kickback"
+}

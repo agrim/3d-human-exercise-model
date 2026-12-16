@@ -1,0 +1,72 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        -24,
+        0,
+        7
+      ],
+      "leftShin": [
+        57,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -12,
+            0,
+            44
+          ],
+          "leftShin": [
+            14,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": []
+  },
+  "instructions": "Balance on one leg. Lift the other leg sideways and bring it back with the torso still.",
+  "id": "mk-bodyweight-hip-abduction",
+  "title": "Bodyweight Hip Abduction"
+}

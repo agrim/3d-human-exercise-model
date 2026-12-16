@@ -1,0 +1,101 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -90,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -8,
+        0,
+        3
+      ],
+      "bothShin": [
+        4,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -12,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.731,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -95,
+            0,
+            3
+          ],
+          "bothShin": [
+            5,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "quadriceps",
+      "adductors"
+    ]
+  },
+  "instructions": "Raise both long legs from the hips. Lower with the torso still.",
+  "id": "mk-lying-straight-leg-raise",
+  "title": "Lying Leg Raise, straight legs"
+}

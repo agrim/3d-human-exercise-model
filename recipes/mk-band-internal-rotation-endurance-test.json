@@ -1,0 +1,117 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftUpperArm": [
+        0,
+        0,
+        5
+      ],
+      "leftForearm": [
+        -88,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "secure-band-anchor",
+      "position": [
+        0.96,
+        1.05,
+        0.3
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "rotate",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            0,
+            -48,
+            5
+          ],
+          "leftForearm": [
+            -88,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "pectorals",
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "band"
+    }
+  ],
+  "instructions": "Keep the elbow against the side. Rotate the forearm through a horizontal arc without turning the torso.",
+  "id": "mk-band-internal-rotation-endurance-test",
+  "title": "Rotator Cuff Endurance Test (internal rotation, resistance band)"
+}

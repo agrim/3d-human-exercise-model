@@ -1,0 +1,186 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        90,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        48,
+        0,
+        14
+      ],
+      "bothForearm": [
+        -90,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        0,
+        0,
+        3
+      ],
+      "bothShin": [
+        9,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -17,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.716,
+      0.05
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -33,
+            0,
+            0
+          ],
+          "chest": [
+            -17,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -23,
+            0,
+            14
+          ],
+          "bothForearm": [
+            -64,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -33,
+            0,
+            0
+          ],
+          "chest": [
+            -17,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -23,
+            0,
+            14
+          ],
+          "bothForearm": [
+            -64,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "spinalErectors"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.27,
+          0.024,
+          0.437
+        ]
+      },
+      "pole": [
+        0.28,
+        0,
+        -1
+      ],
+      "rotation": [
+        -68,
+        0,
+        -174
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.27,
+          0.024,
+          0.437
+        ]
+      },
+      "pole": [
+        -0.28,
+        0,
+        -1
+      ],
+      "rotation": [
+        -68,
+        0,
+        174
+      ]
+    }
+  ],
+  "instructions": "From face down, lift the chest while keeping the pelvis low. Lower slowly.",
+  "id": "mk-prone-press-up-spinal-extension",
+  "title": "Spinal Extension Mobility (prone press-up)"
+}

@@ -1,0 +1,110 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -16,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "kettlebell",
+      "position": [
+        0.0,
+        0.87269,
+        0.27992
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -84,
+            0,
+            -12
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.43101,
+            0.57611
+          ],
+          "controlPosition": [
+            0.0,
+            1.06373,
+            0.60086
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.87269,
+            0.27992
+          ],
+          "controlPosition": [
+            0.0,
+            1.06373,
+            0.60086
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": []
+  },
+  "instructions": "With long arms raise the load in front to shoulder height, then lower slowly.",
+  "id": "mk-kettlebell-front-raise",
+  "title": "Kettlebell Front Raise"
+}

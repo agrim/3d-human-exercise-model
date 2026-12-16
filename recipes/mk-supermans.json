@@ -1,0 +1,174 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        90,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -158,
+        0,
+        20
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        0,
+        0,
+        3
+      ],
+      "bothShin": [
+        9,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -17,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.716,
+      0.05
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -14,
+            0,
+            0
+          ],
+          "chest": [
+            -7,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -169,
+            0,
+            18
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            14,
+            0,
+            4
+          ],
+          "bothShin": [
+            9,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -27,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -14,
+            0,
+            0
+          ],
+          "chest": [
+            -7,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -169,
+            0,
+            18
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            14,
+            0,
+            4
+          ],
+          "bothShin": [
+            9,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -27,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "spinalErectors"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings"
+    ]
+  },
+  "instructions": "From a face-down position lift the chest, arms and thighs together. Pause, then lower.",
+  "id": "mk-supermans",
+  "title": "Supermans"
+}

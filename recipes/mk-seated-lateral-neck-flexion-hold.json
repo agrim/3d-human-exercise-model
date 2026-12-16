@@ -1,0 +1,81 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "tilt",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            0,
+            0,
+            16
+          ],
+          "head": [
+            0,
+            0,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            0,
+            0,
+            16
+          ],
+          "head": [
+            0,
+            0,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  "instructions": "Keep the shoulders level and ease one ear toward the shoulder. Pause, return and change sides.",
+  "id": "mk-seated-lateral-neck-flexion-hold",
+  "title": "Seated Lateral Neck Flexion (Hold)"
+}

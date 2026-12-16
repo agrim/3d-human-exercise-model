@@ -1,0 +1,180 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -12,
+        0,
+        7
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 0.57,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -164,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "snap",
+      "seconds": 0.46,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -35.510000000000005,
+            0,
+            6
+          ],
+          "bothShin": [
+            48.910000000000004,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -13.4,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            22,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -18,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            18.76,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.085,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.4,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -35.510000000000005,
+            0,
+            6
+          ],
+          "bothShin": [
+            48.910000000000004,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -13.4,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            22,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -18,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            18.76,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.085,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings",
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "instructions": "Reach tall, then drop rapidly into a bent-knee landing stance. Stabilize before rising.",
+  "id": "mk-snap-down-landing",
+  "title": "Snap-Down Landing"
+}

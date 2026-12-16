@@ -1,0 +1,220 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-single-arm-chest-press",
+  "title": "Dumbbell Single Arm Chest Press",
+  "instructions": "Stabilize the shoulders against the support. Press from chest level and lower along the same path.",
+  "start": {
+    "pose": "upper-flat-dumbbell-press-start",
+    "joints": {
+      "rightUpperArm": [
+        0,
+        0,
+        6
+      ],
+      "rightForearm": [
+        -10,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "rotation": [
+        0,
+        3,
+        -11.5
+      ],
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        -0.088,
+        0.749,
+        0.657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0.088,
+        0.749,
+        0.657
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "press-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-horizontal-press-midrange",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "press",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "horizontal-press",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out",
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-horizontal-press-midrange",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out",
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -10,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ]
+}

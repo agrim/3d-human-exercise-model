@@ -1,0 +1,181 @@
+{
+  "eml": "1.1",
+  "id": "mk-single-leg-press",
+  "title": "Single-Leg Press",
+  "instructions": "Bend the working knee to bring the footplate closer, then extend the leg without lifting the pelvis.",
+  "start": {
+    "pose": "lower-sled-seat",
+    "root": [
+      0,
+      -0.397,
+      -0.015
+    ],
+    "joints": {
+      "rightThigh": [
+        -52,
+        0,
+        24
+      ],
+      "rightShin": [
+        108,
+        0,
+        0
+      ],
+      "rightFoot": [
+        -16,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "machine",
+      "kind": "leg-press-machine",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sled",
+      "kind": "footplate",
+      "position": [
+        0,
+        0.85,
+        0.65
+      ],
+      "rotation": [
+        32,
+        0,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "item": "sled",
+        "socket": "leftFoot"
+      },
+      "pole": [
+        0.15,
+        1,
+        0.1
+      ],
+      "rotation": [
+        32,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower-sled",
+      "seconds": 2.142,
+      "actions": [
+        {
+          "use": "lower-sled-lower",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "sled": {
+          "position": [
+            0,
+            0.63,
+            0.43
+          ]
+        }
+      },
+      "detail": {
+        "joints": {
+          "rightThigh": [
+            -52,
+            0,
+            24
+          ],
+          "rightShin": [
+            108,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -16,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "press",
+      "seconds": 2.142,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "camera": [
+    45,
+    12
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "machine"
+    },
+    {
+      "body": "chest",
+      "surface": "machine"
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "pelvis",
+      "offset": [
+        -0.0493,
+        -0.0152,
+        -0.072
+      ],
+      "surface": {
+        "item": "machine",
+        "part": 5
+      },
+      "min": -0.005,
+      "max": 0.009,
+      "edgeTolerance": 0.004
+    },
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [
+        -0.0645,
+        0.1373,
+        -0.0826
+      ],
+      "surface": {
+        "item": "machine",
+        "part": 8
+      },
+      "min": -0.005,
+      "max": 0.014,
+      "edgeTolerance": 0.004
+    }
+  ]
+}

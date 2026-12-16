@@ -1,0 +1,100 @@
+{
+  "eml": "1.1",
+  "id": "mk-frog-pump",
+  "title": "Frog Pump",
+  "instructions": "Press through the supporting heel and lift the hips until the trunk aligns with the thighs. Lower in control.",
+  "start": {
+    "pose": "lower-bridge",
+    "joints": {
+      "bothThigh": [
+        -47,
+        0,
+        29
+      ],
+      "bothShin": [
+        94,
+        0,
+        0
+      ],
+      "bothFoot": [
+        43,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.143,
+          0.003,
+          0.54
+        ]
+      },
+      "pole": [
+        0.45,
+        0.84,
+        0.29
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.143,
+          0.003,
+          0.54
+        ]
+      },
+      "pole": [
+        -0.45,
+        0.84,
+        0.29
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-bridge-raise",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    55,
+    15
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "floor"
+    }
+  ]
+}

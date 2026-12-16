@@ -1,0 +1,218 @@
+{
+  "eml": "1.1",
+  "id": "mk-smith-machine-decline-bench-press",
+  "title": "Smith Machine Decline Bench Press",
+  "instructions": "Brace against the declined pad and lift the bar from the chest. Keep the bar level as it returns.",
+  "start": {
+    "pose": "upper-decline-bench-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        63.58,
+        -28.24,
+        25.77
+      ],
+      "bothForearm": [
+        -76.26,
+        36.71,
+        82.2
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "decline-bench",
+      "position": [
+        0,
+        0,
+        -0.0642
+      ]
+    },
+    {
+      "id": "rack",
+      "kind": "smith-machine",
+      "position": [
+        0,
+        0,
+        -0.4
+      ]
+    },
+    {
+      "id": "weight",
+      "kind": "barbell",
+      "position": [
+        -0.00037,
+        0.53258,
+        -0.35095
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.27886,
+          2e-05,
+          -0.00034
+        ],
+        "rightGrip": [
+          -0.27886,
+          -2e-05,
+          0.00034
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        -0.091,
+        0.752,
+        0.653
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0.091,
+        0.752,
+        0.653
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "weight",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "weight",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "bench"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "horizontal-press",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            111.77,
+            -152.84,
+            -86.71
+          ],
+          "bothForearm": [
+            -47.08,
+            -75.22,
+            64.76
+          ]
+        }
+      },
+      "items": {
+        "weight": {
+          "position": [
+            -0.00037,
+            0.96659,
+            -0.47095
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": [],
+      "items": {
+        "weight": {
+          "position": [
+            -0.00037,
+            0.53258,
+            -0.35095
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids"
+    ]
+  },
+  "camera": [
+    119,
+    32
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftThigh",
+      "offset": [
+        -0.0424,
+        -0.3972,
+        -0.0325
+      ],
+      "surface": {
+        "item": "bench",
+        "part": 0
+      },
+      "min": -0.005,
+      "max": 0.009,
+      "edgeTolerance": 0.004
+    },
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [
+        0.0669,
+        0.1412,
+        -0.0827
+      ],
+      "surface": {
+        "item": "bench",
+        "part": 1
+      },
+      "min": -0.005,
+      "max": 0.014,
+      "edgeTolerance": 0.004
+    }
+  ]
+}

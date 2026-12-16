@@ -1,0 +1,136 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -30,
+        0,
+        3
+      ],
+      "bothForearm": [
+        -6,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "spine": [
+        25,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "cable-machine",
+      "position": [
+        0.48,
+        0,
+        0.68
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "cable-machine",
+      "position": [
+        -0.48,
+        0,
+        0.68
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "rightHand",
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "elevate",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothClavicle": [
+            0,
+            0,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "trapezius"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "cable"
+    },
+    {
+      "from": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Keep the elbows extended. Raise the shoulders straight toward the ears, pause and lower.",
+  "id": "mk-cable-30-degree-shrug",
+  "title": "Cable 30 Degree Shrug"
+}

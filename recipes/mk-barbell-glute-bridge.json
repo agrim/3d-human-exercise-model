@@ -1,0 +1,96 @@
+{
+  "eml": "1.1",
+  "id": "mk-barbell-glute-bridge",
+  "title": "Barbell Glute Bridge",
+  "instructions": "Press through the supporting heel and lift the hips until the trunk aligns with the thighs. Lower in control.",
+  "start": {
+    "pose": "lower-bridge"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "barbell",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          0.078,
+          0.218
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.143,
+          0.003,
+          0.54
+        ]
+      },
+      "pole": [
+        0.1,
+        1,
+        0.25
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.143,
+          0.003,
+          0.54
+        ]
+      },
+      "pole": [
+        -0.1,
+        1,
+        0.25
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-bridge-raise",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    55,
+    15
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "floor"
+    }
+  ]
+}

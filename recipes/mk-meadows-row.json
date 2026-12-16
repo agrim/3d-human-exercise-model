@@ -1,0 +1,152 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-hip-hinge",
+    "joints": {
+      "bothUpperArm": [
+        -58,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "leftUpperArm": [
+        -65,
+        0,
+        4
+      ],
+      "leftForearm": [
+        -7,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "chest": [
+        0,
+        25,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "position": [
+        0.4927050852902835,
+        0.32397586202316453,
+        1.454339290824602
+      ],
+      "rotation": [
+        0,
+        -71.76,
+        -90
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "landmine-base",
+      "position": [
+        0.4927050852902835,
+        0,
+        2.454339290824602
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            3,
+            0,
+            4
+          ],
+          "leftForearm": [
+            -80,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "bar": {
+          "position": [
+            0.3896963615061733,
+            0.39383888698893504,
+            1.1988387075205555
+          ],
+          "rotation": [
+            0,
+            -67.64,
+            -90
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [
+            0.4927050852902835,
+            0.32397586202316453,
+            1.454339290824602
+          ],
+          "rotation": [
+            0,
+            -71.76,
+            -90
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "trapezius",
+      "biceps",
+      "lateralDeltoids",
+      "abdominals",
+      "obliques",
+      "triceps"
+    ]
+  },
+  "instructions": "Hold the free end of the anchored bar. Pull the loaded end toward the ribs and return it under control.",
+  "id": "mk-meadows-row",
+  "title": "Meadows Row"
+}

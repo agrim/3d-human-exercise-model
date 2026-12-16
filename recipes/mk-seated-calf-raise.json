@@ -1,0 +1,113 @@
+{
+  "eml": "1.1",
+  "id": "mk-seated-calf-raise",
+  "title": "Seated Calf Raise",
+  "instructions": "Press the forefoot down to lift the heel. Pause at the top and lower slowly.",
+  "start": {
+    "pose": "lower-seat",
+    "root": [
+      0,
+      -0.34,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.081
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftShin",
+        "offset": [
+          0,
+          0.06,
+          0.13
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightShin",
+        "offset": [
+          0,
+          0.06,
+          0.13
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.08,
+          0.45
+        ]
+      },
+      "pole": [
+        0.12,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.13,
+          0.08,
+          0.45
+        ]
+      },
+      "pole": [
+        -0.12,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise-heels",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-ankle-rise-seated",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower-heels",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    63,
+    12
+  ]
+}

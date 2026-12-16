@@ -1,0 +1,209 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -12,
+        0,
+        7
+      ],
+      "bothForearm": [
+        -10,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "load",
+      "seconds": 0.51,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -35.510000000000005,
+            0,
+            6
+          ],
+          "bothShin": [
+            48.910000000000004,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -13.4,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            22,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -18,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            18.76,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.085,
+          0
+        ]
+      }
+    },
+    {
+      "id": "take-off",
+      "seconds": 0.44,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -3,
+            0,
+            5
+          ],
+          "bothShin": [
+            18,
+            0,
+            0
+          ],
+          "bothFoot": [
+            17,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -74,
+            0,
+            12
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0.0,
+          0.243,
+          0.34
+        ]
+      }
+    },
+    {
+      "id": "land",
+      "seconds": 0.45,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -35.510000000000005,
+            0,
+            6
+          ],
+          "bothShin": [
+            48.910000000000004,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -13.4,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            22,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -18,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            18.76,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.085,
+          0.68
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 0.59,
+      "actions": [],
+      "detail": {
+        "root": [
+          0,
+          0,
+          0.68
+        ]
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "once",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings",
+      "gastrocnemius",
+      "soleus",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Bend through the hips and knees, drive up, then soften the landing before standing.",
+  "id": "mk-broad-jump",
+  "title": "Broad Jump"
+}

@@ -1,0 +1,142 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -80,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        1.42006,
+        0.5792
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.28,
+        0,
+        1.29
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          1.17,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "row",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            14,
+            0,
+            4
+          ],
+          "bothForearm": [
+            -87,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.13696,
+            0.25422
+          ],
+          "controlPosition": [
+            0.0,
+            1.13407,
+            0.51065
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.42006,
+            0.5792
+          ],
+          "controlPosition": [
+            0.0,
+            1.13407,
+            0.51065
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Reach toward the pulley, then draw the elbow behind the torso. Let the shoulder blade glide as the arm extends.",
+  "id": "mk-cable-row-bar-standing-row",
+  "title": "Cable Row Bar Standing Row"
+}

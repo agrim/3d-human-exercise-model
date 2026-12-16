@@ -1,0 +1,399 @@
+{
+  "eml": "1.1",
+  "id": "mk-step-down-to-balance",
+  "title": "Step-Down to Balance",
+  "instructions": "Balance on the step and slowly lower the free leg until the toes meet the floor. Repeat on the other side.",
+  "start": {
+    "pose": "lower-step",
+    "root": [
+      0,
+      -0.09,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "platform",
+      "kind": "step",
+      "position": [
+        0,
+        0.17,
+        0.3
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.14,
+          0.282,
+          0.27
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        5,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.14,
+          0.003,
+          0.067
+        ]
+      },
+      "pole": [
+        -0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        -5,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "set",
+      "seconds": 0.13,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.14,
+              0.282,
+              0.27
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.14,
+              0.003,
+              0.067
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rise",
+      "seconds": 1.05,
+      "actions": [
+        {
+          "use": "lower-step-drive",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.14,
+              0.282,
+              0.27
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.14,
+              0.329,
+              0.2
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        }
+      ],
+      "detail": {
+        "root": [
+          0.06,
+          0.235,
+          0.12
+        ]
+      }
+    },
+    {
+      "id": "bring-up",
+      "seconds": 1.25,
+      "actions": [
+        {
+          "use": "lower-step-drive",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.14,
+              0.282,
+              0.27
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.14,
+              0.65,
+              0.58
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        }
+      ],
+      "detail": {
+        "root": [
+          0.06,
+          0.26,
+          0.12
+        ],
+        "joints": {
+          "rightThigh": [
+            -76,
+            0,
+            0
+          ],
+          "rightShin": [
+            85,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "balance",
+      "seconds": 1.62,
+      "actions": [
+        {
+          "use": "lower-step-drive",
+          "amount": 1
+        }
+      ],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.14,
+              0.282,
+              0.27
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.14,
+              0.65,
+              0.58
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        }
+      ],
+      "detail": {
+        "root": [
+          0.06,
+          0.26,
+          0.12
+        ],
+        "joints": {
+          "rightThigh": [
+            -76,
+            0,
+            0
+          ],
+          "rightShin": [
+            85,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "step-down",
+      "seconds": 1.9,
+      "actions": [],
+      "contacts": [
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.14,
+              0.282,
+              0.27
+            ]
+          },
+          "pole": [
+            0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.14,
+              0.003,
+              0.067
+            ]
+          },
+          "pole": [
+            -0.1,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            -5,
+            0
+          ],
+          "engage": "reach"
+        }
+      ]
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "sideFocus": {
+    "groups": [
+      "quadriceps",
+      "glutes"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ]
+}

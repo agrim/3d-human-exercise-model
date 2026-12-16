@@ -1,0 +1,147 @@
+{
+  "eml": "1.1",
+  "id": "mk-assisted-pistol-squat",
+  "title": "Pistol Squat (Assisted)",
+  "instructions": "Balance on one leg. Reach the other foot forward as you sit down and stand again.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.35,
+      "toeOut": 12
+    },
+    "joints": {
+      "bothThigh": {
+        "y": 12
+      },
+      "rightThigh": [
+        -31,
+        0,
+        7
+      ],
+      "rightShin": [
+        16,
+        0,
+        0
+      ],
+      "rightFoot": [
+        0,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -74,
+        0,
+        3
+      ],
+      "bothForearm": [
+        -18,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "secure-low-bar",
+      "position": [
+        0,
+        1.31,
+        0.58
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "descend",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "squat-down",
+          "amount": 0.82
+        },
+        {
+          "use": "lower-counterbalance",
+          "amount": 1
+        },
+        {
+          "use": "lower-track-squat-stance",
+          "amount": 0.35
+        }
+      ],
+      "detail": {
+        "joints": {
+          "rightThigh": [
+            -107,
+            0,
+            5
+          ],
+          "rightShin": [
+            12,
+            0,
+            0
+          ],
+          "rightFoot": [
+            5,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -89,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -15,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    44,
+    10
+  ]
+}

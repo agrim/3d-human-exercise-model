@@ -1,0 +1,228 @@
+{
+  "eml": "1.1",
+  "id": "mk-cross-body-hammer-curl",
+  "title": "Cross-Body Hammer Curl",
+  "instructions": "Bring each thumb toward the opposite shoulder, keeping the palm facing inward.",
+  "start": {
+    "pose": "upper-standing-grip-both",
+    "root": [
+      0,
+      -0.025,
+      -0.008
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -15,
+        0,
+        6
+      ],
+      "bothForearm": [
+        -19,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -12.74,
+        0.84,
+        5.74
+      ],
+      "bothShin": [
+        26.27,
+        0.31,
+        -1.89
+      ],
+      "bothFoot": [
+        -13.43,
+        -1.6,
+        -3.55
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.068,
+        0.019,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.068,
+        0.019,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "left-curl",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -32,
+            -18,
+            -33
+          ],
+          "leftForearm": [
+            -103,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "left-extend",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -15,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -19,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-curl",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            -32,
+            18,
+            33
+          ],
+          "rightForearm": [
+            -103,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-extend",
+      "seconds": 1.6,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            -15,
+            0,
+            -6
+          ],
+          "rightForearm": [
+            -19,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ]
+}

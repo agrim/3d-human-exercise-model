@@ -1,0 +1,433 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        90,
+        0,
+        0
+      ],
+      "neck": [
+        -9,
+        0,
+        0
+      ],
+      "bothThigh": [
+        0,
+        0,
+        0
+      ],
+      "bothShin": [
+        6,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -12,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -165,
+        0,
+        6
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "leftThigh": [
+        -9.19238815542512,
+        0,
+        4
+      ],
+      "leftShin": [
+        13,
+        0,
+        0
+      ],
+      "leftFoot": [
+        -18,
+        0,
+        0
+      ],
+      "rightThigh": [
+        9.19238815542512,
+        0,
+        4
+      ],
+      "rightShin": [
+        13,
+        0,
+        0
+      ],
+      "rightFoot": [
+        -18,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0.078,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "stroke-1",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            0.0,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            1.592040838891559e-15,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-2",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            9.192388155425117,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -9.192388155425117,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-3",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            13.0,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -13.0,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-4",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            9.19238815542512,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -9.19238815542512,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-5",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            1.592040838891559e-15,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            0.0,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-6",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -9.192388155425117,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            9.192388155425117,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-7",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -13.0,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            13.0,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stroke-8",
+      "seconds": 0.39,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -9.19238815542512,
+            0,
+            4
+          ],
+          "leftShin": [
+            13,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -18,
+            0,
+            0
+          ],
+          "rightThigh": [
+            9.19238815542512,
+            0,
+            4
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -18,
+            0,
+            0
+          ]
+        }
+      },
+      "ease": "linear"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "gastrocnemius",
+      "soleus",
+      "lats",
+      "rhomboids",
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "The stroke is shown in place. Keep the arms long and flutter the legs from the hips.",
+  "id": "mk-swim-kick-drill",
+  "title": "Swim Kick Drill"
+}

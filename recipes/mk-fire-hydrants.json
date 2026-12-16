@@ -1,0 +1,58 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "quadruped"
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -52,
+            0,
+            52
+          ],
+          "leftShin": [
+            92,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Keep the knee bent and lift the thigh to the side. Return the knee under the hip.",
+  "id": "mk-fire-hydrants",
+  "title": "Fire Hydrants"
+}

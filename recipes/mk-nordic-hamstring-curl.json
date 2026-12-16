@@ -1,0 +1,88 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "kneeling",
+    "joints": {
+      "bothUpperArm": [
+        -54,
+        0,
+        3
+      ],
+      "bothForearm": [
+        -43,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "ankle-roller",
+      "position": [
+        0,
+        0.151,
+        -0.42
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.89,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            53,
+            0,
+            0
+          ],
+          "bothShin": [
+            39,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.496,
+          0.33
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.89,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "glutes",
+      "gastrocnemius",
+      "soleus",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Anchor both ankles. Keep the hips extended and lower the torso and thighs together, then return to kneeling.",
+  "id": "mk-nordic-hamstring-curl",
+  "title": "Nordic Hamstring Curl"
+}

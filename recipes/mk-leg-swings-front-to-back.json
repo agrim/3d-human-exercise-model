@@ -1,0 +1,75 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        22,
+        0,
+        7
+      ],
+      "leftShin": [
+        17,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 0.787,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -69,
+            0,
+            7
+          ],
+          "leftShin": [
+            18,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 0.787,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "glutes",
+      "quadriceps"
+    ]
+  },
+  "instructions": "Swing one leg forward and backward while the other foot stays planted.",
+  "id": "mk-leg-swings-front-to-back",
+  "title": "Leg Swings (Front-to-Back)"
+}

@@ -1,0 +1,117 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "high-plank",
+    "joints": {
+      "leftThigh": [
+        -108,
+        0,
+        9
+      ],
+      "leftShin": [
+        126,
+        0,
+        0
+      ],
+      "leftFoot": [
+        -27,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.31,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            0,
+            -27,
+            0
+          ],
+          "leftUpperArm": [
+            -25,
+            0,
+            88
+          ],
+          "leftForearm": [
+            -8,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.5,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            0,
+            -27,
+            0
+          ],
+          "leftUpperArm": [
+            -25,
+            0,
+            88
+          ],
+          "leftForearm": [
+            -8,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "pectorals",
+      "lateralDeltoids",
+      "quadriceps",
+      "adductors"
+    ]
+  },
+  "instructions": "Bring one foot outside the hand in a long lunge. Turn the chest and lift the near arm.",
+  "id": "mk-worlds-greatest-stretch",
+  "title": "Worlds Greatest Stretch"
+}

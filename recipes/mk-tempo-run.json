@@ -1,0 +1,716 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "spine": [
+        6,
+        0,
+        0
+      ],
+      "leftThigh": [
+        -29,
+        0,
+        4
+      ],
+      "leftShin": [
+        20,
+        0,
+        0
+      ],
+      "leftFoot": [
+        -8,
+        0,
+        0
+      ],
+      "leftUpperArm": [
+        17.0,
+        0,
+        6
+      ],
+      "leftForearm": [
+        -79,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightThigh": [
+        25,
+        0,
+        4
+      ],
+      "rightShin": [
+        59,
+        0,
+        0
+      ],
+      "rightFoot": [
+        -71,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        -47.0,
+        0,
+        6
+      ],
+      "rightForearm": [
+        -79,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0.026,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "run-deck",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "stride-1",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -13,
+            0,
+            4
+          ],
+          "leftShin": [
+            26,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -13,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            7.627416997969522,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            4,
+            0,
+            4
+          ],
+          "rightShin": [
+            87,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -78,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -37.627416997969526,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.006,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-2",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            7,
+            0,
+            4
+          ],
+          "leftShin": [
+            21,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -28,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -14.999999999999998,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -34,
+            0,
+            4
+          ],
+          "rightShin": [
+            95,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -48,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -15.000000000000005,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.047,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-3",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            22,
+            0,
+            4
+          ],
+          "leftShin": [
+            26,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -35,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -37.62741699796952,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -53,
+            0,
+            4
+          ],
+          "rightShin": [
+            62,
+            0,
+            0
+          ],
+          "rightFoot": [
+            4,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            7.627416997969515,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.105,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-4",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            25,
+            0,
+            4
+          ],
+          "leftShin": [
+            59,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -71,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -47.0,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -29,
+            0,
+            4
+          ],
+          "rightShin": [
+            20,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -8,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            17.0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.026,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-5",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            4,
+            0,
+            4
+          ],
+          "leftShin": [
+            87,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -78,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -37.627416997969526,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -13,
+            0,
+            4
+          ],
+          "rightShin": [
+            26,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -13,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            7.627416997969522,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.006,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-6",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -34,
+            0,
+            4
+          ],
+          "leftShin": [
+            95,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -48,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -15.000000000000005,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            7,
+            0,
+            4
+          ],
+          "rightShin": [
+            21,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -28,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -14.999999999999998,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.047,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-7",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -53,
+            0,
+            4
+          ],
+          "leftShin": [
+            62,
+            0,
+            0
+          ],
+          "leftFoot": [
+            4,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            7.627416997969515,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            22,
+            0,
+            4
+          ],
+          "rightShin": [
+            26,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -35,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -37.62741699796952,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.105,
+          0
+        ]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "stride-8",
+      "seconds": 0.13,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -29,
+            0,
+            4
+          ],
+          "leftShin": [
+            20,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -8,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            17.0,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -79,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            25,
+            0,
+            4
+          ],
+          "rightShin": [
+            59,
+            0,
+            0
+          ],
+          "rightFoot": [
+            -71,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -47.0,
+            0,
+            6
+          ],
+          "rightForearm": [
+            -79,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.026,
+          0
+        ]
+      },
+      "ease": "linear"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes",
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques",
+      "tibialisAnterior"
+    ]
+  },
+  "instructions": "Alternate the feet under the hips and swing each arm with the opposite leg. The stride is shown in place.",
+  "id": "mk-tempo-run",
+  "title": "Tempo Run"
+}

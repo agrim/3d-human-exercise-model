@@ -1,0 +1,194 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        0,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -84,
+        0,
+        0
+      ],
+      "bothHand": [
+        16,
+        0,
+        0
+      ],
+      "bothIndex3": [
+        -29.48,
+        -5.7,
+        2.79
+      ],
+      "bothThumbBase": [
+        -5.13,
+        -11.65,
+        -16.22
+      ],
+      "bothThumb1": [
+        -8.47,
+        -16.03,
+        -27.72
+      ],
+      "bothThumb2": [
+        -5.8,
+        -20.86,
+        -25.33
+      ],
+      "bothIndex1": [
+        -48.59,
+        -6.98,
+        5.0
+      ],
+      "bothIndex2": [
+        -63.41,
+        -10.86,
+        10.13
+      ],
+      "bothMiddle1": [
+        -48.8,
+        -4.86,
+        3.49
+      ],
+      "bothMiddle2": [
+        -63.89,
+        -4.75,
+        4.47
+      ],
+      "bothMiddle3": [
+        -29.9,
+        -2.46,
+        1.21
+      ],
+      "bothRing1": [
+        -48.97,
+        -1.92,
+        1.38
+      ],
+      "bothRing2": [
+        -63.99,
+        -1.39,
+        1.31
+      ],
+      "bothRing3": [
+        -29.92,
+        -2.26,
+        1.12
+      ],
+      "bothLittle1": [
+        -48.88,
+        3.88,
+        -2.79
+      ],
+      "bothLittle2": [
+        -63.89,
+        4.76,
+        -4.48
+      ],
+      "bothLittle3": [
+        -29.81,
+        3.45,
+        -1.7
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0.0,
+        0.83174,
+        0.33977
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            0,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -84,
+            0,
+            0
+          ],
+          "bothHand": [
+            -32,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.88863,
+            0.29708
+          ],
+          "controlPosition": [
+            0.0,
+            0.86923,
+            0.33058
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.35,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.83174,
+            0.33977
+          ],
+          "controlPosition": [
+            0.0,
+            0.86923,
+            0.33058
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "instructions": "Rest the forearms over the thighs. Move the load through the wrists while keeping the elbows still.",
+  "id": "mk-barbell-wrist-curl",
+  "title": "Barbell Wrist Curl"
+}

@@ -1,0 +1,156 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-goblet-split-squat",
+  "title": "Dumbbell Goblet Split Squat",
+  "instructions": "Keep the load at chest height. Keep the feet in a fixed split stance. Lower vertically between them, then extend the front knee and hip.",
+  "start": {
+    "pose": "split-stance",
+    "root": [
+      0,
+      -0.14,
+      0
+    ],
+    "joints": {
+      "rightToe": [
+        -42,
+        0,
+        0
+      ],
+      "leftForearm": [
+        -78.82,
+        49.03,
+        80.45
+      ],
+      "rightForearm": [
+        -78.82,
+        -49.03,
+        -80.45
+      ],
+      "leftUpperArm": [
+        17.31,
+        -55.64,
+        -4.58
+      ],
+      "rightUpperArm": [
+        17.31,
+        55.64,
+        4.58
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bell",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.125,
+          0.17
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.003,
+          0.29
+        ]
+      },
+      "pole": [
+        0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.13,
+          0.003,
+          -0.28
+        ]
+      },
+      "pole": [
+        -0.1,
+        0,
+        1
+      ],
+      "rotation": [
+        42,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bell",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bell",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-split-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    59,
+    10
+  ]
+}

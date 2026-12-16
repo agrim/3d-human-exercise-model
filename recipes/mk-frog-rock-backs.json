@@ -1,0 +1,79 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "quadruped",
+    "joints": {
+      "bothThigh": [
+        -102,
+        0,
+        22
+      ],
+      "bothShin": [
+        110,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "rock",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -116,
+            0,
+            24
+          ],
+          "bothShin": [
+            128,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.344,
+          -0.42
+        ]
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "adductors"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "instructions": "From hands and knees, widen the knees and rock the hips toward the heels.",
+  "id": "mk-frog-rock-backs",
+  "title": "Frog Rock-Backs"
+}

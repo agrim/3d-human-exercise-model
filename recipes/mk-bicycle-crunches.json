@@ -1,0 +1,117 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-supine-tabletop",
+    "joints": {
+      "bothUpperArm": [
+        -56,
+        0,
+        36
+      ],
+      "bothForearm": [
+        -129,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "left-twist",
+      "seconds": 0.97,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            26,
+            23,
+            0
+          ],
+          "chest": [
+            14,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -18,
+            0,
+            2
+          ],
+          "leftShin": [
+            9,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-twist",
+      "seconds": 0.97,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            26,
+            -23,
+            0
+          ],
+          "chest": [
+            14,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -18,
+            0,
+            2
+          ],
+          "rightShin": [
+            9,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset",
+      "seconds": 1.2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "instructions": "Turn one shoulder toward the opposite knee as the other leg extends. Switch sides.",
+  "id": "mk-bicycle-crunches",
+  "title": "Bicycle Crunches"
+}

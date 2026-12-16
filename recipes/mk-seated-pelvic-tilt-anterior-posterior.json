@@ -1,0 +1,76 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "spine": [
+        12,
+        0,
+        0
+      ],
+      "pelvis": [
+        -6,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "tilt",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [
+            -13,
+            0,
+            0
+          ],
+          "pelvis": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "glutes"
+    ]
+  },
+  "instructions": "Rock the pelvis forward and backward, allowing the low back to follow.",
+  "id": "mk-seated-pelvic-tilt-anterior-posterior",
+  "title": "Seated Pelvic Tilt (Anterior / Posterior)"
+}

@@ -1,0 +1,130 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-flat-bench",
+    "joints": {
+      "bothUpperArm": [
+        -90,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.32
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "dumbbell",
+      "position": [
+        0.0,
+        1.09664,
+        -0.64754
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -159,
+            0,
+            -12
+          ],
+          "bothForearm": [
+            -17,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.57357,
+            -1.05413
+          ],
+          "controlPosition": [
+            0.0,
+            0.96806,
+            -1.01812
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.09664,
+            -0.64754
+          ],
+          "controlPosition": [
+            0.0,
+            0.96806,
+            -1.01812
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "pectorals",
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Sweep the load back over the head with a soft elbow. Bring it back over the rib cage.",
+  "id": "mk-dumbbell-pullover",
+  "title": "Dumbbell Pullover"
+}

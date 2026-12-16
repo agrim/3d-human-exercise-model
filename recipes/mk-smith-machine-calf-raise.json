@@ -1,0 +1,156 @@
+{
+  "eml": "1.1",
+  "id": "mk-smith-machine-calf-raise",
+  "title": "Smith Machine Calf Raise",
+  "instructions": "Press the forefoot down to lift the heel. Pause at the top and lower slowly.",
+  "start": {
+    "pose": "lower-ready",
+    "root": [
+      0,
+      0.044,
+      0
+    ],
+    "joints": {
+      "leftForearm": [
+        -97.61,
+        55.67,
+        60.83
+      ],
+      "rightForearm": [
+        -97.61,
+        -55.67,
+        -60.83
+      ],
+      "leftUpperArm": [
+        10.01,
+        109.47,
+        9.95
+      ],
+      "rightUpperArm": [
+        10.01,
+        -109.47,
+        -9.95
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "raised-platform",
+      "position": [
+        0,
+        -0.01,
+        0.22
+      ]
+    },
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.275,
+          -0.083
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "smith-machine",
+      "position": [
+        0,
+        0,
+        -0.25
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.13,
+          0.08,
+          0.11
+        ]
+      },
+      "pole": [
+        0.12,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.13,
+          0.08,
+          0.11
+        ]
+      },
+      "pole": [
+        -0.12,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise-heels",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "rise-on-toes",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower-heels",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    146,
+    8
+  ]
+}

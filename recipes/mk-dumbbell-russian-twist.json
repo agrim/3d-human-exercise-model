@@ -1,0 +1,176 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-russian-twist",
+  "title": "Dumbbell Russian Twist",
+  "instructions": "Hold a dumbbell with both hands. Rotate the ribs and load to each side while seated.",
+  "start": {
+    "pose": "upper-v-seat-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        33.26,
+        -49.96,
+        -19.29
+      ],
+      "bothForearm": [
+        -59.75,
+        6.88,
+        -17.08
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "dumbbell",
+      "position": [
+        0.0,
+        0.29063,
+        0.11904
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0,
+        1.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        0,
+        1.0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "turn-left",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "upper-trunk-rotation-seated-left",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "load": {
+          "position": [
+            0.05754,
+            0.28508,
+            0.10814
+          ],
+          "controlPosition": [
+            0.03005,
+            0.29061,
+            0.11897
+          ]
+        }
+      }
+    },
+    {
+      "id": "center-left",
+      "seconds": 0.8,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.29063,
+            0.11904
+          ],
+          "controlPosition": [
+            0.03005,
+            0.29061,
+            0.11897
+          ]
+        }
+      }
+    },
+    {
+      "id": "turn-right",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "upper-trunk-rotation-seated-right",
+          "amount": 1
+        }
+      ],
+      "items": {
+        "load": {
+          "position": [
+            -0.05754,
+            0.28508,
+            0.10814
+          ],
+          "controlPosition": [
+            -0.03005,
+            0.29061,
+            0.11897
+          ]
+        }
+      }
+    },
+    {
+      "id": "center-right",
+      "seconds": 0.8,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.29063,
+            0.11904
+          ],
+          "controlPosition": [
+            -0.03005,
+            0.29061,
+            0.11897
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "obliques",
+      "abdominals"
+    ],
+    "secondary": []
+  },
+  "camera": [
+    63,
+    17
+  ]
+}

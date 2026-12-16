@@ -1,0 +1,139 @@
+{
+  "eml": "1.1",
+  "id": "mk-stability-ball-feet-elevated-push-up",
+  "title": "Push-Ups Feet On Exercise Ball",
+  "instructions": "From a plank with the feet elevated, lower the chest and press the floor away.",
+  "start": {
+    "pose": "high-plank"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "stability-ball",
+      "position": [
+        0,
+        -0.07,
+        -0.67
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-pushup-lower",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    54,
+    14
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-cross-body-romanian-deadlift",
+  "title": "Dumbbell Cross Body Romanian Deadlift",
+  "instructions": "Balance on one leg. Reach down across the shin while the free leg travels back. Return upright and change sides.",
+  "start": {
+    "pose": "lower-farm",
+    "joints": {
+      "rightThigh": [
+        7,
+        0,
+        0
+      ],
+      "rightShin": [
+        39,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -5,
+        0,
+        9
+      ]
+    },
+    "root": [
+      0.028,
+      -0.018,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-balance-hinge",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -65,
+            22,
+            -22
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "footStabilizers"
+    ]
+  },
+  "sideFocus": {
+    "groups": [
+      "glutes",
+      "hamstrings"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "camera": [
+    124,
+    9
+  ]
+}

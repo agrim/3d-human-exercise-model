@@ -1,0 +1,148 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [
+        0,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -84,
+        0,
+        0
+      ],
+      "bothHand": [
+        -20,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        0.87811,
+        0.31205
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "cable-machine",
+      "position": [
+        0.29,
+        0,
+        0.92
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.085,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            0,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -84,
+            0,
+            0
+          ],
+          "bothHand": [
+            27,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.81513,
+            0.3419
+          ],
+          "controlPosition": [
+            0.0,
+            0.8528,
+            0.34013
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.35,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.87811,
+            0.31205
+          ],
+          "controlPosition": [
+            0.0,
+            0.8528,
+            0.34013
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Support the forearms on the thighs and move the handle at the wrists. Keep the elbows still.",
+  "id": "studio-cable-reverse-wrist-curl",
+  "title": "Cable Reverse Wrist Curl"
+}

@@ -1,0 +1,123 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        -5,
+        0,
+        4
+      ],
+      "leftShin": [
+        18,
+        0,
+        0
+      ],
+      "leftFoot": [
+        -12,
+        0,
+        0
+      ],
+      "spine": [
+        0,
+        0,
+        11
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        -0.72,
+        0,
+        0.14
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.1,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "move-leg",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -6,
+            0,
+            38
+          ],
+          "leftShin": [
+            15,
+            0,
+            0
+          ],
+          "leftFoot": [
+            -8,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "quadriceps"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Keep the pelvis level. Move the working leg out to the side and return under tension.",
+  "id": "mk-cable-hip-abduction",
+  "title": "Cable Hip Abduction"
+}

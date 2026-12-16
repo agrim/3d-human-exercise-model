@@ -1,0 +1,128 @@
+{
+  "eml": "1.1",
+  "id": "mk-l-sit-pull-up",
+  "title": "L-Sit Pull-Up",
+  "instructions": "Hold the legs out in front. Begin with a long hang. Draw the elbows down, bring the chest toward the bar and lower.",
+  "start": {
+    "pose": "upper-overhand-hang-start",
+    "root": [
+      0,
+      0.164,
+      0
+    ],
+    "joints": {
+      "bothThigh": [
+        -96,
+        0,
+        3
+      ],
+      "bothShin": [
+        5,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "grip",
+      "kind": "pull-up-bar",
+      "position": [
+        0,
+        2.11605,
+        0.15
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.31,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.31,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "grip",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "grip",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull-up",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-vertical-body-pull",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -93,
+            0,
+            3
+          ],
+          "bothShin": [
+            6,
+            0,
+            0
+          ],
+          "bothFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "upperTrapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "forearms",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    140,
+    9
+  ]
+}

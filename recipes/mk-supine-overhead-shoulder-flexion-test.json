@@ -1,0 +1,101 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "supine",
+    "joints": {
+      "bothUpperArm": [
+        -26,
+        0,
+        9
+      ],
+      "bothForearm": [
+        -54,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "overhead",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -171,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.5,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -171,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -7,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "lateralDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Raise both arms overhead toward the floor without lifting the trunk. Return to the sides.",
+  "id": "mk-supine-overhead-shoulder-flexion-test",
+  "title": "Supine Shoulder Flexion (arms overhead to the floor)"
+}

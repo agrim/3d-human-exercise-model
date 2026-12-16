@@ -1,0 +1,394 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -56,
+        0,
+        4
+      ],
+      "bothForearm": [
+        -99,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothIndex3": [
+        -29.48,
+        -5.7,
+        2.79
+      ],
+      "bothThumbBase": [
+        -5.13,
+        -11.65,
+        -16.22
+      ],
+      "bothThumb1": [
+        -8.47,
+        -16.03,
+        -27.72
+      ],
+      "bothThumb2": [
+        -5.8,
+        -20.86,
+        -25.33
+      ],
+      "bothIndex1": [
+        -48.59,
+        -6.98,
+        5.0
+      ],
+      "bothIndex2": [
+        -63.41,
+        -10.86,
+        10.13
+      ],
+      "bothMiddle1": [
+        -48.8,
+        -4.86,
+        3.49
+      ],
+      "bothMiddle2": [
+        -63.89,
+        -4.75,
+        4.47
+      ],
+      "bothMiddle3": [
+        -29.9,
+        -2.46,
+        1.21
+      ],
+      "bothRing1": [
+        -48.97,
+        -1.92,
+        1.38
+      ],
+      "bothRing2": [
+        -63.99,
+        -1.39,
+        1.31
+      ],
+      "bothRing3": [
+        -29.92,
+        -2.26,
+        1.12
+      ],
+      "bothLittle1": [
+        -48.88,
+        3.88,
+        -2.79
+      ],
+      "bothLittle2": [
+        -63.89,
+        4.76,
+        -4.48
+      ],
+      "bothLittle3": [
+        -29.81,
+        3.45,
+        -1.7
+      ]
+    },
+    "root": [
+      0,
+      0,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0.0,
+        1.5666,
+        0.26493
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "squat",
+      "seconds": 1.21,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -56,
+            0,
+            4
+          ],
+          "bothForearm": [
+            -99,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -86,
+            0,
+            5
+          ],
+          "bothShin": [
+            106,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -28,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.281,
+          -0.118
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.2856,
+            0.14693
+          ],
+          "controlPosition": [
+            0.0,
+            1.4261,
+            0.20593
+          ]
+        }
+      }
+    },
+    {
+      "id": "drive",
+      "seconds": 0.49,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -94,
+            0,
+            12
+          ],
+          "bothForearm": [
+            -64,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.74299,
+            0.29756
+          ],
+          "controlPosition": [
+            0.0,
+            1.50922,
+            0.25028
+          ]
+        }
+      }
+    },
+    {
+      "id": "lockout",
+      "seconds": 0.93,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -171,
+            0,
+            -5
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.96222,
+            -0.0287
+          ],
+          "controlPosition": [
+            0.0,
+            1.94582,
+            0.22173
+          ]
+        }
+      }
+    },
+    {
+      "id": "secure",
+      "seconds": 0.86,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -171,
+            0,
+            -5
+          ],
+          "bothForearm": [
+            -6,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "neck": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0,
+          0
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.96222,
+            -0.0287
+          ],
+          "controlPosition": [
+            0.0,
+            1.96222,
+            -0.0287
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "once",
+    "count": 1
+  },
+  "camera": [
+    51,
+    10
+  ],
+  "muscles": {
+    "primary": [
+      "glutes",
+      "lateralDeltoids",
+      "quadriceps"
+    ],
+    "secondary": [
+      "triceps"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "pole": [
+        0.06,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "pole": [
+        -0.06,
+        0,
+        1
+      ]
+    }
+  ],
+  "instructions": "Extend the hips and knees, keeping the bar close. Drive overhead and stabilize the bar over both feet.",
+  "id": "mk-barbell-thruster",
+  "title": "Barbell Thruster"
+}

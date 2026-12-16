@@ -1,0 +1,142 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-heels-elevated-hip-thrust",
+  "title": "Dumbbell Feet-Elevated Hip Thrust",
+  "instructions": "Press through the supporting heel and lift the hips until the trunk aligns with the thighs. Lower in control.",
+  "start": {
+    "pose": "lower-thrust",
+    "root": [
+      0,
+      -0.675,
+      0.017
+    ],
+    "joints": {
+      "bothUpperArm": [
+        -6,
+        0,
+        29
+      ],
+      "bothForearm": [
+        -12,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.555
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "step",
+      "position": [
+        0,
+        0.11,
+        0.58
+      ]
+    },
+    {
+      "id": "item-2",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          0.119,
+          0.138
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.145,
+          0.224,
+          0.55
+        ]
+      },
+      "pole": [
+        0.1,
+        1,
+        0.25
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.145,
+          0.224,
+          0.55
+        ]
+      },
+      "pole": [
+        -0.1,
+        1,
+        0.25
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "lower-thrust-raise",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "root": [
+          0,
+          -0.397,
+          0.162
+        ]
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.7,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    55,
+    15
+  ]
+}

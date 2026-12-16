@@ -1,0 +1,234 @@
+{
+  "eml": "1.1",
+  "id": "mk-dumbbell-incline-row",
+  "title": "Dumbbell Incline Row",
+  "instructions": "Keep the torso inclined. Draw the elbows back and then reach down without turning the trunk.",
+  "start": {
+    "pose": "upper-chest-support-grip-both",
+    "joints": {
+      "bothUpperArm": [
+        -48.75,
+        -4.34,
+        5.53
+      ],
+      "bothForearm": [
+        -9.96,
+        -82.91,
+        28.19
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bench",
+      "kind": "prone-row-bench",
+      "position": [
+        0,
+        0,
+        -0.1484
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "id": "left-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "dumbbell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.062,
+        0.078,
+        0.995
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.062,
+        0.078,
+        0.995
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "chest",
+      "surface": "bench"
+    }
+  ],
+  "phases": [
+    {
+      "id": "row-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-shoulder-extension-row-midrange",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            6.9,
+            -0.1,
+            2.81
+          ],
+          "bothForearm": [
+            -70.41,
+            -10.62,
+            83.65
+          ]
+        }
+      }
+    },
+    {
+      "id": "row",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "row-to-torso",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            53.06,
+            2.69,
+            6.3
+          ],
+          "bothForearm": [
+            -73.85,
+            19.86,
+            83.36
+          ]
+        }
+      },
+      "ease": "ease-out"
+    },
+    {
+      "id": "extend-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-shoulder-extension-row-midrange",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            7.99,
+            -3.89,
+            6.11
+          ],
+          "bothForearm": [
+            -70.46,
+            -10.21,
+            83.65
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats",
+      "trapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "biceps",
+      "posteriorDeltoids"
+    ]
+  },
+  "camera": [
+    80,
+    9
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "chest",
+      "offset": [
+        -0.0462,
+        0.1346,
+        0.1611
+      ],
+      "surface": {
+        "item": "bench",
+        "part": 0
+      },
+      "min": -0.005,
+      "max": 0.012,
+      "edgeTolerance": 0.004
+    }
+  ]
+}

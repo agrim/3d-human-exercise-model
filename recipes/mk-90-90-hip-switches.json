@@ -1,0 +1,86 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "bothThigh": [
+        -89,
+        0,
+        41
+      ],
+      "bothShin": [
+        89,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ],
+      "leftThigh": [
+        -121,
+        18,
+        24
+      ],
+      "rightThigh": [
+        -121,
+        8,
+        -21
+      ]
+    },
+    "root": [
+      0,
+      -0.687,
+      0
+    ]
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "switch",
+      "seconds": 2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -121,
+            -8,
+            21
+          ],
+          "rightThigh": [
+            -121,
+            -18,
+            -24
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 2,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "adductors",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Sit with both knees bent. Rotate the hips to bring the knees across to the opposite side, then switch back.",
+  "id": "mk-90-90-hip-switches",
+  "title": "90/90 Hip Switches"
+}

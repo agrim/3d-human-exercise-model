@@ -1,0 +1,73 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-flat-bench",
+    "joints": {
+      "leftThigh": [
+        -106,
+        0,
+        3
+      ],
+      "leftShin": [
+        99,
+        0,
+        0
+      ],
+      "leftFoot": [
+        3,
+        0,
+        0
+      ],
+      "rightThigh": [
+        -6,
+        0,
+        4
+      ],
+      "rightShin": [
+        80,
+        0,
+        0
+      ],
+      "rightFoot": [
+        4,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.53
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hold",
+      "seconds": 3,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "hold",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps"
+    ],
+    "secondary": []
+  },
+  "instructions": "At the edge of the bench hold one knee toward the chest. Allow the other thigh to hang freely.",
+  "id": "mk-thomas-test-hip-extension",
+  "title": "Hip Extension Test (Thomas Test)"
+}

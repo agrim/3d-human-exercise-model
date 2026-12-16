@@ -1,0 +1,139 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -17,
+        0,
+        -5
+      ],
+      "bothForearm": [
+        -85,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        63,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        1.24033,
+        0.36483
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "cable-machine",
+      "position": [
+        0.18,
+        0,
+        0.4
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          2.17,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "extend",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -9,
+            0,
+            -4
+          ],
+          "bothForearm": [
+            -5,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.83746,
+            0.2017
+          ],
+          "controlPosition": [
+            0.0,
+            1.00351,
+            0.43914
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            1.24033,
+            0.36483
+          ],
+          "controlPosition": [
+            0.0,
+            1.00351,
+            0.43914
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Pin the upper arms at the sides. Press down to straighten the elbows, then allow the forearms to rise.",
+  "id": "mk-reverse-grip-tricep-pushdown",
+  "title": "Reverse-Grip Tricep Pushdown"
+}

@@ -1,0 +1,77 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "kneeling",
+    "joints": {
+      "bothUpperArm": [
+        -153,
+        0,
+        9
+      ],
+      "bothForearm": [
+        -16,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "lengthen",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -18,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            -18,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": []
+  },
+  "instructions": "Reach both arms overhead. Let the chest open gradually, hold the stretch and return slowly.",
+  "id": "mk-abdominals-stretch-variation-two",
+  "title": "Abdominals Stretch Variation Two"
+}

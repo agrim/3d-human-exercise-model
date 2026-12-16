@@ -1,0 +1,114 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -43,
+        0,
+        7
+      ],
+      "bothForearm": [
+        -109,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "left-punch",
+      "seconds": 0.48,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [
+            -94,
+            0,
+            -9
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "chest": [
+            0,
+            24,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "right-punch",
+      "seconds": 0.48,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightUpperArm": [
+            -94,
+            0,
+            -9
+          ],
+          "rightForearm": [
+            -6,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ],
+          "chest": [
+            0,
+            -24,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "guard",
+      "seconds": 0.52,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids",
+      "triceps"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "pectorals",
+      "biceps",
+      "forearms",
+      "trapezius"
+    ]
+  },
+  "instructions": "From a high guard, alternate straight punches with a small torso turn. Return both hands to guard.",
+  "id": "mk-shadow-boxing",
+  "title": "Shadow Boxing"
+}

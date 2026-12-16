@@ -1,0 +1,60 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "upper-flat-bench"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        -0.015
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "tuck",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            22,
+            0,
+            0
+          ],
+          "head": [
+            15,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": []
+  },
+  "instructions": "Lie face up with the torso supported and gently bring the chin toward the chest.",
+  "id": "mk-neck-curl",
+  "title": "Neck Curl"
+}

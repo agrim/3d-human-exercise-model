@@ -1,0 +1,95 @@
+{
+  "eml": "1.1",
+  "id": "mk-bodyweight-spinal-jefferson-curl",
+  "title": "Bodyweight Spinal Jefferson Curl",
+  "instructions": "Begin with a chin tuck. Round the upper back as the torso rolls forward, then slowly unroll.",
+  "start": {
+    "pose": "lower-farm",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.24,
+      "toeOut": 6
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 2.72,
+      "actions": [
+        {
+          "use": "hip-hinge",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "spine": [
+            26,
+            0,
+            0
+          ],
+          "chest": [
+            21,
+            0,
+            0
+          ],
+          "neck": [
+            16,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 2.72,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "abdominals",
+      "obliques",
+      "forearms"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ]
+}

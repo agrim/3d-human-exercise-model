@@ -1,0 +1,1295 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        -90,
+        0,
+        0
+      ],
+      "leftThigh": [
+        -48,
+        0,
+        5
+      ],
+      "leftShin": [
+        99,
+        0,
+        0
+      ],
+      "leftFoot": [
+        39,
+        0,
+        0
+      ],
+      "rightThigh": [
+        -7,
+        0,
+        4
+      ],
+      "rightShin": [
+        5,
+        0,
+        0
+      ],
+      "rightFoot": [
+        0,
+        0,
+        0
+      ],
+      "leftUpperArm": [
+        -88,
+        0,
+        3
+      ],
+      "leftForearm": [
+        -8,
+        0,
+        0
+      ],
+      "leftHand": [
+        0,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        -6,
+        0,
+        49
+      ],
+      "rightForearm": [
+        -9,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.72,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ],
+        "grip": true
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "elbow",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -66,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -60,
+            0,
+            4
+          ],
+          "leftShin": [
+            94,
+            0,
+            0
+          ],
+          "leftFoot": [
+            27,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -25,
+            0,
+            9
+          ],
+          "rightShin": [
+            5,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -113,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            9,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.67,
+          -0.035
+        ]
+      }
+    },
+    {
+      "id": "hand",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -36,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -74,
+            0,
+            6
+          ],
+          "leftShin": [
+            104,
+            0,
+            0
+          ],
+          "leftFoot": [
+            12,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -46,
+            0,
+            8
+          ],
+          "rightShin": [
+            11,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -139,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            4,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.585,
+          0.01
+        ]
+      }
+    },
+    {
+      "id": "bridge",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -37,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -63,
+            0,
+            7
+          ],
+          "leftShin": [
+            96,
+            0,
+            0
+          ],
+          "leftFoot": [
+            23,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -29,
+            0,
+            11
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -141,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -6,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.378,
+          0.015
+        ]
+      }
+    },
+    {
+      "id": "thread",
+      "seconds": 1.389,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -25,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -75,
+            0,
+            8
+          ],
+          "leftShin": [
+            90,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -56,
+            0,
+            46
+          ],
+          "rightShin": [
+            134,
+            0,
+            0
+          ],
+          "rightFoot": [
+            10,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -145,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -9,
+            0,
+            12
+          ],
+          "rightForearm": [
+            -16,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.233,
+          0
+        ]
+      }
+    },
+    {
+      "id": "sweep",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -13,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -75,
+            0,
+            8
+          ],
+          "leftShin": [
+            90,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            4,
+            0,
+            19
+          ],
+          "rightShin": [
+            104,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -154,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -4,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.296,
+          0.018
+        ]
+      }
+    },
+    {
+      "id": "kneel",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            3,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -86,
+            0,
+            5
+          ],
+          "leftShin": [
+            90,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            11,
+            0,
+            6
+          ],
+          "rightShin": [
+            91,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -169,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -6,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.361,
+          0
+        ]
+      }
+    },
+    {
+      "id": "step",
+      "seconds": 1.203,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -46,
+            0,
+            6
+          ],
+          "leftShin": [
+            53,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            3,
+            0,
+            7
+          ],
+          "rightShin": [
+            66,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -169,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -9,
+            0,
+            12
+          ],
+          "rightForearm": [
+            -16,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.043,
+          0
+        ]
+      }
+    },
+    {
+      "id": "stand",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -6,
+            0,
+            5
+          ],
+          "bothShin": [
+            12,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -6,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -171,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            4,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          0.008,
+          0
+        ]
+      }
+    },
+    {
+      "id": "reverse-step",
+      "seconds": 1.203,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -46,
+            0,
+            6
+          ],
+          "leftShin": [
+            53,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            3,
+            0,
+            7
+          ],
+          "rightShin": [
+            66,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "pelvis": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -169,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -9,
+            0,
+            12
+          ],
+          "rightForearm": [
+            -16,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.043,
+          0
+        ]
+      }
+    },
+    {
+      "id": "reverse-kneel",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            3,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -86,
+            0,
+            5
+          ],
+          "leftShin": [
+            90,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            11,
+            0,
+            6
+          ],
+          "rightShin": [
+            91,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -169,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -6,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.361,
+          0
+        ]
+      }
+    },
+    {
+      "id": "reverse-sweep",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -13,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -75,
+            0,
+            8
+          ],
+          "leftShin": [
+            90,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            4,
+            0,
+            19
+          ],
+          "rightShin": [
+            104,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -154,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -4,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.296,
+          0.018
+        ]
+      }
+    },
+    {
+      "id": "reverse-thread",
+      "seconds": 1.389,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -25,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -75,
+            0,
+            8
+          ],
+          "leftShin": [
+            90,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -56,
+            0,
+            46
+          ],
+          "rightShin": [
+            134,
+            0,
+            0
+          ],
+          "rightFoot": [
+            10,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -145,
+            0,
+            6
+          ],
+          "leftForearm": [
+            -9,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -9,
+            0,
+            12
+          ],
+          "rightForearm": [
+            -16,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.233,
+          0
+        ]
+      }
+    },
+    {
+      "id": "reverse-bridge",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -37,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -63,
+            0,
+            7
+          ],
+          "leftShin": [
+            96,
+            0,
+            0
+          ],
+          "leftFoot": [
+            23,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -29,
+            0,
+            11
+          ],
+          "rightShin": [
+            13,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -141,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            -6,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.378,
+          0.015
+        ]
+      }
+    },
+    {
+      "id": "reverse-hand",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -36,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -74,
+            0,
+            6
+          ],
+          "leftShin": [
+            104,
+            0,
+            0
+          ],
+          "leftFoot": [
+            12,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -46,
+            0,
+            8
+          ],
+          "rightShin": [
+            11,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -139,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            4,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.585,
+          0.01
+        ]
+      }
+    },
+    {
+      "id": "reverse-elbow",
+      "seconds": 1.476,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [
+            -66,
+            0,
+            0
+          ],
+          "leftThigh": [
+            -60,
+            0,
+            4
+          ],
+          "leftShin": [
+            94,
+            0,
+            0
+          ],
+          "leftFoot": [
+            27,
+            0,
+            0
+          ],
+          "rightThigh": [
+            -25,
+            0,
+            9
+          ],
+          "rightShin": [
+            5,
+            0,
+            0
+          ],
+          "rightFoot": [
+            0,
+            0,
+            0
+          ],
+          "leftUpperArm": [
+            -113,
+            0,
+            7
+          ],
+          "leftForearm": [
+            -6,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ],
+          "rightUpperArm": [
+            9,
+            0,
+            16
+          ],
+          "rightForearm": [
+            -11,
+            0,
+            0
+          ],
+          "rightHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.67,
+          -0.035
+        ]
+      }
+    },
+    {
+      "id": "supine",
+      "seconds": 1.488,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques",
+      "lateralDeltoids",
+      "glutes"
+    ],
+    "secondary": [
+      "quadriceps",
+      "hamstrings",
+      "lats",
+      "rhomboids"
+    ]
+  },
+  "instructions": "Keep the weight above the shoulder. Rise to elbow and hand, lift the hips, sweep the long leg under and stand from half kneeling. Reverse each step.",
+  "id": "mk-turkish-get-up",
+  "title": "Turkish Get-Up"
+}

@@ -1,0 +1,130 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftThigh": [
+        -24,
+        0,
+        7
+      ],
+      "leftShin": [
+        57,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [],
+  "phases": [
+    {
+      "id": "hug",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -111,
+            0,
+            8
+          ],
+          "leftShin": [
+            114,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -49,
+            0,
+            -13
+          ],
+          "bothForearm": [
+            -62,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 1.2,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -111,
+            0,
+            8
+          ],
+          "leftShin": [
+            114,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -49,
+            0,
+            -13
+          ],
+          "bothForearm": [
+            -62,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings",
+      "gastrocnemius",
+      "soleus"
+    ]
+  },
+  "instructions": "Draw one knee toward the chest and briefly hold it. Step and repeat on the opposite side.",
+  "id": "mk-walking-knee-hugs",
+  "title": "Walking Knee Hugs"
+}

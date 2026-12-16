@@ -1,0 +1,129 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -43,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -94,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "bar",
+      "kind": "barbell",
+      "position": [
+        0,
+        0.7433120213301445,
+        1.010807919579917
+      ],
+      "rotation": [
+        0,
+        -44.11,
+        -90
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "landmine-base",
+      "position": [
+        0,
+        0,
+        2.010807919579917
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -112,
+            0,
+            -12
+          ],
+          "bothForearm": [
+            -10,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "items": {
+        "bar": {
+          "position": [
+            0,
+            0.8667498640758521,
+            1.007318816397309
+          ],
+          "rotation": [
+            0,
+            -33.15,
+            -90
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [
+            0,
+            0.7433120213301445,
+            1.010807919579917
+          ],
+          "rotation": [
+            0,
+            -44.11,
+            -90
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "pectorals",
+      "triceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "instructions": "Hold the free end of the anchored bar. Press up and away, then return to the shoulder.",
+  "id": "mk-landmine-press",
+  "title": "Landmine Press"
+}

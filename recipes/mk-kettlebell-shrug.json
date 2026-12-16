@@ -1,0 +1,147 @@
+{
+  "eml": "1.1",
+  "id": "mk-kettlebell-shrug",
+  "title": "Kettlebell Shrug",
+  "instructions": "Lift both shoulders toward the ears with long arms. Lower without rolling the shoulders.",
+  "start": {
+    "pose": "upper-standing-grip-both",
+    "root": [
+      0,
+      -0.026,
+      -0.00832
+    ],
+    "joints": {
+      "bothUpperArm": [
+        0,
+        0,
+        14
+      ],
+      "bothForearm": [
+        -6,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -13.03,
+        0.86,
+        5.75
+      ],
+      "bothShin": [
+        26.86,
+        0.33,
+        -1.91
+      ],
+      "bothFoot": [
+        -13.73,
+        -1.63,
+        -3.53
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-load",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "leftHand",
+        "grip": true,
+        "offset": [
+          0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -0.31,
+        3.1,
+        -11.58
+      ]
+    },
+    {
+      "id": "right-load",
+      "kind": "kettlebell",
+      "follow": {
+        "joint": "rightHand",
+        "grip": true,
+        "offset": [
+          -0.01,
+          -0.072,
+          0.05
+        ]
+      },
+      "rotation": [
+        -37.75,
+        3.99,
+        -168.38
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start",
+      "pole": [
+        0.068,
+        0.02,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start",
+      "pole": [
+        -0.068,
+        0.02,
+        0.997
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "elevate",
+      "seconds": 1.6,
+      "actions": [
+        {
+          "use": "upper-scapular-elevation",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 1.6,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "camera": [
+    32,
+    9
+  ]
+}

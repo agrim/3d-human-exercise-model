@@ -1,0 +1,204 @@
+{
+  "eml": "1.1",
+  "id": "mk-wide-incline-push-up",
+  "title": "Incline Push-Up Wide",
+  "instructions": "Plant the hands on the raised support and keep the body long as the chest lowers and rises.",
+  "start": {
+    "pose": "upper-inclined-plank",
+    "root": [
+      0,
+      -0.23428,
+      -0.30244
+    ]
+  },
+  "equipment": [
+    {
+      "id": "platform",
+      "kind": "incline-hand-platforms",
+      "position": [
+        0,
+        0,
+        0.25
+      ],
+      "sockets": {
+        "leftPalm": [
+          0.261,
+          0.46798523853691776,
+          0.03996
+        ],
+        "rightPalm": [
+          -0.261,
+          0.4680069072014478,
+          0.04002
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start",
+      "pole": [
+        -0.33,
+        -0.727,
+        0.602
+      ],
+      "rotation": [
+        62.0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "start",
+      "pole": [
+        0.33,
+        -0.727,
+        0.602
+      ],
+      "rotation": [
+        62.0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "leftPalm",
+      "target": {
+        "item": "platform",
+        "socket": "leftPalm"
+      },
+      "rotation": [
+        -73.2,
+        -10.28,
+        176.92
+      ],
+      "pole": [
+        0.15,
+        0,
+        -1
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "item": "platform",
+        "socket": "rightPalm"
+      },
+      "rotation": [
+        -73.64,
+        10.29,
+        -177.0
+      ],
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-supported-push-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "seconds": 0.8,
+      "actions": [
+        {
+          "use": "upper-supported-push",
+          "amount": 1
+        }
+      ],
+      "ease": "ease-out"
+    },
+    {
+      "id": "press-midrange",
+      "seconds": 0.8,
+      "ease": "ease-in",
+      "actions": [
+        {
+          "use": "upper-supported-push-midrange",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "seconds": 0.8,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "pectorals",
+      "upperPectorals"
+    ],
+    "secondary": [
+      "triceps",
+      "anteriorDeltoids",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "camera": [
+    64,
+    17
+  ],
+  "constraints": [
+    {
+      "kind": "support",
+      "landmark": "leftPalm",
+      "surface": {
+        "item": "platform",
+        "part": 0
+      },
+      "min": -0.005,
+      "max": 0.012,
+      "offset": [
+        -0.0114,
+        -0.0878,
+        0.0549
+      ]
+    },
+    {
+      "kind": "support",
+      "landmark": "rightPalm",
+      "surface": {
+        "item": "platform",
+        "part": 1
+      },
+      "min": -0.005,
+      "max": 0.012,
+      "offset": [
+        0.0114,
+        -0.0878,
+        0.0549
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "body": "bothHand",
+      "surface": "platform"
+    },
+    {
+      "body": "bothFoot",
+      "surface": "floor"
+    }
+  ]
+}

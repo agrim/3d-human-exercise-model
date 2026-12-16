@@ -1,0 +1,132 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "quadruped",
+    "joints": {
+      "leftThigh": [
+        -41,
+        0,
+        3
+      ],
+      "leftShin": [
+        34,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      0.046,
+      -0.29
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "bench",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "strap-cuff",
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-2",
+      "kind": "cable-machine",
+      "position": [
+        0.22,
+        0,
+        1.1
+      ],
+      "sockets": {
+        "anchor": [
+          0,
+          0.08,
+          0
+        ]
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "move-leg",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            3,
+            0,
+            3
+          ],
+          "leftShin": [
+            6,
+            0,
+            0
+          ],
+          "leftFoot": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "abdominals",
+      "obliques",
+      "hamstrings"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Brace over the support and extend the working leg behind the hip. Return without twisting.",
+  "id": "mk-cable-bench-straight-leg-kickback",
+  "title": "Cable Bench Straight Leg Kickback"
+}

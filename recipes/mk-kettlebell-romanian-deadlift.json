@@ -1,0 +1,130 @@
+{
+  "eml": "1.1",
+  "id": "mk-kettlebell-romanian-deadlift",
+  "title": "Kettlebell Romanian Deadlift",
+  "instructions": "Keep the knees soft. Push the hips back and tip the trunk forward, then extend the hips to stand.",
+  "start": {
+    "pose": "lower-farm",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
+    "stance": {
+      "width": 0.24,
+      "toeOut": 6
+    },
+    "joints": {
+      "bothUpperArm": [
+        -18,
+        0,
+        -14
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "load",
+      "kind": "kettlebell",
+      "position": [
+        0.0,
+        0.81126,
+        0.34459
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "floor",
+      "pole": [
+        0.1,
+        0,
+        1
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": "floor",
+      "pole": [
+        -0.1,
+        0,
+        1
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "hinge",
+      "seconds": 1.7,
+      "actions": [
+        {
+          "use": "hip-hinge",
+          "amount": 1
+        }
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -68,
+            0,
+            -14
+          ]
+        }
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.47779,
+            0.46657
+          ],
+          "controlPosition": [
+            0.0,
+            0.75209,
+            0.47686
+          ]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.7,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.81126,
+            0.34459
+          ],
+          "controlPosition": [
+            0.0,
+            0.75209,
+            0.47686
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "abdominals",
+      "obliques",
+      "forearms"
+    ]
+  },
+  "camera": [
+    139,
+    13
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "bothThigh": [
+        -112,
+        0,
+        5
+      ],
+      "bothShin": [
+        116,
+        0,
+        0
+      ],
+      "bothFoot": [
+        -22,
+        0,
+        0
+      ],
+      "bothUpperArm": [
+        -81,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -11,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "spine": [
+        14,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.456,
+      0.042
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "ergometer",
+      "position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "item-1",
+      "kind": "sliding-seat",
+      "follow": {
+        "joint": "pelvis",
+        "offset": [
+          0,
+          -0.092,
+          0
+        ]
+      }
+    },
+    {
+      "id": "load",
+      "kind": "straight-bar",
+      "position": [
+        0.0,
+        0.84679,
+        0.71559
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "drive",
+      "seconds": 0.827,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -82,
+            0,
+            5
+          ],
+          "bothShin": [
+            18,
+            0,
+            0
+          ],
+          "bothFoot": [
+            44,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -84,
+            0,
+            4
+          ],
+          "bothForearm": [
+            -13,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.456,
+          -0.44
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.88619,
+            0.23504
+          ],
+          "controlPosition": [
+            0.0,
+            0.86647,
+            0.47609
+          ]
+        }
+      }
+    },
+    {
+      "id": "finish",
+      "seconds": 0.508,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -82,
+            0,
+            5
+          ],
+          "bothShin": [
+            18,
+            0,
+            0
+          ],
+          "bothFoot": [
+            44,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            1,
+            0,
+            5
+          ],
+          "bothForearm": [
+            -97,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "spine": [
+            -12,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.456,
+          -0.44
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.86002,
+            -0.21874
+          ],
+          "controlPosition": [
+            0.0,
+            0.84733,
+            0.06757
+          ]
+        }
+      }
+    },
+    {
+      "id": "reach",
+      "seconds": 0.517,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothThigh": [
+            -82,
+            0,
+            5
+          ],
+          "bothShin": [
+            18,
+            0,
+            0
+          ],
+          "bothFoot": [
+            44,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -84,
+            0,
+            4
+          ],
+          "bothForearm": [
+            -13,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.456,
+          -0.44
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.88619,
+            0.23504
+          ],
+          "controlPosition": [
+            0.0,
+            0.84733,
+            0.06757
+          ]
+        }
+      }
+    },
+    {
+      "id": "recover",
+      "seconds": 1.053,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.84679,
+            0.71559
+          ],
+          "controlPosition": [
+            0.0,
+            0.86647,
+            0.47609
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "quadriceps",
+      "lats",
+      "rhomboids"
+    ],
+    "secondary": [
+      "glutes",
+      "hamstrings",
+      "biceps",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "kind": "cable"
+    }
+  ],
+  "instructions": "Drive the seat back with the legs, then draw the handle to the ribs. Extend the arms before bending the knees to recover.",
+  "id": "mk-rowing-machine-steady-state",
+  "title": "Steady-State Rowing Machine"
+}

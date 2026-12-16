@@ -1,0 +1,237 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [
+        -12,
+        0,
+        5
+      ],
+      "bothForearm": [
+        -7,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "bothIndex3": [
+        -29.48,
+        -5.7,
+        2.79
+      ],
+      "bothThumbBase": [
+        -5.13,
+        -11.65,
+        -16.22
+      ],
+      "bothThumb1": [
+        -8.47,
+        -16.03,
+        -27.72
+      ],
+      "bothThumb2": [
+        -5.8,
+        -20.86,
+        -25.33
+      ],
+      "bothIndex1": [
+        -48.59,
+        -6.98,
+        5.0
+      ],
+      "bothIndex2": [
+        -63.41,
+        -10.86,
+        10.13
+      ],
+      "bothMiddle1": [
+        -48.8,
+        -4.86,
+        3.49
+      ],
+      "bothMiddle2": [
+        -63.89,
+        -4.75,
+        4.47
+      ],
+      "bothMiddle3": [
+        -29.9,
+        -2.46,
+        1.21
+      ],
+      "bothRing1": [
+        -48.97,
+        -1.92,
+        1.38
+      ],
+      "bothRing2": [
+        -63.99,
+        -1.39,
+        1.31
+      ],
+      "bothRing3": [
+        -29.92,
+        -2.26,
+        1.12
+      ],
+      "bothLittle1": [
+        -48.88,
+        3.88,
+        -2.79
+      ],
+      "bothLittle2": [
+        -63.89,
+        4.76,
+        -4.48
+      ],
+      "bothLittle3": [
+        -29.81,
+        3.45,
+        -1.7
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-1",
+      "kind": "rack",
+      "position": [
+        0,
+        0,
+        0.2
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "barbell",
+      "position": [
+        0.0,
+        0.87177,
+        0.23933
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "lower",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -44,
+            0,
+            6
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
+            0,
+            0
+          ],
+          "bothThigh": [
+            -64,
+            0,
+            6
+          ],
+          "bothShin": [
+            50,
+            0,
+            0
+          ],
+          "bothFoot": [
+            -20,
+            0,
+            0
+          ],
+          "pelvis": [
+            34,
+            0,
+            0
+          ]
+        },
+        "root": [
+          0,
+          -0.12,
+          -0.14
+        ]
+      },
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.65957,
+            0.38371
+          ],
+          "controlPosition": [
+            0.0,
+            0.81051,
+            0.32512
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": [],
+      "items": {
+        "load": {
+          "position": [
+            0.0,
+            0.87177,
+            0.23933
+          ],
+          "controlPosition": [
+            0.0,
+            0.81051,
+            0.32512
+          ]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "trapezius",
+      "lats",
+      "rhomboids",
+      "glutes"
+    ],
+    "secondary": [
+      "spinalErectors",
+      "hamstrings",
+      "abdominals",
+      "obliques"
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ],
+  "instructions": "Lower the bar to rack height just below the knees, then drive the hips forward to stand.",
+  "id": "mk-barbell-rack-pull",
+  "title": "Barbell Rack Pull"
+}

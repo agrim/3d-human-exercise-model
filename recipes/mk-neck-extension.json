@@ -1,0 +1,62 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated"
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "look-up",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "neck": [
+            -18,
+            0,
+            0
+          ],
+          "head": [
+            -13,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "upperTrapezius"
+    ],
+    "secondary": [
+      "trapezius"
+    ]
+  },
+  "instructions": "Keep the chest still. Slowly tip the head back and return to neutral.",
+  "id": "mk-neck-extension",
+  "title": "Neck Extension"
+}

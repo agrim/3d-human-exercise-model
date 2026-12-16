@@ -1,0 +1,170 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "standing",
+    "joints": {
+      "pelvis": [
+        0,
+        0,
+        90
+      ],
+      "bothUpperArm": [
+        -88,
+        0,
+        -12
+      ],
+      "bothForearm": [
+        -8,
+        0,
+        0
+      ],
+      "bothHand": [
+        0,
+        0,
+        0
+      ],
+      "rightUpperArm": [
+        -90,
+        0,
+        -1
+      ],
+      "rightForearm": [
+        -1,
+        0,
+        0
+      ],
+      "rightHand": [
+        0,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -63,
+        0,
+        0
+      ],
+      "bothShin": [
+        92,
+        0,
+        0
+      ],
+      "bothFoot": [
+        0,
+        0,
+        0
+      ]
+    },
+    "root": [
+      0,
+      -0.555,
+      0
+    ]
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "rolled-towel",
+      "position": [
+        -0.65,
+        0,
+        0
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.25,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            0,
+            52,
+            0
+          ],
+          "spine": [
+            0,
+            25,
+            0
+          ],
+          "leftUpperArm": [
+            -22,
+            0,
+            81
+          ],
+          "leftForearm": [
+            -7,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.7,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "chest": [
+            0,
+            52,
+            0
+          ],
+          "spine": [
+            0,
+            25,
+            0
+          ],
+          "leftUpperArm": [
+            -22,
+            0,
+            81
+          ],
+          "leftForearm": [
+            -7,
+            0,
+            0
+          ],
+          "leftHand": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.25,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "obliques"
+    ],
+    "secondary": [
+      "pectorals",
+      "lateralDeltoids"
+    ]
+  },
+  "instructions": "Lie on the side with knees stacked. Sweep the top arm open as the ribs turn. Close the arms together again.",
+  "id": "mk-open-book-rotations",
+  "title": "Open Book Rotations"
+}

@@ -1,0 +1,116 @@
+{
+  "eml": "1.1",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "leftThigh": [
+        -90,
+        0,
+        6
+      ],
+      "leftShin": [
+        16,
+        0,
+        0
+      ],
+      "leftFoot": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "equipment": [
+    {
+      "id": "item-0",
+      "kind": "training-chair",
+      "position": [
+        0,
+        0,
+        0.041
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "point",
+      "seconds": 0.49,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftFoot": [
+            24,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "outside",
+      "seconds": 0.49,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftFoot": [
+            0,
+            24,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "flex",
+      "seconds": 0.49,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftFoot": [
+            -22,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "inside",
+      "seconds": 0.49,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftFoot": [
+            0,
+            -24,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "reset",
+      "seconds": 0.5,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "camera": [
+    48,
+    12
+  ],
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus",
+      "tibialisAnterior"
+    ],
+    "secondary": []
+  },
+  "instructions": "Extend the knee slightly and draw a circle with the toes. Repeat in the other direction.",
+  "id": "mk-seated-ankle-circles",
+  "title": "Seated Ankle Circles"
+}
