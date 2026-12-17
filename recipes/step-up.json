@@ -9,7 +9,7 @@
   "equipment": [
     {
       "id": "platform",
-      "kind": "step",
+      "kind": "raised-step",
       "position": [
         0,
         0.17,

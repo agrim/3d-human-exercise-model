@@ -11580,6 +11580,82 @@
      0
     ],
     "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.42,
+     0.04,
+     0.09
+    ],
+    "position": [
+     0,
+     0.02,
+     -0.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.16,
+     0.06
+    ],
+    "position": [
+     0,
+     0.11,
+     -0.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.42,
+     0.04,
+     0.09
+    ],
+    "position": [
+     0,
+     0.02,
+     0.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.16,
+     0.06
+    ],
+    "position": [
+     0,
+     0.11,
+     0.75
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
    }
   ]
  },
@@ -13001,6 +13077,324 @@
      0
     ],
     "material": "steel"
+   }
+  ]
+ },
+ "raised-step": {
+  "category": "support",
+  "dimensions": [
+   0.65,
+   0.22,
+   0.4
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0.11,
+    0
+   ],
+   "leftFoot": [
+    0.13,
+    0,
+    0
+   ],
+   "rightFoot": [
+    -0.13,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.15,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.15,
+    0,
+    0
+   ]
+  },
+  "description": "Step with a platform riser.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.65,
+     0.22,
+     0.4
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.6,
+     0.06,
+     0.35
+    ],
+    "position": [
+     0,
+     -0.14,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "high-step": {
+  "category": "support",
+  "dimensions": [
+   0.65,
+   0.22,
+   0.4
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0.11,
+    0
+   ],
+   "leftFoot": [
+    0.13,
+    0,
+    0
+   ],
+   "rightFoot": [
+    -0.13,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.15,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.15,
+    0,
+    0
+   ]
+  },
+  "description": "Step with a platform riser.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.65,
+     0.22,
+     0.4
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.6,
+     0.128,
+     0.35
+    ],
+    "position": [
+     0,
+     -0.174,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "tall-support-rail": {
+  "category": "support",
+  "description": "Support rail.",
+  "dimensions": [
+   0.72,
+   0.04,
+   0.04
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.72,
+     0.04,
+     0.04
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     1.145,
+     0.035
+    ],
+    "position": [
+     -0.32,
+     -0.5725,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     1.145,
+     0.035
+    ],
+    "position": [
+     0.32,
+     -0.5725,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "small-stability-ball": {
+  "category": "support",
+  "dimensions": [
+   0.45,
+   0.45,
+   0.45
+  ],
+  "shape": "ball",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "support": [
+    0,
+    0.225,
+    0
+   ],
+   "leftFoot": [
+    0.13,
+    0,
+    0
+   ],
+   "rightFoot": [
+    -0.13,
+    0,
+    0
+   ],
+   "leftGrip": [
+    0.15,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.15,
+    0,
+    0
+   ],
+   "leftHeel": [
+    0.1,
+    0.03,
+    0
+   ],
+   "rightHeel": [
+    -0.1,
+    0.03,
+    0
+   ]
+  },
+  "description": "45 cm exercise ball.",
+  "visual": [
+   {
+    "shape": "ball",
+    "dimensions": [
+     0.45,
+     0.45,
+     0.45
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
    }
   ]
  }

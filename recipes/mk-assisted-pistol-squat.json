@@ -49,7 +49,7 @@
   "equipment": [
     {
       "id": "item-0",
-      "kind": "support-rail",
+      "kind": "tall-support-rail",
       "position": [
         0,
         1.145,

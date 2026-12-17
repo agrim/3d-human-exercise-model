@@ -21,7 +21,7 @@
   "equipment": [
     {
       "id": "platform",
-      "kind": "step",
+      "kind": "high-step",
       "position": [
         0,
         0.23800000000000002,
