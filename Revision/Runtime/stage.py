@@ -54,14 +54,24 @@ def stage_eml():
         expected[Path("crosswalk.json")] = crosswalk
     for name in ["interface.json", "LICENSE"]:
         expected[Path(name)] = source / name
-    anatomy = source / "anatomy"
+    reference = json.loads((source / "anatomy/model.json").read_text())
+    quality = os.environ.get("EXERCISE_GEOMETRY", "detailed")
+    if quality not in ("detailed", "compact"):
+        raise SystemExit("error: EXERCISE_GEOMETRY must be detailed or compact.")
+    detailed = quality == "detailed"
+    anatomy = here.parents[1] / "V4/Resources" if detailed else source / "anatomy"
     model = json.loads((anatomy / "model.json").read_text())
-    if model.get("modelID") != "simple-trainer-v3":
-        raise SystemExit("error: EML_ROOT must contain the V3 anatomy distribution.")
-    for name, count, stride in [("vertices.bin", "vertexCount", 40), ("indices.bin", "indexCount", 4)]:
+    expected_id = "simple-trainer-v4" if detailed else "simple-trainer-v3"
+    if model.get("modelID") != expected_id or model.get("correctiveFormat") != (1 if detailed else None):
+        raise SystemExit("error: Unsupported exercise anatomy format.")
+    for field in ("joints", "landmarks", "groups", "handBindings", "wristPivots"):
+        if model[field] != reference[field]:
+            raise SystemExit(f"error: Anatomy disagrees with the EML rig on {field}.")
+    for name, count, stride in [("vertices.bin", "vertexCount", 88 if detailed else 40),
+                                ("indices.bin", "indexCount", 4)]:
         path = anatomy / name
         if not path.is_file() or path.stat().st_size != model[count] * stride:
-            raise SystemExit(f"error: Missing or incomplete V3 {name} in EML_ROOT/anatomy.")
+            raise SystemExit(f"error: Incomplete {name} at {anatomy}. Check Git LFS.")
     for name in ("model.json", "vertices.bin", "indices.bin", "ATTRIBUTION.md"):
         expected[Path("anatomy") / name] = anatomy / name
     guidance = json.loads((source / "interface.json").read_text()).get("compatibleSetups")

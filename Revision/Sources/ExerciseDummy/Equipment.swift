@@ -28,6 +28,7 @@ struct BodyMesh {
   let gpu: GPUMesh
   let jointBounds: [AABB]
   let headRadius: Float
+  let correctiveOffset: Int?
 
   init(device: MTLDevice, model: ModelData, anatomy: URL?) throws {
     let v = try Data(
@@ -36,12 +37,17 @@ struct BodyMesh {
     let ix = try Data(
       contentsOf: anatomy?.appendingPathComponent("indices.bin") ?? Library.resource("indices.bin"),
       options: .mappedIfSafe)
+    guard model.correctiveFormat == nil || model.correctiveFormat == 1 else {
+      throw ExerciseDummyError.invalidAsset("Unsupported anatomy shape format.")
+    }
+    let stride = model.correctiveFormat == 1 ? 88 : 40
     guard model.vertexCount > 0, model.indexCount > 0, model.indexCount % 3 == 0,
-      model.vertexCount == v.count / 40, v.count % 40 == 0,
+      model.vertexCount == v.count / stride, v.count % stride == 0,
       model.indexCount == ix.count / 4, ix.count % 4 == 0
     else {
       throw ExerciseDummyError.invalidAsset("Mesh and manifest counts differ.")
     }
+    correctiveOffset = model.correctiveFormat == 1 ? model.vertexCount * 40 : nil
     let head = model.joints.firstIndex { $0.name == "head" }
     var headRadiusSquared: Float = 0
     var bounds = Array(repeating: AABB(), count: model.joints.count)

@@ -1,4 +1,4 @@
-"""Preview the V3 anatomy catalog or a locally authored fluent EML recipe."""
+"""Preview the V4 anatomy catalog or a locally authored fluent EML recipe."""
 
 import argparse
 import json
@@ -35,6 +35,7 @@ def mount_catalog(eml, root, authored):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--eml", type=Path, default=Path(os.environ.get("EML_ROOT", V3.parents[1] / "eml")))
+    parser.add_argument("--compact", action="store_true", help="Use the lightweight anatomy")
     parser.add_argument("--port", type=int, default=8766)
     parser.add_argument("--recipe", type=Path, help="Local Python file defining recipe()")
     parser.add_argument("--export", type=Path, metavar="FILE.json",
@@ -55,7 +56,8 @@ def main():
         shutil.copytree(eml / "eml", root / "eml", ignore=shutil.ignore_patterns("__pycache__"))
         for name in ("viewer", "interface.json", "schema", "library", "compat", "docs"):
             (root / name).symlink_to(eml / name)
-        (root / "anatomy").symlink_to(V3.parent / "Revision/Sources/ExerciseDummy/Resources")
+        profile = "Revision/Sources/ExerciseDummy/Resources" if args.compact else "V4/Resources"
+        (root / "anatomy").symlink_to(V3.parent / profile)
         authored = EXAMPLE
         if args.recipe:
             authored = root / "authored.json"

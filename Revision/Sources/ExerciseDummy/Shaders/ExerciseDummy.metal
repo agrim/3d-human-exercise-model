@@ -90,12 +90,37 @@ float3 surfacePosition(Vertex v, constant Scene &s) {
     float4 muscle = mix(s.muscleRight, s.muscleLeft, smoothstep(-0.035f, 0.035f, p.x));
     return shape(p, muscle, s.breathing.xy);
 }
+// Four sparse pairs per vertex. The first vector stores a displacement
+// in micrometres plus a channel ID. Two short2 fields keep the stride at 12 bytes.
+struct ShapeSlot { short2 xy, zChannel; char4 normal; };
+float shapeWeight(int channel, constant Scene &s) {
+    if (channel == 1) return s.breathing.x;
+    if (channel == 2) return s.breathing.y;
+    if (channel == 11) return s.breathing.z;
+    if (channel >= 3 && channel <= 6) return s.muscleLeft[channel-3];
+    if (channel >= 7 && channel <= 10) return s.muscleRight[channel-7];
+    return 0;
+}
+float3 deform(uint id, Vertex v, constant Scene &s, const device ShapeSlot *keys, thread float3 &normal) {
+    if (s.breathing.w != 2) return surfacePosition(v, s);
+    float3 p = float3(v.position);
+    for (uint slot=0; slot<4; ++slot) {
+        ShapeSlot key = keys[id*4 + slot];
+        if (key.zChannel.y == 0) break;
+        float w = shapeWeight(key.zChannel.y, s);
+        p += float3(short3(key.xy, key.zChannel.x)) * (0.000001f*w);
+        normal += float3(key.normal.xyz) * (0.008f*w);
+    }
+    return p;
+}
 vertex float4 shadowVertex(uint id [[vertex_id]],
                            const device Vertex *mesh [[buffer(0)]],
                            constant Scene &s [[buffer(1)]],
-                           const device float4x4 *joints [[buffer(2)]]) {
+                           const device float4x4 *joints [[buffer(2)]],
+                           const device ShapeSlot *keys [[buffer(4)]]) {
     Vertex v = mesh[id];
-    return s.lightVP * (skinMatrix(v,joints,s) * float4(surfacePosition(v,s),1));
+    float3 normal = float3(v.normal);
+    return s.lightVP * (skinMatrix(v,joints,s) * float4(deform(id,v,s,keys,normal),1));
 }
 float lightVisibility(float3 p, constant Scene &s, depth2d<float> shadow) {
     float3 sc = (s.lightVP*float4(p,1)).xyz;
@@ -113,10 +138,12 @@ vertex Surface bodyVertex(uint id [[vertex_id]],
                           const device Vertex *mesh [[buffer(0)]],
                           constant Scene &s [[buffer(1)]],
                           const device float4x4 *joints [[buffer(2)]],
-                          const device float4 *palette [[buffer(3)]]) {
+                          const device float4 *palette [[buffer(3)]],
+                          const device ShapeSlot *keys [[buffer(4)]]) {
     Vertex v = mesh[id];
     float4x4 t = skinMatrix(v,joints,s);
-    float4 world = t * float4(surfacePosition(v,s),1);
+    float3 normal = float3(v.normal);
+    float4 world = t * float4(deform(id,v,s,keys,normal),1);
     // Cofactor columns give the inverse-transpose normal direction under weighted
     // skinning and under the nonuniform scaling of authored equipment transforms.
     float3 a = t[0].xyz, b = t[1].xyz, c = t[2].xyz;
@@ -124,7 +151,7 @@ vertex Surface bodyVertex(uint id [[vertex_id]],
     Surface out;
     out.position = s.vp * world;
     out.world = world.xyz;
-    out.normal = normalMatrix * float3(v.normal) * (dot(a,cross(b,c)) < 0 ? -1.0 : 1.0);
+    out.normal = normalMatrix * normal * (dot(a,cross(b,c)) < 0 ? -1.0 : 1.0);
     float4 material = palette[v.group];
     if (material.w < 0) {
         float fraction = 1.0;

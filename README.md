@@ -1,11 +1,15 @@
 # V4 exercise human for Simple Trainer
 
-Use the `v4` branches of this repository and EML together. The tested EML revision is `679d71072f69107ece75f37ce2323bd36f0bb49c`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton.
+Use the `v4` branches of this repository and EML together. The tested EML revision is `57d5b2218542636ad825f03f412240bc10a30ac2`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton.
+
+[Open the detailed Blender master](V4/ExerciseHuman.blend) · [Geometry profiles and shape editing](V4/README.md)
+
+The detailed body is the default in the local preview and iOS Exercise Studio. Use `python3 V3/preview.py --compact` or the Xcode build setting `EXERCISE_GEOMETRY=compact` for the compact profile.
 
 ## V4 motion
 
 - EML’s `Program.demonstration` adds small shifts driven by the paths of the hands and pelvis. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.
-- Metal and WebGL animate the existing skin. Breathing expands the upper abdomen and rib cage with a short delay between them. Elbow, shoulder, hip and knee angles drive local changes in muscle contour, independently of exercise highlights. Equipment remains rigid. The Metal shadow pass uses the same surface as the visible body.
+- Metal and WebGL blend 11 editable Blender shape keys before skinning. When the chest rests against a pad, the lower ribs expand sideways. Breathing expands the upper abdomen and rib cage with a short delay between them. Elbow, shoulder, hip and knee angles drive local changes in muscle contour, independently of exercise highlights. Equipment remains rigid. The Metal shadow pass uses the same surface as the visible body.
 - These cues approximate changes in shape. The model does not calculate internal diaphragm motion, muscle forces or ground reaction forces. Use `Program.compile` for the authored reference frames.
 
 ## Published studio
@@ -16,9 +20,9 @@ The [WebGL 2 studio](https://agrim.github.io/3d-human-exercise-model/) includes 
 
 Exercise data by [MoveKit](https://movekit.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names and identifiers were linked to independently authored EML movements. Media and commercial instructions are excluded.
 
-V4 reuses V3’s editable MakeHuman-derived athletic body, a Blender armature fitted to EML’s 51 joint pivots, and 28 highlightable muscle groups. The muscle regions share the skin and move with it. The on-device mesh uses two indexed Metal buffers totaling 1.29 MB. The Blender master is an authoring asset.
+V4 uses the uncollapsed MakeHuman-derived surface with 51 EML joint pivots and 28 highlightable muscle groups. The detailed mesh uses 7.43 MB of runtime buffers. The compact option uses 1.29 MB. Only the selected mesh is staged for the iOS app.
 
-[Open the model and authoring guide](V3/README.md) · [View the exercise renders](V3/Review/exercises.jpg)
+[Detailed model and shape editing](V4/README.md) · [Original compact model](V3/README.md)
 
 Author custom exercises with EML’s Python `Recipe` builder. Run `python3 V3/preview.py --recipe V3/Examples/squat_and_curl.py` to play the chain on the V4 human. Add `--export my-exercise.json` to produce a portable EML file for Exercise Studio or Simple Trainer. [Chained authoring and setup](V3/README.md#author-a-chained-exercise)
 
@@ -54,12 +58,12 @@ Use Xcode on macOS with an iOS 17 or newer simulator or device. Check out the wr
 ```sh
 git clone https://github.com/agrim/exercise-markup-language.git ../eml
 git -C ../eml switch v4
-git lfs pull --include="Revision/Sources/ExerciseDummy/Resources/*.bin"
+git lfs pull --include="V4/Resources/*.bin,Revision/Sources/ExerciseDummy/Resources/*.bin"
 bash Revision/Runtime/bootstrap.sh
 open HumanExerciseModels.xcodeproj
 ```
 
-If you already have the EML checkout, use its `v4` branch. To build against another location, pass `EML_ROOT=/absolute/path/to/eml` as an Xcode build setting. Build the **HumanExerciseModels** scheme. Each build stages the EML compiler and recipes together with V3’s anatomy buffers. Rebuild after changing EML in the checkout. Installed apps play from their own bundle, including when the Mac or viewer is offline. Only the build machine needs to fetch the compiler dependencies.
+If you already have the EML checkout, use its `v4` branch. To build against another location, pass `EML_ROOT=/absolute/path/to/eml` as an Xcode build setting. Build the **HumanExerciseModels** scheme. Each build stages the EML compiler and recipes together with the selected anatomy buffers. Rebuild after changing EML in the checkout. Installed apps play from their own bundle, including when the Mac or viewer is offline. Only the build machine needs to fetch the compiler dependencies.
 
 ## Compare with the browser
 

@@ -151,10 +151,24 @@ final class MetalRenderTests: XCTestCase {
     guard let device = MTLCreateSystemDefaultDevice() else {
       throw XCTSkip("Metal GPU unavailable.")
     }
-    let model = try Library.load("model.json", as: ModelData.self)
+    let detail = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+      .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+      .appendingPathComponent("V4/Resources")
+    let compact = try Library.load("model.json", as: ModelData.self)
+    try timeBatch(device: device, model: compact, anatomy: nil)
+    let data = try Data(contentsOf: detail.appendingPathComponent("model.json"))
+    let model = try JSONDecoder().decode(ModelData.self, from: data)
+    XCTAssertEqual(model.correctiveFormat, 1)
+    XCTAssertEqual(model.joints, compact.joints)
+    XCTAssertEqual(model.groups, compact.groups)
+    XCTAssertGreaterThan(model.indexCount, compact.indexCount * 3)
+    try timeBatch(device: device, model: model, anatomy: detail)
+  }
+
+  @MainActor private func timeBatch(device: MTLDevice, model: ModelData, anatomy: URL?) throws {
     let catalog = try Library.load("motions.json", as: MotionData.self)
     let start = CACurrentMediaTime()
-    let r = try Renderer(device: device, model: model)
+    let r = try Renderer(device: device, model: model, anatomy: anatomy)
     let setupMilliseconds = (CACurrentMediaTime() - start) * 1000
     let size = (width: 960, height: 1200)
     let (pass, _) = try r.offscreenTarget(width: size.width, height: size.height)

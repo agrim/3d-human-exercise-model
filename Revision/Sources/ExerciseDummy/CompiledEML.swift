@@ -23,6 +23,7 @@ struct FrameAnnotation: Decodable {
   let phase: String
   let roles: MuscleRoles
   let sideWeights: SIMD2<Float>
+  var chestSupported: Bool? = nil
 }
 
 struct EMLProp: Decodable {
@@ -75,6 +76,7 @@ struct CompiledEML: Decodable {
     let path, message: String?
     let residual: Float?
   }
+  struct Support: Decodable { let body: String }
   struct Sample: Decodable {
     let time: Double
     let phase: String
@@ -83,6 +85,7 @@ struct CompiledEML: Decodable {
     let equipment: [String: ItemPose]
     let muscles: MuscleRoles
     let sideWeights: SIMD2<Float>?
+    let supports: [Support]?
     let diagnostics: [ContactDiagnostic]?
   }
   let eml, id, title: String
@@ -214,7 +217,8 @@ struct CompiledEML: Decodable {
         }
         let f = Keyframe(
           phase: phase, root: s.root, rotations: q, props: transforms,
-          annotation: .init(phase: s.phase, roles: s.muscles, sideWeights: s.sideWeights ?? .one))
+          annotation: .init(phase: s.phase, roles: s.muscles, sideWeights: s.sideWeights ?? .one,
+                            chestSupported: s.supports?.contains { $0.body == "chest" }))
         // Phase boundaries can coincide with a sample grid point within Float precision.
         if converted.last?.phase == phase {
           converted[converted.count - 1] = f

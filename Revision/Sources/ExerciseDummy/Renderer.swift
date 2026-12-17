@@ -20,7 +20,8 @@ struct SurfaceMotion {
   let left, right: SIMD4<Float>
   let breathing: SIMD4<Float>
 
-  init(positions p: [SIMD3<Float>], indices: [String: Int], phase: Float, duration: Float) {
+  init(positions p: [SIMD3<Float>], indices: [String: Int], phase: Float, duration: Float,
+       detailed: Bool, chestSupported: Bool) {
     func axis(_ a: String, _ b: String) -> SIMD3<Float> {
       guard let i = indices[a], let j = indices[b] else { return .zero }
       let v = p[j] - p[i]
@@ -37,10 +38,24 @@ struct SurfaceMotion {
     }
     left = side("left")
     right = side("right")
-    let angle = 2 * Float.pi * max(1, (duration / 4).rounded()) * phase
+    let cycles = max(1, (duration / 4).rounded()) * phase
     let depth = min(1, duration / 3)
-    breathing = SIMD4(depth * (0.5 + 0.5 * cos(angle - 0.45)),
-                      depth * (0.5 + 0.5 * cos(angle - 0.13)), 0, 1)
+    if detailed {
+      // A shorter inhalation follows a long release and a brief resting interval.
+      func breath(_ delay: Float) -> Float {
+        let t = cycles - delay - floor(cycles - delay)
+        let u = t < 0.56 ? 1 - t / 0.56 : max(0, (t - 0.60) / 0.40)
+        return depth * u * u * (3 - 2 * u)
+      }
+      let facing = cross(axis("rightUpperArm", "leftUpperArm"), torso)
+      let load = chestSupported ? min(1, max(0, (-facing.y - 0.2) / 0.5)) : 0
+      let ribs = breath(0.065)
+      breathing = SIMD4(ribs * (1-load), breath(0.015) * (1-0.65*load), ribs * load, 2)
+    } else {
+      let angle = 2 * Float.pi * cycles
+      breathing = SIMD4(depth * (0.5 + 0.5 * cos(angle - 0.45)),
+                        depth * (0.5 + 0.5 * cos(angle - 0.13)), 0, 1)
+    }
   }
 }
 
@@ -405,8 +420,10 @@ final class Renderer {
     var s = scene(
       clip: clip, pose: pose, yaw: yaw, pitch: pitch, zoom: zoom,
       aspect: Float(width) / Float(height))
+    let annotation = clip.annotation(at: phase)
     let motion = SurfaceMotion(
-      positions: sampled.positions, indices: surfaceIndices, phase: phase, duration: clip.duration)
+      positions: sampled.positions, indices: surfaceIndices, phase: phase, duration: clip.duration,
+      detailed: body.correctiveOffset != nil, chestSupported: annotation?.chestSupported == true)
     s.muscleLeft = motion.left
     s.muscleRight = motion.right
     s.breathing = motion.breathing
@@ -422,7 +439,7 @@ final class Renderer {
       (s.wristPivots.1, s.wristTurns.1) = wrist(wristIndices[1])
     }
     let weights =
-      clip.annotation(at: phase)?.sideWeights ?? clip.sideFocus?.weights(at: phase) ?? .one
+      annotation?.sideWeights ?? clip.sideFocus?.weights(at: phase) ?? .one
     s.sideWeights = SIMD4(weights.x, weights.y, 0, 0)
     flights.wait()
     let bones = boneSlots[nextSlot]
@@ -442,6 +459,8 @@ final class Renderer {
           type: .triangle, indexCount: mesh.count, indexType: .uint32, indexBuffer: mesh.indices,
           indexBufferOffset: 0)
       }
+      // Both pipelines share one allocation. The compact and prop paths skip the shape reads.
+      enc.setVertexBuffer(body.gpu.vertices, offset: body.correctiveOffset ?? 0, index: 4)
       draw(body.gpu, palette)
       guard !meshes.isEmpty else { return }
       var propScene = s

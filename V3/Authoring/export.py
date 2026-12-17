@@ -143,12 +143,23 @@ def export(directory):
             indexCount=len(indices) // 4,
             wristPivots=["leftHand", "rightHand"],
         )
+        if source.data.shape_keys:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            from correctives import pack_keys
+            if not relative.is_identity or len(mesh.vertices) != len(source.data.vertices):
+                raise ValueError("Shape export requires unchanged topology and rig-local coordinates")
+            if any(key.value for key in source.data.shape_keys.key_blocks[1:]):
+                raise ValueError("Reset shape keys to zero before exporting the rest mesh")
+            # The existing vertex and index records remain intact. A parallel
+            # stream in the same allocation carries four sparse shape slots.
+            vertex_data.extend(pack_keys(source, [vi for vi, group in shared]))
+            model.update(modelID="simple-trainer-v4", correctiveFormat=1)
         directory.mkdir(exist_ok=True, parents=True)
         (directory / "vertices.bin").write_bytes(vertex_data)
         (directory / "indices.bin").write_bytes(indices)
         (directory / "model.json").write_text(json.dumps(model, indent=2) + "\n")
         print(
-            f"V3: {len(shared):,} vertices, {len(indices) // 12:,} triangles, "
+            f"{model['modelID']}: {len(shared):,} vertices, {len(indices) // 12:,} triangles, "
             f"{len(vertex_data) + len(indices):,} buffer bytes; {len(active)} muscle roles."
         )
     finally:

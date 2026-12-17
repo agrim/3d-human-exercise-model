@@ -12,3 +12,4 @@ Revision/Sources/ExerciseDummy/Resources/**/vertices.bin filter=lfs diff=lfs mer
 Revision/Sources/ExerciseDummy/Resources/**/indices.bin filter=lfs diff=lfs merge=lfs -text
 Revision/Sources/ExerciseDummy/Resources/tracks/*.bin binary
 Revision/Review/showcase.mp4 filter=lfs diff=lfs merge=lfs -text
+V4/Resources/*.bin filter=lfs diff=lfs merge=lfs -text

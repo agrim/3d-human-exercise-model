@@ -1,6 +1,6 @@
 # Codex Cloud setup
 
-Select both `agrim/3d-human-exercise-model` and `agrim/exercise-markup-language` when creating the environment. This wrapper embeds EML from a separate source checkout; it is not a package-manager dependency or a submodule. V3 fluent authoring uses EML 1.1 with the Python Recipe builder. For V4 playback select EML `v4` at tested revision `679d71072f69107ece75f37ce2323bd36f0bb49c` or a compatible revision with `Program.demonstration`. That distribution includes the same V3 geometry for the OpenGym exporter, fluent recipes and native playback. [Chained recipe workflow](../../V3/README.md#author-a-chained-exercise)
+Select both `agrim/3d-human-exercise-model` and `agrim/exercise-markup-language` when creating the environment. This wrapper embeds EML from a separate source checkout; it is not a package-manager dependency or a submodule. V3 fluent authoring uses EML 1.1 with the Python Recipe builder. For V4 playback select EML `v4` at tested revision `57d5b2218542636ad825f03f412240bc10a30ac2` or a compatible revision with `Program.demonstration` and support for `correctiveFormat: 1` in the WebGL player. That distribution includes the same V3 geometry for the OpenGym exporter, fluent recipes and native playback. [Chained recipe workflow](../../V3/README.md#author-a-chained-exercise)
 
 ## Installation
 
@@ -38,7 +38,7 @@ An optional browser review uses `.venv/bin/python -m viewer` in EML, then checks
 
 Use **Blender 5.2.1 LTS** as the authoring environment baseline, matching the local installation checked with `--version` and a headless Python startup on macOS. Full anatomy rebuilds and Linux execution remain separate validation steps. A default operating-system `blender` package may install another release, so select the explicit version and check it before asset work.
 
-Blender is optional for this wrapper's source edits, EML conformance checks and playback of committed buffers. The editable V3 master and headless rebuild pipeline live in this branch. Follow the [V3 authoring guide](../../V3/README.md). The sibling EML checkout supplies the rig interface and evaluator. Configure `BLENDER` as the absolute executable path when Blender is outside `PATH`; the macOS app executable is `/Applications/Blender.app/Contents/MacOS/Blender`, while Cloud needs the matching Linux build.
+Blender is optional for this wrapper's source edits, EML conformance checks and playback of committed buffers. See the [detailed V4 master and rebuild instructions](../../V4/README.md) for the default mesh. The original V3 master remains available for compact builds. Follow the [V3 authoring guide](../../V3/README.md). The sibling EML checkout supplies the rig interface and evaluator. Configure `BLENDER` as the absolute executable path when Blender is outside `PATH`; the macOS app executable is `/Applications/Blender.app/Contents/MacOS/Blender`, while Cloud needs the matching Linux build.
 
 Keep Blender installation and atlas rebuilding out of the default source-only setup. Before changing the Blender version, verify headless startup, load the master with embedded scripts disabled, run the affected rebuild/audit workflow, and review geometry and animation results. Record the exact version used; do not treat a version-string check as a completed rebuild. Exercise motion comes from EML recipes.
 

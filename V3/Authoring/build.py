@@ -33,7 +33,7 @@ def make_surface(name, points, faces, weights, joints):
     return obj
 
 
-def cut_regions(points, triangles, skin, scores):
+def cut_regions(points, triangles, skin, scores, cuts=None):
     # Intersect each triangle with the linear muscle-membership boundaries. Both
     # sides of an incision share positions and deform weights, including at junctions.
     out = list(points)
@@ -83,6 +83,8 @@ def cut_regions(points, triangles, skin, scores):
                     )
                     if key not in cache:
                         cache[key] = len(out)
+                        if cuts is not None:
+                            cuts.append((corners, bary))
                         out.append(bary @ points[corners])
                         out_weights.append(bary @ skin[corners])
                     idx = cache[key]
@@ -183,7 +185,7 @@ def fit_support_surfaces(mesh):
     mesh.update()
 
 
-def build(inputs, eml_root, master, runtime):
+def build(inputs, eml_root, master, runtime, *, detailed=False):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     reference = json.loads((eml_root / "anatomy/model.json").read_text())
     contract = {k: reference[k] for k in ["joints", "landmarks", "handBindings", "groups"]}
@@ -213,7 +215,8 @@ def build(inputs, eml_root, master, runtime):
     triangles = [tuple(t.vertices) for t in mesh.loop_triangles]
     scores, relief = sample(points, skin, joints, contract["groups"])
     points += normals * relief[:, None]
-    points, faces, skin, materials = cut_regions(points, triangles, skin, scores)
+    cuts = [] if detailed else None
+    points, faces, skin, materials = cut_regions(points, triangles, skin, scores, cuts)
     bpy.data.objects.remove(body, do_unlink=True)
     bpy.data.meshes.remove(mesh)
     obj = make_surface(MASTER_BODY, points, faces, skin, joints)
@@ -242,15 +245,19 @@ def build(inputs, eml_root, master, runtime):
     visibility = 0.54 + 0.46 * np.clip(margin / 0.010, 0, 1)
     ao = obj.data.attributes.new("Fascial visibility", "FLOAT", "POINT")
     ao.data.foreach_set("value", visibility.astype(np.float32))
-    lod = obj.modifiers.new("Mobile surface • collapse", "DECIMATE")
-    lod.vertex_group = interior.name
-    lod.vertex_group_factor = 1
-    lod.ratio = 0.26
-    lod.use_collapse_triangulate = True
-    bpy.ops.object.modifier_apply(modifier=lod.name)
+    if not detailed:
+        lod = obj.modifiers.new("Mobile surface • collapse", "DECIMATE")
+        lod.vertex_group = interior.name
+        lod.vertex_group_factor = 1
+        lod.ratio = 0.26
+        lod.use_collapse_triangulate = True
+        bpy.ops.object.modifier_apply(modifier=lod.name)
     obj.vertex_groups.remove(obj.vertex_groups["Mobile LOD interior"])
     refine_mobile_shoulders(obj, joints)
     fit_support_surfaces(obj.data)
+    if detailed:
+        from correctives import create_keys
+        create_keys(obj, cuts)
     rig = skeleton(contract)
     arm = obj.modifiers.new("Exercise skeleton", "ARMATURE")
     arm.object = rig
@@ -274,4 +281,5 @@ def build(inputs, eml_root, master, runtime):
 
 
 if __name__ == "__main__":
-    build(*[Path(arg) for arg in sys.argv[sys.argv.index("--") + 1 :]])
+    args = sys.argv[sys.argv.index("--") + 1:]
+    build(*(Path(arg) for arg in args if arg != "--detailed"), detailed="--detailed" in args)

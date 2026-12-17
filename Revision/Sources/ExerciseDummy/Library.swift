@@ -32,6 +32,7 @@ struct Joint: Decodable, Equatable {
 
 struct ModelData: Decodable {
   let version, vertexCount, indexCount: Int
+  var correctiveFormat: Int? = nil
   let joints: [Joint]
   let groups: [String]
   let wristPivots: [String]?
