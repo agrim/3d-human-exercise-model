@@ -104,10 +104,7 @@
     "mode": "loop",
     "count": 1
   },
-  "camera": [
-    48,
-    12
-  ],
+  "camera": [69, 18],
   "muscles": {
     "primary": [
       "abdominals",

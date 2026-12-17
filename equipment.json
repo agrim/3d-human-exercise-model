@@ -1435,6 +1435,16 @@
     -0.15,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    1.33,
+    -0.35
+   ],
+   "pivot1": [
+    0,
+    1.33,
+    -0.35
    ]
   },
   "description": "Upright bench.",
@@ -2199,6 +2209,16 @@
    "rightGrip": [
     -0.15,
     0,
+    0
+   ],
+   "leftHeel": [
+    0.1,
+    0.03,
+    0
+   ],
+   "rightHeel": [
+    -0.1,
+    0.03,
     0
    ]
   },
@@ -3106,6 +3126,11 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    0.373,
+    0.116
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -3224,6 +3249,82 @@
      0
     ],
     "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.5,
+     0.055
+    ],
+    "position": [
+     0,
+     0.69,
+     -0.158
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
    }
   ]
  },
@@ -3265,6 +3366,11 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    0.373,
+    0.116
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -3376,6 +3482,82 @@
      0,
      0.405,
      0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.5,
+     0.055
+    ],
+    "position": [
+     0,
+     0.69,
+     -0.158
     ],
     "rotation": [
      0,
@@ -3429,6 +3611,11 @@
     0.255,
     0.5411,
     -0.422
+   ],
+   "pivot0": [
+    0,
+    0.373,
+    0.116
    ]
   },
   "description": "Prone curl station with separate thigh and sloped torso pads and a side-mounted knee lever pivot.",
@@ -3778,6 +3965,11 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    1.33,
+    -0.35
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -3918,6 +4110,11 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    0.39,
+    0
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -4029,6 +4226,82 @@
      0,
      0.405,
      0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.5,
+     0.055
+    ],
+    "position": [
+     0,
+     0.69,
+     -0.158
     ],
     "rotation": [
      0,
@@ -4077,6 +4350,16 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    0.373,
+    0.116
+   ],
+   "pivot1": [
+    0,
+    0.373,
+    0.116
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -4188,6 +4471,82 @@
      0,
      0.405,
      0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.5,
+     0.055
+    ],
+    "position": [
+     0,
+     0.69,
+     -0.158
     ],
     "rotation": [
      0,
@@ -4236,6 +4595,16 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    0.373,
+    0.116
+   ],
+   "pivot1": [
+    0,
+    0.373,
+    0.116
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -4354,6 +4723,82 @@
      0
     ],
     "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.5,
+     0.055
+    ],
+    "position": [
+     0,
+     0.69,
+     -0.158
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
    }
   ]
  },
@@ -4395,6 +4840,16 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0,
+    1.33,
+    -0.35
+   ],
+   "pivot1": [
+    0,
+    1.33,
+    -0.35
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -4506,6 +4961,82 @@
      0,
      0.405,
      0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.35,
+     0.5,
+     0.055
+    ],
+    "position": [
+     0,
+     0.69,
+     -0.158
     ],
     "rotation": [
      0,
@@ -4720,6 +5251,63 @@
      23.1531
     ],
     "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.1
+    ],
+    "position": [
+     0,
+     0.024,
+     0.0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
    }
   ]
  },
@@ -4929,6 +5517,63 @@
      0,
      0.025,
      -0.253
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     -0.505
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.605
+    ],
+    "position": [
+     0,
+     0.024,
+     -0.2525
     ],
     "rotation": [
      0,
@@ -5155,6 +5800,16 @@
     0,
     0.4425,
     -0.505
+   ],
+   "pivot0": [
+    0,
+    1.33,
+    -0.35
+   ],
+   "pivot1": [
+    0,
+    1.33,
+    -0.35
    ]
   },
   "description": "Station reference frame. The instance chooses mounting position and attachments.",
@@ -5323,6 +5978,63 @@
      0,
      0.025,
      -0.253
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     -0.505
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.605
+    ],
+    "position": [
+     0,
+     0.024,
+     -0.2525
     ],
     "rotation": [
      0,
@@ -5539,6 +6251,63 @@
      0,
      0.025,
      -0.458
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.065,
+     0.39,
+     0.065
+    ],
+    "position": [
+     0,
+     0.195,
+     -0.915
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.047,
+     0.065
+    ],
+    "position": [
+     0,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     1.0150000000000001
+    ],
+    "position": [
+     0,
+     0.024,
+     -0.4575
     ],
     "rotation": [
      0,
@@ -6428,9 +7197,9 @@
  "cable-machine": {
   "category": "station",
   "dimensions": [
-   0.8,
-   1.45,
-   0.85
+   0.23,
+   2.2,
+   0.42
   ],
   "shape": "box",
   "sockets": {
@@ -6471,14 +7240,14 @@
    {
     "shape": "box",
     "dimensions": [
-     0.04,
-     2.05,
-     0.04
+     0.05,
+     2.2,
+     0.055
     ],
     "position": [
-     -0.475,
-     1.025,
-     -0.35
+     0,
+     1.1,
+     0
     ],
     "rotation": [
      0,
@@ -6490,14 +7259,14 @@
    {
     "shape": "box",
     "dimensions": [
+     0.23,
      0.04,
-     2.05,
-     0.04
+     0.42
     ],
     "position": [
-     0.475,
-     1.025,
-     -0.35
+     0,
+     0.02,
+     0
     ],
     "rotation": [
      0,
@@ -6509,14 +7278,14 @@
    {
     "shape": "box",
     "dimensions": [
-     0.99,
-     0.04,
-     0.04
+     0.16,
+     0.29,
+     0.09
     ],
     "position": [
      0,
-     2.03,
-     -0.35
+     0.185,
+     -0.07
     ],
     "rotation": [
      0,
@@ -6528,52 +7297,14 @@
    {
     "shape": "box",
     "dimensions": [
+     0.07,
      0.06,
-     0.045,
-     0.7
-    ],
-    "position": [
-     -0.475,
-     0.024,
-     0
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "material": "steel"
-   },
-   {
-    "shape": "box",
-    "dimensions": [
-     0.06,
-     0.045,
-     0.7
-    ],
-    "position": [
-     0.475,
-     0.024,
-     0
-    ],
-    "rotation": [
-     0,
-     0,
-     0
-    ],
-    "material": "steel"
-   },
-   {
-    "shape": "box",
-    "dimensions": [
-     0.18,
-     0.55,
-     0.14
+     0.09
     ],
     "position": [
      0,
-     0.3,
-     -0.34
+     2.17,
+     -0.016
     ],
     "rotation": [
      0,
@@ -9380,6 +10111,44 @@
      0
     ],
     "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.36,
+     0.035
+    ],
+    "position": [
+     -0.17,
+     0.545,
+     -0.195
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.36,
+     0.035
+    ],
+    "position": [
+     0.17,
+     0.545,
+     -0.195
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
    }
   ]
  },
@@ -9517,6 +10286,16 @@
     0,
     0,
     0
+   ],
+   "leftHeel": [
+    0.1,
+    0.03,
+    0
+   ],
+   "rightHeel": [
+    -0.1,
+    0.03,
+    0
    ]
   },
   "description": "Training slider.",
@@ -9569,6 +10348,16 @@
    "handle": [
     0,
     0,
+    0
+   ],
+   "leftHeel": [
+    0.1,
+    0.03,
+    0
+   ],
+   "rightHeel": [
+    -0.1,
+    0.03,
     0
    ]
   },
@@ -10376,6 +11165,26 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0.134,
+    0.39,
+    0.12
+   ],
+   "pivot1": [
+    -0.134,
+    0.39,
+    0.12
+   ],
+   "pivot2": [
+    0.18,
+    1.17,
+    0.55
+   ],
+   "pivot3": [
+    -0.18,
+    1.17,
+    0.55
    ]
   },
   "description": "Pedal cycle.",
@@ -10550,6 +11359,25 @@
      0
     ],
     "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.34,
+     0.05,
+     0.05
+    ],
+    "position": [
+     0,
+     0.39,
+     0.12
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
    }
   ]
  },
@@ -10581,6 +11409,26 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0.141,
+    0.19,
+    0.55
+   ],
+   "pivot1": [
+    -0.141,
+    0.19,
+    0.55
+   ],
+   "pivot2": [
+    0.18,
+    0.6,
+    0.56
+   ],
+   "pivot3": [
+    -0.18,
+    0.6,
+    0.56
    ]
   },
   "description": "Elliptical trainer.",
@@ -10979,6 +11827,26 @@
     0,
     0,
     0
+   ],
+   "pivot0": [
+    0.27,
+    0.58,
+    0.34
+   ],
+   "pivot1": [
+    -0.27,
+    0.58,
+    0.34
+   ],
+   "pivot2": [
+    0.27,
+    1.345,
+    0.34
+   ],
+   "pivot3": [
+    -0.27,
+    1.345,
+    0.34
    ]
   },
   "description": "Climb frame.",
@@ -11229,6 +12097,903 @@
      0,
      2.27,
      0.56
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "support-rail": {
+  "category": "support",
+  "description": "Support rail.",
+  "dimensions": [
+   0.72,
+   0.04,
+   0.04
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.72,
+     0.04,
+     0.04
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.83,
+     0.035
+    ],
+    "position": [
+     -0.32,
+     -0.415,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.83,
+     0.035
+    ],
+    "position": [
+     0.32,
+     -0.415,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "handhold-post": {
+  "category": "support",
+  "description": "Handhold post.",
+  "dimensions": [
+   0.038,
+   1.65,
+   0.038
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.038,
+     1.65,
+     0.038
+    ],
+    "position": [
+     0,
+     0.825,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.4,
+     0.04,
+     0.35
+    ],
+    "position": [
+     0,
+     0.02,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "ankle-slide": {
+  "category": "support",
+  "description": "Ankle slide.",
+  "dimensions": [
+   0.47,
+   0.025,
+   0.19
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "leftHeel": [
+    0.1,
+    0.03,
+    0
+   ],
+   "rightHeel": [
+    -0.1,
+    0.03,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.47,
+     0.025,
+     0.19
+    ],
+    "position": [
+     0,
+     0.013,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "shoulder-yoke": {
+  "category": "support",
+  "description": "Shoulder yoke.",
+  "dimensions": [
+   0.68,
+   0.05,
+   0.05
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.68,
+     0.05,
+     0.05
+    ],
+    "position": [
+     0,
+     0.03,
+     -0.13
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.11,
+     0.092,
+     0.32
+    ],
+    "position": [
+     -0.14,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.11,
+     0.092,
+     0.32
+    ],
+    "position": [
+     0.14,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "high-row-bench": {
+  "category": "support",
+  "description": "High row bench.",
+  "dimensions": [
+   0.32,
+   0.065,
+   1.15
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.32,
+     0.065,
+     1.15
+    ],
+    "position": [
+     0,
+     0.7625,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.06,
+     0.86
+    ],
+    "position": [
+     0,
+     0.7,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.055,
+     0.32,
+     0.055
+    ],
+    "position": [
+     0,
+     0.525,
+     -0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.45,
+     0.035,
+     0.065
+    ],
+    "position": [
+     0,
+     0.373,
+     -0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.055,
+     0.32,
+     0.055
+    ],
+    "position": [
+     0,
+     0.525,
+     0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.45,
+     0.035,
+     0.065
+    ],
+    "position": [
+     0,
+     0.373,
+     0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.07,
+     0.365,
+     0.07
+    ],
+    "position": [
+     0,
+     0.18,
+     -0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.07,
+     0.365,
+     0.07
+    ],
+    "position": [
+     0,
+     0.18,
+     0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.6,
+     0.04,
+     0.09
+    ],
+    "position": [
+     0,
+     0.02,
+     -0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.6,
+     0.04,
+     0.09
+    ],
+    "position": [
+     0,
+     0.02,
+     0.39
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "press-frame": {
+  "category": "support",
+  "description": "Press frame.",
+  "dimensions": [
+   0.04,
+   1.35,
+   0.04
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "pivot0": [
+    0,
+    1.33,
+    -0.35
+   ],
+   "pivot1": [
+    0,
+    1.33,
+    -0.35
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.35,
+     0.04
+    ],
+    "position": [
+     -0.475,
+     0.675,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.35,
+     0.04
+    ],
+    "position": [
+     0.475,
+     0.675,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.04,
+     0.04
+    ],
+    "position": [
+     0,
+     1.33,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.7
+    ],
+    "position": [
+     -0.475,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.7
+    ],
+    "position": [
+     0.475,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "row-frame": {
+  "category": "support",
+  "description": "Row frame.",
+  "dimensions": [
+   0.04,
+   1.35,
+   0.04
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ],
+   "pivot0": [
+    0,
+    1.33,
+    -0.35
+   ],
+   "pivot1": [
+    0,
+    1.33,
+    -0.35
+   ],
+   "pivot2": [
+    0,
+    1.33,
+    -0.35
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.35,
+     0.04
+    ],
+    "position": [
+     -0.475,
+     0.675,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     1.35,
+     0.04
+    ],
+    "position": [
+     0.475,
+     0.675,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.99,
+     0.04,
+     0.04
+    ],
+    "position": [
+     0,
+     1.33,
+     -0.35
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.7
+    ],
+    "position": [
+     -0.475,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.045,
+     0.7
+    ],
+    "position": [
+     0.475,
+     0.024,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "thigh-lever": {
+  "category": "support",
+  "description": "Thigh lever.",
+  "dimensions": [
+   0.42,
+   0.08,
+   0.14
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.42,
+     0.08,
+     0.14
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "jump-cord": {
+  "category": "support",
+  "description": "Jump cord.",
+  "dimensions": [
+   0.014,
+   0.014,
+   0.014
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.014,
+     0.014,
+     0.014
+    ],
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "chest-rest": {
+  "category": "support",
+  "description": "Bench-mounted support for seated pulling exercises.",
+  "dimensions": [
+   0.24,
+   0.54,
+   0.11
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0.36,
+    0
+   ]
+  },
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.24,
+     0.25,
+     0.06
+    ],
+    "position": [
+     0,
+     0.39,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.047,
+     0.42,
+     0.04
+    ],
+    "position": [
+     0,
+     0.21,
+     0.05
     ],
     "rotation": [
      0,

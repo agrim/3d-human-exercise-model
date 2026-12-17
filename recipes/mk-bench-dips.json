@@ -4,7 +4,7 @@
     "pose": "standing",
     "joints": {
       "pelvis": [
-        -12,
+        -5,
         0,
         0
       ],
@@ -41,8 +41,8 @@
     },
     "root": [
       0,
-      -0.16,
-      0.29
+      -0.41,
+      0.213
     ]
   },
   "equipment": [
@@ -101,8 +101,8 @@
         },
         "root": [
           0,
-          -0.37,
-          0.31
+          -0.575,
+          0.228
         ]
       }
     },
@@ -117,8 +117,8 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    76,
+    9
   ],
   "muscles": {
     "primary": [
@@ -128,5 +128,77 @@
   },
   "instructions": "Place the palms on the bench behind the hips. Bend the elbows and press back up.",
   "id": "mk-bench-dips",
-  "title": "Bench Dips"
+  "title": "Bench Dips",
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.23,
+          0.462,
+          0.034
+        ]
+      },
+      "pole": [
+        0.2,
+        0,
+        -1
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.23,
+          0.462,
+          0.034
+        ]
+      },
+      "pole": [
+        -0.2,
+        0,
+        -1
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.136,
+          0.004,
+          0.87
+        ]
+      },
+      "pole": [
+        0.1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.136,
+          0.004,
+          0.87
+        ]
+      },
+      "pole": [
+        -0.1,
+        1,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
 }

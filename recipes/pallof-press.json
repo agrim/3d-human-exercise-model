@@ -189,10 +189,7 @@
     ],
     "secondary": []
   },
-  "camera": [
-    63,
-    17
-  ],
+  "camera": [-62, 17],
   "parameters": {
     "phase-seconds": {
       "default": 1.6,

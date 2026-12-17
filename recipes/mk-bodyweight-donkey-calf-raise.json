@@ -32,6 +32,15 @@
         -0.01,
         0.22
       ]
+    },
+    {
+      "id": "item-1",
+      "kind": "support-rail",
+      "position": [
+        0,
+        0.83,
+        0.59
+      ]
     }
   ],
   "contacts": [
@@ -64,6 +73,36 @@
         0,
         1
       ]
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "point": [
+          0.209,
+          0.83,
+          0.59
+        ]
+      },
+      "pole": [
+        0.35,
+        0,
+        -1
+      ]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "point": [
+          -0.209,
+          0.83,
+          0.59
+        ]
+      },
+      "pole": [
+        -0.35,
+        0,
+        -1
+      ]
     }
   ],
   "phases": [
@@ -95,7 +134,7 @@
     "secondary": []
   },
   "camera": [
-    146,
-    8
+    108,
+    9
   ]
 }

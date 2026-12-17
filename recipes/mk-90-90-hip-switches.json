@@ -3,30 +3,20 @@
   "start": {
     "pose": "standing",
     "joints": {
-      "bothThigh": [
-        -89,
-        0,
-        41
-      ],
-      "bothShin": [
-        89,
-        0,
-        0
-      ],
-      "bothFoot": [
-        0,
-        0,
-        0
-      ],
       "leftThigh": [
-        -121,
-        18,
-        24
+        -40,
+        0,
+        80
       ],
       "rightThigh": [
-        -121,
-        8,
-        -21
+        -82,
+        0,
+        82
+      ],
+      "bothShin": [
+        85,
+        0,
+        0
       ]
     },
     "root": [
@@ -38,28 +28,196 @@
   "equipment": [],
   "phases": [
     {
-      "id": "switch",
-      "seconds": 2,
+      "id": "raise",
+      "seconds": 0.64,
       "actions": [],
       "detail": {
         "joints": {
           "leftThigh": [
-            -121,
-            -8,
-            21
+            -118,
+            12,
+            77
           ],
           "rightThigh": [
-            -121,
+            -124,
+            -8,
+            75
+          ],
+          "bothShin": [
+            84,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "center",
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -129,
+            18,
+            15
+          ],
+          "rightThigh": [
+            -129,
             -18,
-            -24
+            -15
+          ],
+          "bothShin": [
+            87,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "turn",
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightThigh": [
+            -118,
+            -12,
+            -77
+          ],
+          "leftThigh": [
+            -124,
+            8,
+            -75
+          ],
+          "bothShin": [
+            84,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "switch",
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightThigh": [
+            -40,
+            0,
+            -80
+          ],
+          "leftThigh": [
+            -82,
+            0,
+            -82
+          ],
+          "bothShin": [
+            85,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "lift",
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "rightThigh": [
+            -118,
+            -12,
+            -77
+          ],
+          "leftThigh": [
+            -124,
+            8,
+            -75
+          ],
+          "bothShin": [
+            84,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "middle",
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -129,
+            18,
+            15
+          ],
+          "rightThigh": [
+            -129,
+            -18,
+            -15
+          ],
+          "bothShin": [
+            87,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "rotate",
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -118,
+            12,
+            77
+          ],
+          "rightThigh": [
+            -124,
+            -8,
+            75
+          ],
+          "bothShin": [
+            84,
+            0,
+            0
           ]
         }
       }
     },
     {
       "id": "return",
-      "seconds": 2,
-      "actions": []
+      "seconds": 0.64,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftThigh": [
+            -40,
+            0,
+            80
+          ],
+          "rightThigh": [
+            -82,
+            0,
+            82
+          ],
+          "bothShin": [
+            85,
+            0,
+            0
+          ]
+        }
+      }
     }
   ],
   "repeat": {
@@ -82,5 +240,37 @@
   },
   "instructions": "Sit with both knees bent. Rotate the hips to bring the knees across to the opposite side, then switch back.",
   "id": "mk-90-90-hip-switches",
-  "title": "90/90 Hip Switches"
+  "title": "90/90 Hip Switches",
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": {
+        "point": [
+          0.4,
+          0.009,
+          0.42
+        ]
+      },
+      "rotation": [
+        -28,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": {
+        "point": [
+          -0.4,
+          0.009,
+          0.42
+        ]
+      },
+      "rotation": [
+        -28,
+        0,
+        0
+      ]
+    }
+  ]
 }

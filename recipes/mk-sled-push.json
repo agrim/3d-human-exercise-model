@@ -82,7 +82,7 @@
       "position": [
         0,
         0,
-        1.04
+        0.877
       ]
     }
   ],
@@ -711,5 +711,37 @@
   },
   "instructions": "Maintain tension against the sled as the legs drive in short alternating steps. Footwork is shown in place.",
   "id": "mk-sled-push",
-  "title": "Sled Push"
+  "title": "Sled Push",
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "point": [
+          0.23,
+          1.045,
+          0.567
+        ]
+      },
+      "pole": [
+        0.23,
+        -0.25,
+        -1
+      ]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "point": [
+          -0.23,
+          1.045,
+          0.567
+        ]
+      },
+      "pole": [
+        -0.23,
+        -0.25,
+        -1
+      ]
+    }
+  ]
 }

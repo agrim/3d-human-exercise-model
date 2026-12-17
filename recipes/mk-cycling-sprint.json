@@ -43,7 +43,19 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0.134,
+          0.39,
+          0.12
+        ],
+        "pivot1": [
+          -0.134,
+          0.39,
+          0.12
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -770,5 +782,29 @@
   ],
   "instructions": "Rise slightly out of the saddle. Alternate pressure between the pedals through one complete turn. Keep the hips level.",
   "id": "mk-cycling-sprint",
-  "title": "Cycling Sprint"
+  "title": "Cycling Sprint",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    }
+  ]
 }

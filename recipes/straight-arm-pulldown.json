@@ -62,5 +62,5 @@
   ],
   "repeat": {"mode": "loop", "count": 1},
   "muscles": {"primary": ["lats"], "secondary": ["abdominals", "obliques", "triceps"]},
-  "camera": [140, 9]
+  "camera": [-62, 17]
 }

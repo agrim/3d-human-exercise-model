@@ -43,7 +43,29 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0.141,
+          0.19,
+          0.55
+        ],
+        "pivot1": [
+          -0.141,
+          0.19,
+          0.55
+        ],
+        "pivot2": [
+          0.18,
+          0.6,
+          0.56
+        ],
+        "pivot3": [
+          -0.18,
+          0.6,
+          0.56
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -799,5 +821,51 @@
   ],
   "instructions": "Drive the pedals in opposing ovals while the handles swing with the opposite leg.",
   "id": "mk-elliptical",
-  "title": "Elliptical"
+  "title": "Elliptical",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot2"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot3"
+      },
+      "to": {
+        "item": "item-4",
+        "socket": "center"
+      }
+    }
+  ]
 }

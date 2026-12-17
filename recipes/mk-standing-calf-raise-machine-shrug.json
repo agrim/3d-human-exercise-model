@@ -28,7 +28,26 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "shoulder-yoke",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.128,
+          0
+        ]
+      }
     }
   ],
   "phases": [
@@ -72,5 +91,18 @@
   },
   "instructions": "Keep the elbows extended. Raise the shoulders straight toward the ears, pause and lower.",
   "id": "mk-standing-calf-raise-machine-shrug",
-  "title": "Shrug on a standing calf raise machine"
+  "title": "Shrug on a standing calf raise machine",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    }
+  ]
 }

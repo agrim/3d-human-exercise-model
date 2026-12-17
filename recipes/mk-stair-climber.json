@@ -43,7 +43,19 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0.27,
+          0.58,
+          0.34
+        ],
+        "pivot1": [
+          -0.27,
+          0.58,
+          0.34
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -712,8 +724,8 @@
     "count": 1
   },
   "camera": [
-    64,
-    9
+    116,
+    10
   ],
   "muscles": {
     "primary": [
@@ -772,5 +784,29 @@
   ],
   "instructions": "Step onto the higher pedal while extending the opposite knee. Alternate sides.",
   "id": "mk-stair-climber",
-  "title": "Stair Climber"
+  "title": "Stair Climber",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    }
+  ]
 }

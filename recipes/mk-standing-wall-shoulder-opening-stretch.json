@@ -27,7 +27,7 @@
       "position": [
         0,
         0,
-        0.58
+        0.402
       ]
     }
   ],
@@ -39,22 +39,22 @@
       "detail": {
         "joints": {
           "spine": [
-            19,
+            7,
             0,
             0
           ],
           "chest": [
-            12,
+            6,
             0,
             0
           ],
           "bothUpperArm": [
-            -168,
+            -137,
             0,
-            5
+            7
           ],
           "bothForearm": [
-            -6,
+            -8,
             0,
             0
           ],
@@ -73,12 +73,27 @@
       "detail": {
         "joints": {
           "spine": [
-            -12,
+            7,
             0,
             0
           ],
           "chest": [
-            -15,
+            6,
+            0,
+            0
+          ],
+          "bothUpperArm": [
+            -137,
+            0,
+            7
+          ],
+          "bothForearm": [
+            -8,
+            0,
+            0
+          ],
+          "bothHand": [
+            0,
             0,
             0
           ]
@@ -96,7 +111,7 @@
     "count": 1
   },
   "camera": [
-    48,
+    109,
     12
   ],
   "muscles": {
@@ -108,5 +123,47 @@
   },
   "instructions": "Reach both arms overhead. Let the chest open gradually, hold the stretch and return slowly.",
   "id": "mk-standing-wall-shoulder-opening-stretch",
-  "title": "Standing Wall Shoulder Opening Stretch"
+  "title": "Standing Wall Shoulder Opening Stretch",
+  "contacts": [
+    {
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.208,
+          1.72,
+          0.369
+        ]
+      },
+      "pole": [
+        1,
+        0,
+        -0.5
+      ],
+      "rotation": [
+        170,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.208,
+          1.72,
+          0.369
+        ]
+      },
+      "pole": [
+        -1,
+        0,
+        -0.5
+      ],
+      "rotation": [
+        170,
+        0,
+        0
+      ]
+    }
+  ]
 }

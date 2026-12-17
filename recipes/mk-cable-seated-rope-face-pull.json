@@ -134,10 +134,7 @@
     "mode": "loop",
     "count": 1
   },
-  "camera": [
-    48,
-    12
-  ],
+  "camera": [117, 13],
   "muscles": {
     "primary": [
       "lateralDeltoids"

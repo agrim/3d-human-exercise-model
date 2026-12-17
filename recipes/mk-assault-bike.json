@@ -43,7 +43,29 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0.134,
+          0.39,
+          0.12
+        ],
+        "pivot1": [
+          -0.134,
+          0.39,
+          0.12
+        ],
+        "pivot2": [
+          0.18,
+          1.17,
+          0.55
+        ],
+        "pivot3": [
+          -0.18,
+          1.17,
+          0.55
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -799,5 +821,51 @@
   ],
   "instructions": "Alternate pressure between the pedals through one complete turn. Keep the hips level.",
   "id": "mk-assault-bike",
-  "title": "Assault Bike"
+  "title": "Assault Bike",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot2"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot3"
+      },
+      "to": {
+        "item": "item-4",
+        "socket": "center"
+      }
+    }
+  ]
 }

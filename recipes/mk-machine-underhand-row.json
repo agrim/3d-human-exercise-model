@@ -27,8 +27,20 @@
       "position": [
         0,
         0,
-        0
-      ]
+        0.52
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot1": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -107,5 +119,29 @@
   },
   "instructions": "Brace the torso. Pull the handles toward the ribs, then reach forward under control.",
   "id": "mk-machine-underhand-row",
-  "title": "Machine Underhand Row"
+  "title": "Machine Underhand Row",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    }
+  ]
 }

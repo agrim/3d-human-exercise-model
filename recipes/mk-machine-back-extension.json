@@ -33,7 +33,19 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot1": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -118,5 +130,29 @@
   },
   "instructions": "Keep the pelvis against the seat. Move the torso against the pad and return under control.",
   "id": "mk-machine-back-extension",
-  "title": "Machine Back Extension"
+  "title": "Machine Back Extension",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      }
+    }
+  ]
 }

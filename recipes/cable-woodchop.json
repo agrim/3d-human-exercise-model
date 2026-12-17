@@ -103,5 +103,5 @@
   ],
   "repeat": {"mode": "loop", "count": 1},
   "muscles": {"primary": ["obliques", "abdominals"], "secondary": ["anteriorDeltoids", "lateralDeltoids", "glutes"]},
-  "camera": [63, 17]
+  "camera": [-62, 17]
 }

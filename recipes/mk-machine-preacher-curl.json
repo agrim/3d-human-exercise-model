@@ -28,7 +28,19 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot1": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -144,5 +156,29 @@
   },
   "instructions": "Keep the upper arms braced on the pad and pivot at the elbows. Return slowly.",
   "id": "mk-machine-preacher-curl",
-  "title": "Machine Preacher Curl"
+  "title": "Machine Preacher Curl",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-4",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-5",
+        "socket": "center"
+      }
+    }
+  ]
 }

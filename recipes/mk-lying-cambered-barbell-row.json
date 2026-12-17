@@ -108,10 +108,10 @@
   "equipment": [
     {
       "id": "item-0",
-      "kind": "bench",
+      "kind": "high-row-bench",
       "position": [
         0,
-        0.355,
+        0,
         0.08
       ]
     },

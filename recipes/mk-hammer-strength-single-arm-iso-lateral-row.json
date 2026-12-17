@@ -27,8 +27,15 @@
       "position": [
         0,
         0,
-        0
-      ]
+        0.52
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -80,7 +87,7 @@
     "count": 1
   },
   "camera": [
-    48,
+    103,
     12
   ],
   "muscles": {
@@ -96,5 +103,18 @@
   },
   "instructions": "Brace the torso. Pull the handles toward the ribs, then reach forward under control.",
   "id": "mk-hammer-strength-single-arm-iso-lateral-row",
-  "title": "Single-Arm Hammer Strength Iso-Lateral Row"
+  "title": "Single-Arm Hammer Strength Iso-Lateral Row",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    }
+  ]
 }

@@ -17,6 +17,16 @@
         0,
         0,
         0
+      ],
+      "rightUpperArm": [
+        -32,
+        0,
+        15
+      ],
+      "rightForearm": [
+        -65,
+        0,
+        0
       ]
     }
   },
@@ -63,6 +73,15 @@
           0
         ]
       }
+    },
+    {
+      "id": "rest",
+      "kind": "chest-rest",
+      "position": [
+        0,
+        0.44,
+        0.122
+      ]
     }
   ],
   "phases": [
@@ -101,7 +120,7 @@
     "count": 1
   },
   "camera": [
-    48,
+    68,
     12
   ],
   "muscles": {

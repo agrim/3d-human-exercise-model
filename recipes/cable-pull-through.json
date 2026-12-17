@@ -104,10 +104,7 @@
       "obliques"
     ]
   },
-  "camera": [
-    75,
-    12
-  ],
+  "camera": [-66, 12],
   "connections": [
     {
       "kind": "cable",

@@ -10,26 +10,22 @@
       -0.025,
       0
     ],
-    "stance": {
-      "width": 0.35,
-      "toeOut": 12
-    },
     "joints": {
       "bothThigh": {
         "y": 12
       },
       "rightThigh": [
-        -31,
+        -39,
         0,
-        7
+        4
       ],
       "rightShin": [
-        16,
+        6,
         0,
         0
       ],
       "rightFoot": [
-        0,
+        11,
         0,
         0
       ]
@@ -63,17 +59,17 @@
       "detail": {
         "joints": {
           "rightThigh": [
-            -107,
+            -118,
             0,
             5
           ],
           "rightShin": [
-            12,
+            6,
             0,
             0
           ],
           "rightFoot": [
-            5,
+            10,
             0,
             0
           ]
@@ -101,7 +97,7 @@
     ]
   },
   "camera": [
-    44,
+    73,
     10
   ]
 }

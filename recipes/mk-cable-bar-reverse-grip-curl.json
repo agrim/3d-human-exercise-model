@@ -110,10 +110,7 @@
     "mode": "loop",
     "count": 1
   },
-  "camera": [
-    48,
-    12
-  ],
+  "camera": [80, 12],
   "muscles": {
     "primary": [
       "forearms"

@@ -29,14 +29,14 @@
       "detail": {
         "joints": {
           "spine": [
-            -12,
+            -7,
             0,
-            0
+            18
           ],
           "chest": [
-            -15,
+            -8,
             0,
-            13
+            10
           ]
         }
       }
@@ -48,14 +48,14 @@
       "detail": {
         "joints": {
           "spine": [
-            -12,
+            -7,
             0,
-            0
+            18
           ],
           "chest": [
-            -15,
+            -8,
             0,
-            13
+            10
           ]
         }
       }
@@ -81,7 +81,7 @@
     ],
     "secondary": []
   },
-  "instructions": "Reach both arms overhead. Let the chest open gradually, hold the stretch and return slowly.",
+  "instructions": "Lengthen both arms overhead and reach gently to one side. Return upright before changing sides.",
   "id": "mk-abdominals-stretch-variation-three",
   "title": "Abdominals Stretch Variation Three"
 }

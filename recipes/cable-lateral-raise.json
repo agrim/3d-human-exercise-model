@@ -50,7 +50,7 @@
   ],
   "repeat": {"mode": "loop", "count": 1},
   "muscles": {"primary": ["lateralDeltoids"], "secondary": []},
-  "camera": [32, 9],
+  "camera": [117, 13],
   "sideFocus": {"groups": ["lateralDeltoids"], "intervals": [{"start": 0, "end": 1, "side": "left"}]},
   "parameters": {
     "phase-seconds": {"default": 1.6, "min": 0.18, "max": 15}

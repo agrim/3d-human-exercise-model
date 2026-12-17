@@ -19,7 +19,26 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          0.39,
+          0
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "thigh-lever",
+      "follow": {
+        "joint": "leftShin",
+        "offset": [
+          -0.138,
+          0.105,
+          -0.034
+        ]
+      }
     }
   ],
   "contacts": [
@@ -100,6 +119,19 @@
     {
       "body": "pelvis",
       "surface": "machine"
+    }
+  ],
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "machine",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
     }
   ]
 }

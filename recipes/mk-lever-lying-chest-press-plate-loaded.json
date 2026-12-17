@@ -32,12 +32,24 @@
     },
     {
       "id": "item-1",
-      "kind": "chest-press-machine",
+      "kind": "press-frame",
       "position": [
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot1": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-2",
@@ -102,7 +114,7 @@
     "count": 1
   },
   "camera": [
-    48,
+    -66,
     12
   ],
   "muscles": {
@@ -116,5 +128,29 @@
   },
   "instructions": "Press along the line of the handles from the chest and return with the shoulders supported.",
   "id": "mk-lever-lying-chest-press-plate-loaded",
-  "title": "Lever Lying Chest Press (plate loaded)"
+  "title": "Lever Lying Chest Press (plate loaded)",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-1",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-1",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      }
+    }
+  ]
 }

@@ -51,6 +51,42 @@
         ],
         "grip": true
       }
+    },
+    {
+      "id": "item-2",
+      "kind": "jump-cord",
+      "position": [
+        0.54,
+        1.587,
+        -0.126
+      ]
+    },
+    {
+      "id": "item-3",
+      "kind": "jump-cord",
+      "position": [
+        0.22,
+        1.935,
+        -0.18
+      ]
+    },
+    {
+      "id": "item-4",
+      "kind": "jump-cord",
+      "position": [
+        -0.22,
+        1.935,
+        -0.18
+      ]
+    },
+    {
+      "id": "item-5",
+      "kind": "jump-cord",
+      "position": [
+        -0.54,
+        1.587,
+        -0.126
+      ]
     }
   ],
   "phases": [
@@ -101,6 +137,56 @@
           0.012000000000000004,
           0
         ]
+      },
+      "items": {
+        "item-2": {
+          "position": [
+            0.54,
+            0.952,
+            0.639
+          ],
+          "controlPosition": [
+            0.54,
+            1.517,
+            0.434
+          ]
+        },
+        "item-3": {
+          "position": [
+            0.22,
+            0.973,
+            0.913
+          ],
+          "controlPosition": [
+            0.22,
+            1.829,
+            0.619
+          ]
+        },
+        "item-4": {
+          "position": [
+            -0.22,
+            0.973,
+            0.913
+          ],
+          "controlPosition": [
+            -0.22,
+            1.829,
+            0.619
+          ]
+        },
+        "item-5": {
+          "position": [
+            -0.54,
+            0.952,
+            0.639
+          ],
+          "controlPosition": [
+            -0.54,
+            1.517,
+            0.434
+          ]
+        }
       }
     },
     {
@@ -145,6 +231,56 @@
           0.126,
           0.0
         ]
+      },
+      "items": {
+        "item-2": {
+          "position": [
+            0.54,
+            0.336,
+            0.015
+          ],
+          "controlPosition": [
+            0.54,
+            0.46,
+            0.553
+          ]
+        },
+        "item-3": {
+          "position": [
+            0.22,
+            0.04,
+            0.022
+          ],
+          "controlPosition": [
+            0.22,
+            0.228,
+            0.79
+          ]
+        },
+        "item-4": {
+          "position": [
+            -0.22,
+            0.04,
+            0.022
+          ],
+          "controlPosition": [
+            -0.22,
+            0.228,
+            0.79
+          ]
+        },
+        "item-5": {
+          "position": [
+            -0.54,
+            0.336,
+            0.015
+          ],
+          "controlPosition": [
+            -0.54,
+            0.46,
+            0.553
+          ]
+        }
       }
     },
     {
@@ -194,6 +330,56 @@
           0.012000000000000004,
           0
         ]
+      },
+      "items": {
+        "item-2": {
+          "position": [
+            0.54,
+            0.903,
+            -0.646
+          ],
+          "controlPosition": [
+            0.54,
+            0.419,
+            -0.533
+          ]
+        },
+        "item-3": {
+          "position": [
+            0.22,
+            0.9,
+            -0.923
+          ],
+          "controlPosition": [
+            0.22,
+            0.166,
+            -0.761
+          ]
+        },
+        "item-4": {
+          "position": [
+            -0.22,
+            0.9,
+            -0.923
+          ],
+          "controlPosition": [
+            -0.22,
+            0.166,
+            -0.761
+          ]
+        },
+        "item-5": {
+          "position": [
+            -0.54,
+            0.903,
+            -0.646
+          ],
+          "controlPosition": [
+            -0.54,
+            0.419,
+            -0.533
+          ]
+        }
       }
     },
     {
@@ -206,6 +392,56 @@
           0,
           0
         ]
+      },
+      "items": {
+        "item-2": {
+          "position": [
+            0.54,
+            1.587,
+            -0.126
+          ],
+          "controlPosition": [
+            0.54,
+            1.476,
+            -0.652
+          ]
+        },
+        "item-3": {
+          "position": [
+            0.22,
+            1.935,
+            -0.18
+          ],
+          "controlPosition": [
+            0.22,
+            1.768,
+            -0.932
+          ]
+        },
+        "item-4": {
+          "position": [
+            -0.22,
+            1.935,
+            -0.18
+          ],
+          "controlPosition": [
+            -0.22,
+            1.768,
+            -0.932
+          ]
+        },
+        "item-5": {
+          "position": [
+            -0.54,
+            1.587,
+            -0.126
+          ],
+          "controlPosition": [
+            -0.54,
+            1.476,
+            -0.652
+          ]
+        }
       }
     }
   ],
@@ -214,8 +450,8 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    61,
+    10
   ],
   "muscles": {
     "primary": [
@@ -231,5 +467,62 @@
   },
   "instructions": "Turn the handles with the wrists and use low, rhythmic hops.",
   "id": "mk-jump-rope",
-  "title": "Jump Rope"
+  "title": "Jump Rope",
+  "connections": [
+    {
+      "from": {
+        "item": "item-0",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-2",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-3",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-4",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-4",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-5",
+        "socket": "center"
+      },
+      "kind": "rope"
+    },
+    {
+      "from": {
+        "item": "item-5",
+        "socket": "center"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      },
+      "kind": "rope"
+    }
+  ]
 }

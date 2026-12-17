@@ -151,14 +151,19 @@ function primitive(name) {
   }
   return data;
 }
+function euler(degrees=[0,0,0]) {
+  const [x,y,z]=degrees.map(a=>a*Math.PI/360),sin=Math.sin,cos=Math.cos;
+  return qmul([0,0,sin(z),cos(z)],qmul([0,sin(y),0,cos(y)],[sin(x),0,0,cos(x)]));
+}
 function extent(clip,joints,kit) {
-  // The camera stays fixed throughout the cycle. Include complete free weights;
-  // remote stations may extend beyond the view so the moving anatomy remains legible.
+  // Keep contact surfaces and moving props in frame. Crop remote anchors so
+  // they cannot shrink the athlete to a speck. Use the full cycle for one camera.
   const points=[];
   for(const f of clip.frames){
     for(const joint of joints)points.push(f.positions[joint.name]);
     for(const item of clip.equipment){
-      const spec=kit[item.kind],world=f.equipment[item.id];if(spec.category!=='free-weight')continue;
+      const spec=kit[item.kind],world=f.equipment[item.id];
+      if(spec.category!=='free-weight')continue;
       const half=mul(spec.dimensions,.5);
       for(const a of [-1,1])for(const b of [-1,1])for(const c of [-1,1])
         points.push(add(world.position,rotate(world.rotation,[a*half[0],b*half[1],c*half[2]])));
@@ -166,6 +171,24 @@ function extent(clip,joints,kit) {
   }
   const lo=[Infinity,Infinity,Infinity],hi=lo.map(()=>-Infinity);
   for(const p of points)for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],p[i]);hi[i]=Math.max(hi[i],p[i]);}
+  const nearLo=lo.map(x=>x-.48),nearHi=hi.map(x=>x+.48);
+  for(const item of clip.equipment){
+    const spec=kit[item.kind];
+    if(spec.category==='free-weight')continue;
+    for(const frame of clip.frames){
+      const world=frame.equipment[item.id];
+      for(const part of spec.visual||[]){
+        const center=add(world.position,rotate(world.rotation,part.position||[0,0,0]));
+        const rotation=qmul(world.rotation,euler(part.rotation));
+        const half=mul(part.dimensions,.5);
+        for(const a of [-1,1])for(const b of [-1,1])for(const c of [-1,1]){
+          const p=add(center,rotate(rotation,[a*half[0],b*half[1],c*half[2]]));
+          if(p.some((x,i)=>x<nearLo[i]||x>nearHi[i]))continue;
+          for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],p[i]);hi[i]=Math.max(hi[i],p[i]);}
+        }
+      }
+    }
+  }
   const center=mul(add(lo,hi),.5);
   const corners=[];
   for(const x of [lo[0],hi[0]])for(const y of [lo[1],hi[1]])for(const z of [lo[2],hi[2]])corners.push(sub([x,y,z],center));
@@ -262,9 +285,7 @@ export class Atlas {
     const parts=spec.visual||[{shape:spec.shape,dimensions:spec.dimensions}];
     for(const part of parts){
       const position=add(pose.position,rotate(pose.rotation,part.position||[0,0,0]));
-      const angles=(part.rotation||[0,0,0]).map(a=>a*Math.PI/360),sin=Math.sin,cos=Math.cos;
-      const rotation=qmul(pose.rotation,qmul([0,0,sin(angles[2]),cos(angles[2])],
-        qmul([0,sin(angles[1]),0,cos(angles[1])],[sin(angles[0]),0,0,cos(angles[0])])));
+      const rotation=qmul(pose.rotation,euler(part.rotation));
       const [x,y,z]=part.dimensions,at=off=>add(position,rotate(rotation,off));
       const place=(name,off,size,col)=>this.object(name,at(off),rotation,size,col);
       if(part.shape==='barbell'||part.shape==='dumbbell'){

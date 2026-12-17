@@ -14,7 +14,19 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          0.373,
+          0.116
+        ],
+        "pivot1": [
+          0,
+          0.373,
+          0.116
+        ]
+      }
     },
     {
       "id": "left-pad",
@@ -77,6 +89,30 @@
     {
       "body": "pelvis",
       "surface": "machine"
+    }
+  ],
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "machine",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "left-pad",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "machine",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "right-pad",
+        "socket": "center"
+      }
     }
   ]
 }

@@ -14,7 +14,14 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          0.373,
+          0.116
+        ]
+      }
     },
     {
       "id": "roller",
@@ -68,6 +75,19 @@
     {
       "body": "pelvis",
       "surface": "machine"
+    }
+  ],
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "machine",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "roller",
+        "socket": "center"
+      }
     }
   ]
 }

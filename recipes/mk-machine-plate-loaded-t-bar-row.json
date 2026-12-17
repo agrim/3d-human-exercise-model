@@ -23,12 +23,29 @@
   "equipment": [
     {
       "id": "item-0",
-      "kind": "row-machine",
+      "kind": "row-frame",
       "position": [
         0,
         0,
-        0
-      ]
+        0.82
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot1": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot2": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -125,7 +142,7 @@
     "count": 1
   },
   "camera": [
-    48,
+    103,
     12
   ],
   "muscles": {
@@ -137,5 +154,40 @@
   },
   "instructions": "Brace the torso. Pull the handles toward the ribs, then reach forward under control.",
   "id": "mk-machine-plate-loaded-t-bar-row",
-  "title": "Machine Plate Loaded T Bar Row"
+  "title": "Machine Plate Loaded T Bar Row",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot2"
+      },
+      "to": {
+        "item": "item-3",
+        "socket": "center"
+      }
+    }
+  ]
 }

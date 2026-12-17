@@ -48,12 +48,24 @@
   "equipment": [
     {
       "id": "slide",
-      "kind": "rolled-towel",
+      "kind": "ankle-slide",
       "position": [
         0,
         0,
-        0.84
-      ]
+        0.796
+      ],
+      "sockets": {
+        "leftHeel": [
+          0.102,
+          0.032,
+          0
+        ],
+        "rightHeel": [
+          -0.102,
+          0.032,
+          0
+        ]
+      }
     }
   ],
   "phases": [
@@ -109,7 +121,7 @@
           "position": [
             0,
             0,
-            0.84
+            0.796
           ]
         }
       }
@@ -120,8 +132,8 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    70,
+    10
   ],
   "muscles": {
     "primary": [
@@ -137,5 +149,31 @@
   },
   "instructions": "Press the heels into the support. Lift the pelvis and draw the heels toward the hips, then extend.",
   "id": "mk-towel-slide-leg-curl",
-  "title": "Towel Slide Leg Curl"
+  "title": "Towel Slide Leg Curl",
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": {
+        "item": "slide",
+        "socket": "leftHeel"
+      },
+      "pole": [
+        0.08,
+        1,
+        0.2
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": {
+        "item": "slide",
+        "socket": "rightHeel"
+      },
+      "pole": [
+        -0.08,
+        1,
+        0.2
+      ]
+    }
+  ]
 }

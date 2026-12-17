@@ -2,190 +2,142 @@
   "eml": "1.1",
   "id": "mk-incline-push-up-depth-jump",
   "title": "Decline Push-Up Depth Jump",
-  "instructions": "Plant the hands on the raised support and keep the body long as the chest lowers and rises.",
+  "instructions": "Set the feet on the step. Lower the chest, drive the hands off the floor and land with soft elbows.",
   "start": {
-    "pose": "upper-inclined-plank",
-    "root": [
-      0,
-      -0.23428,
-      -0.30244
-    ]
+    "pose": "high-plank"
   },
   "equipment": [
     {
-      "id": "platform",
-      "kind": "incline-hand-platforms",
+      "id": "item-0",
+      "kind": "step",
       "position": [
         0,
-        0,
-        0.25
+        0.11,
+        -0.63
       ]
     }
   ],
   "contacts": [
     {
-      "effector": "leftBall",
-      "target": "start",
+      "effector": "leftPalm",
+      "target": {
+        "point": [
+          0.206,
+          0.023,
+          0.72
+        ]
+      },
       "pole": [
-        -0.33,
-        -0.727,
-        0.602
+        0.15,
+        0,
+        -1
       ],
       "rotation": [
-        62.0,
+        -66,
+        -9,
+        -172
+      ]
+    },
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.206,
+          0.023,
+          0.72
+        ]
+      },
+      "pole": [
+        -0.15,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.109,
+          0.22,
+          -0.645
+        ]
+      },
+      "pole": [
+        0.05,
+        -1,
+        0
+      ],
+      "rotation": [
+        63,
         0,
         0
       ]
     },
     {
       "effector": "rightBall",
-      "target": "start",
+      "target": {
+        "point": [
+          -0.109,
+          0.22,
+          -0.645
+        ]
+      },
       "pole": [
-        0.33,
-        -0.727,
-        0.602
+        0.05,
+        -1,
+        0
       ],
       "rotation": [
-        62.0,
+        63,
         0,
         0
-      ]
-    },
-    {
-      "effector": "leftPalm",
-      "target": {
-        "item": "platform",
-        "socket": "leftPalm"
-      },
-      "rotation": [
-        -73.2,
-        -10.28,
-        176.92
-      ],
-      "pole": [
-        0.15,
-        0,
-        -1
-      ]
-    },
-    {
-      "effector": "rightPalm",
-      "target": {
-        "item": "platform",
-        "socket": "rightPalm"
-      },
-      "rotation": [
-        -73.64,
-        10.29,
-        -177.0
-      ],
-      "pole": [
-        -0.15,
-        0,
-        -1
       ]
     }
   ],
   "phases": [
     {
-      "id": "lower-midrange",
-      "seconds": 0.44,
-      "ease": "ease-in",
-      "actions": [
-        {
-          "use": "upper-supported-push-midrange",
-          "amount": 1
-        }
-      ]
-    },
-    {
       "id": "lower",
-      "seconds": 0.44,
+      "seconds": 0.68,
       "actions": [
         {
-          "use": "upper-supported-push",
-          "amount": 1
-        }
-      ],
-      "ease": "ease-out"
-    },
-    {
-      "id": "press-midrange",
-      "seconds": 0.44,
-      "ease": "ease-in",
-      "actions": [
-        {
-          "use": "upper-supported-push-midrange",
+          "use": "lower-pushup-lower",
           "amount": 1
         }
       ]
     },
     {
       "id": "press",
-      "seconds": 0.44,
-      "actions": [],
-      "ease": "ease-out"
+      "seconds": 0.5,
+      "actions": []
     },
     {
       "id": "release",
-      "seconds": 1.1,
+      "seconds": 0.24,
       "actions": [],
-      "detail": {
-        "joints": {
-          "bothForearm": [
-            -23,
-            0,
-            0
-          ]
-        }
-      },
       "contacts": [
-        {
-          "effector": "leftBall",
-          "target": "start",
-          "pole": [
-            -0.33,
-            -0.727,
-            0.602
-          ],
-          "rotation": [
-            62.0,
-            0,
-            0
-          ]
-        },
-        {
-          "effector": "rightBall",
-          "target": "start",
-          "pole": [
-            0.33,
-            -0.727,
-            0.602
-          ],
-          "rotation": [
-            62.0,
-            0,
-            0
-          ]
-        },
         {
           "effector": "leftPalm",
           "target": {
             "point": [
-              0.20398,
-              0.5429852385369177,
-              0.28996
+              0.206,
+              0.124,
+              0.72
             ]
           },
-          "rotation": [
-            -73.2,
-            -10.28,
-            176.92
-          ],
           "pole": [
             0.15,
             0,
             -1
+          ],
+          "rotation": [
+            -66,
+            -9,
+            -172
           ],
           "engage": "reach"
         },
@@ -193,40 +145,130 @@
           "effector": "rightPalm",
           "target": {
             "point": [
-              -0.20402,
-              0.5430069072014477,
-              0.29002
+              -0.206,
+              0.124,
+              0.72
             ]
           },
-          "rotation": [
-            -73.64,
-            10.29,
-            -177.0
-          ],
           "pole": [
             -0.15,
             0,
             -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.22,
+              -0.645
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
+            0,
+            0
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightBall",
+          "target": {
+            "point": [
+              -0.109,
+              0.22,
+              -0.645
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
+            0,
+            0
           ],
           "engage": "reach"
         }
       ]
     },
     {
-      "id": "replant",
-      "seconds": 1.1,
+      "id": "land",
+      "seconds": 0.24,
       "actions": [],
       "contacts": [
         {
-          "effector": "leftBall",
-          "target": "start",
+          "effector": "leftPalm",
+          "target": {
+            "point": [
+              0.206,
+              0.023,
+              0.72
+            ]
+          },
           "pole": [
-            -0.33,
-            -0.727,
-            0.602
+            0.15,
+            0,
+            -1
           ],
           "rotation": [
-            62.0,
+            -66,
+            -9,
+            -172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "rightPalm",
+          "target": {
+            "point": [
+              -0.206,
+              0.023,
+              0.72
+            ]
+          },
+          "pole": [
+            -0.15,
+            0,
+            -1
+          ],
+          "rotation": [
+            -66,
+            9,
+            172
+          ],
+          "engage": "reach"
+        },
+        {
+          "effector": "leftBall",
+          "target": {
+            "point": [
+              0.109,
+              0.22,
+              -0.645
+            ]
+          },
+          "pole": [
+            0.05,
+            -1,
+            0
+          ],
+          "rotation": [
+            63,
             0,
             0
           ],
@@ -234,52 +276,22 @@
         },
         {
           "effector": "rightBall",
-          "target": "start",
+          "target": {
+            "point": [
+              -0.109,
+              0.22,
+              -0.645
+            ]
+          },
           "pole": [
-            0.33,
-            -0.727,
-            0.602
-          ],
-          "rotation": [
-            62.0,
-            0,
+            0.05,
+            -1,
             0
           ],
-          "engage": "reach"
-        },
-        {
-          "effector": "leftPalm",
-          "target": {
-            "item": "platform",
-            "socket": "leftPalm"
-          },
           "rotation": [
-            -73.2,
-            -10.28,
-            176.92
-          ],
-          "pole": [
-            0.15,
+            63,
             0,
-            -1
-          ],
-          "engage": "reach"
-        },
-        {
-          "effector": "rightPalm",
-          "target": {
-            "item": "platform",
-            "socket": "rightPalm"
-          },
-          "rotation": [
-            -73.64,
-            10.29,
-            -177.0
-          ],
-          "pole": [
-            -0.15,
-            0,
-            -1
+            0
           ],
           "engage": "reach"
         }

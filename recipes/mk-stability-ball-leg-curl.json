@@ -52,8 +52,20 @@
       "position": [
         0,
         0.28,
-        0.84
-      ]
+        0.707
+      ],
+      "sockets": {
+        "leftHeel": [
+          0.102,
+          0.298,
+          0
+        ],
+        "rightHeel": [
+          -0.102,
+          0.298,
+          0
+        ]
+      }
     }
   ],
   "phases": [
@@ -109,7 +121,7 @@
           "position": [
             0,
             0.28,
-            0.84
+            0.707
           ]
         }
       }
@@ -120,8 +132,8 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    70,
+    10
   ],
   "muscles": {
     "primary": [
@@ -137,5 +149,31 @@
   },
   "instructions": "Press the heels into the support. Lift the pelvis and draw the heels toward the hips, then extend.",
   "id": "mk-stability-ball-leg-curl",
-  "title": "Stability Ball Leg Curl"
+  "title": "Stability Ball Leg Curl",
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": {
+        "item": "slide",
+        "socket": "leftHeel"
+      },
+      "pole": [
+        0.08,
+        1,
+        0.2
+      ]
+    },
+    {
+      "effector": "rightHeel",
+      "target": {
+        "item": "slide",
+        "socket": "rightHeel"
+      },
+      "pole": [
+        -0.08,
+        1,
+        0.2
+      ]
+    }
+  ]
 }

@@ -21,8 +21,8 @@
     },
     "root": [
       0,
-      -0.31,
-      0
+      -0.495,
+      0.08
     ]
   },
   "equipment": [],
@@ -86,8 +86,8 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    38,
+    16
   ],
   "muscles": {
     "primary": [
@@ -98,5 +98,67 @@
   },
   "instructions": "Bring one foot outside the hand in a long lunge. Settle into the front hip and hold.",
   "id": "mk-spiderman-stretch",
-  "title": "Spiderman Stretch"
+  "title": "Spiderman Stretch",
+  "contacts": [
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [
+          -0.203,
+          0.029,
+          0.66
+        ]
+      },
+      "pole": [
+        -0.19,
+        0,
+        -1
+      ],
+      "rotation": [
+        -66,
+        9,
+        172
+      ]
+    },
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.29,
+          0.003,
+          0.545
+        ]
+      },
+      "pole": [
+        0.39,
+        1,
+        0.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.113,
+          0.003,
+          -0.62
+        ]
+      },
+      "pole": [
+        -0.14,
+        0,
+        1
+      ],
+      "rotation": [
+        62,
+        0,
+        0
+      ]
+    }
+  ]
 }

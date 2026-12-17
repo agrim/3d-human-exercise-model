@@ -19,7 +19,26 @@
         0,
         0,
         0
-      ]
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
+    },
+    {
+      "id": "item-1",
+      "kind": "shoulder-yoke",
+      "follow": {
+        "joint": "chest",
+        "offset": [
+          0,
+          0.128,
+          0
+        ]
+      }
     }
   ],
   "contacts": [
@@ -83,7 +102,20 @@
     "secondary": []
   },
   "camera": [
-    146,
-    8
+    103,
+    12
+  ],
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "machine",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    }
   ]
 }

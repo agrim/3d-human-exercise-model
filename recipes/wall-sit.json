@@ -70,10 +70,7 @@
       "obliques"
     ]
   },
-  "camera": [
-    45,
-    12
-  ],
+  "camera": [69, 11],
   "supports": [
     {
       "body": "chest",

@@ -66,5 +66,5 @@
   ],
   "repeat": {"mode": "loop", "count": 1},
   "muscles": {"primary": ["biceps"], "secondary": ["forearms"]},
-  "camera": [32, 9]
+  "camera": [80, 12]
 }

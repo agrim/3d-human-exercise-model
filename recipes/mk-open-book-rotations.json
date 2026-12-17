@@ -65,8 +65,13 @@
       "id": "item-0",
       "kind": "rolled-towel",
       "position": [
-        -0.65,
+        -0.64,
+        0.052,
+        0
+      ],
+      "rotation": [
         0,
+        90,
         0
       ]
     }
@@ -151,8 +156,8 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    12,
+    31
   ],
   "muscles": {
     "primary": [

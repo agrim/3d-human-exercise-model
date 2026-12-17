@@ -27,8 +27,20 @@
       "position": [
         0,
         0,
-        0
-      ]
+        0.01
+      ],
+      "sockets": {
+        "pivot0": [
+          0,
+          1.33,
+          -0.35
+        ],
+        "pivot1": [
+          0,
+          1.33,
+          -0.35
+        ]
+      }
     },
     {
       "id": "item-1",
@@ -136,5 +148,29 @@
   },
   "instructions": "Press along the line of the handles from the chest and return with the shoulders supported.",
   "id": "mk-hammer-strength-iso-lateral-bench-press",
-  "title": "Iso-Lateral Bench Press (Hammer Strength)"
+  "title": "Iso-Lateral Bench Press (Hammer Strength)",
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "item-1",
+        "socket": "center"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "item-0",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "item-2",
+        "socket": "center"
+      }
+    }
+  ]
 }

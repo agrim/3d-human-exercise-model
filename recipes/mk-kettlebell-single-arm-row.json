@@ -194,10 +194,7 @@
       "obliques"
     ]
   },
-  "camera": [
-    80,
-    9
-  ],
+  "camera": [46, 15],
   "sideFocus": {
     "groups": [
       "lats",
