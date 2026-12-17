@@ -1,4 +1,4 @@
-# V3 exercise human for Simple Trainer
+# 3D Human Exercise Model
 
 **[Try the interactive 3D studio](https://agrim.github.io/3d-human-exercise-model/)** · [MoveKit example](https://agrim.github.io/3d-human-exercise-model/?movekit=326) · [Build the site](website/README.md)
 
@@ -11,6 +11,18 @@ V3 uses an editable MakeHuman-derived athletic body, a Blender armature fitted t
 [Open the model and authoring guide](V3/README.md) · [View the exercise renders](V3/Review/exercises.jpg)
 
 Author custom exercises with EML’s Python `Recipe` builder. Run `python3 V3/preview.py --recipe V3/Examples/squat_and_curl.py` to play the chain on the V3 human. Add `--export my-exercise.json` to produce a portable EML file for Exercise Studio or Simple Trainer. [Chained authoring and setup](V3/README.md#author-a-chained-exercise)
+
+## Embed one movement
+
+[Preview a goblet squat and copy its HTML](https://agrim.github.io/3d-human-exercise-model/embed.html?movekit=106&slug=dumbbell-goblet-squat). Use a MoveKit string ID and its exact slug. The player starts paused, supports camera changes and slow playback, and displays one EML movement without loading the library interface. For offline apps use the [EML browser adapter](https://github.com/agrim/exercise-markup-language/tree/main/integrations/web).
+
+```html
+<iframe title="Dumbbell goblet squat"
+  src="https://agrim.github.io/3d-human-exercise-model/embed.html?movekit=106&amp;slug=dumbbell-goblet-squat"
+  width="100%" height="420" loading="lazy" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+```
+
+Keep [MoveKit attribution](https://github.com/movekit-dev/exercise-database/blob/main/ATTRIBUTION.md) with the identifiers. The [player guide](website/README.md) covers loading, fallback and local checks.
 
 ## Exercise Studio for iOS
 

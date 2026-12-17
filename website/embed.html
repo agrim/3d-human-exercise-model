@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Interactive 3D Human Exercise Model</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="embed.css">
+  <script type="module" src="embed.js"></script>
+</head>
+<body>
+  <header hidden>
+    <a href="./">3D Human Exercise Model</a>
+    <h1>Exercise preview</h1>
+  </header>
+  <main aria-label="Interactive 3D Human Exercise Model">
+    <p id="status" role="status">Loading movement…</p>
+    <div id="player" hidden>
+      <div class="row camera" role="group" aria-label="Camera angle">
+        <button data-view="front">Front</button>
+        <button data-view="side">Side</button>
+        <button data-view="back">Back</button>
+        <button data-view="recipe">Reset</button>
+        <button data-zoom="out" aria-label="Zoom out">−</button>
+        <button data-zoom="in" aria-label="Zoom in">+</button>
+      </div>
+      <canvas role="img" aria-describedby="roles"></canvas>
+      <div id="roles"></div>
+      <div class="row transport">
+        <button id="play">Play</button>
+        <input id="time" type="range" aria-label="Movement time" min="0" step="0.001" value="0">
+        <span id="clock"></span>
+        <select id="rate" aria-label="Playback speed">
+          <option value="0.25">¼×</option>
+          <option value="0.5">½×</option>
+          <option value="1" selected>1×</option>
+        </select>
+      </div>
+      <div class="row detail">
+        <label for="phase">Phase</label>
+        <select id="phase"></select>
+        <span id="credit"></span>
+      </div>
+    </div>
+  </main>
+  <footer hidden>
+    <nav><a id="studio">Open full studio</a> · <a id="recipe">Read the EML recipe</a></nav>
+    <details>
+      <summary>Embed this movement</summary>
+      <textarea readonly aria-label="HTML embed code" rows="8"></textarea>
+      <button id="copy">Copy HTML</button> <span id="copied" role="status"></span>
+    </details>
+    <p>Built with <a href="https://github.com/agrim/exercise-markup-language">Exercise Markup Language (EML)</a>
+      and the <a href="https://github.com/agrim/3d-human-exercise-model">3D Human Exercise Model</a>.
+      This independent illustration uses schematic equipment.</p>
+    <p>Exercise identifiers from <a href="https://movekit.com">MoveKit</a>
+      (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) linked to EML.
+      <a href="ATTRIBUTION.md">Model credits</a></p>
+  </footer>
+</body>
+</html>
