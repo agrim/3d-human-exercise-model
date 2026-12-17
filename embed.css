@@ -1,0 +1,55 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  margin: 0; background: #f6f7f8; color: #18212d;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+body.standalone { width: min(100% - 32px, 630px); margin: 4vh auto }
+main { height: 100vh; height: 100dvh; min-height: 320px; background: #eef1f3 }
+.standalone main {
+  height: clamp(420px, 68vh, 620px);
+  border: 1px solid #d7dce1; border-radius: 18px; overflow: hidden;
+}
+h1 { font-size: clamp(24px, 5vw, 34px); margin: 4px 0 18px; letter-spacing: -.035em }
+header a, nav, summary { font-weight: 650 }
+a, summary { color: #006149; text-underline-offset: .2em }
+nav, details { margin: 18px 0 }
+textarea { display: block; margin: 12px 0; width: 100%; font: 13px/1.5 monospace }
+#status { padding: 1.5rem; text-align: center; margin: 0 }
+#player {
+  display: grid; height: 100%; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0,1fr) auto auto auto;
+  padding: 8px; gap: 4px;
+}
+canvas { width: 100%; height: 100%; min-width: 0; min-height: 0; cursor: grab; touch-action: none }
+canvas:active { cursor: grabbing }
+#roles { text-align: center; font-size: 12px; color: #394554; line-height: 1.25 }
+.row { display: flex; align-items: center; gap: 5px; font-size: 13px }
+.camera { justify-content: center; flex-wrap: wrap }
+button, select {
+  font: inherit; color: inherit; background: #fff; border-radius: 8px; min-height: 34px;
+  border: 1px solid #c6cdd4; padding: 0 9px; font-weight: 550; cursor: pointer;
+}
+button:hover, select:hover { border-color: #4d5967 }
+button[data-zoom] { min-width: 34px; font-size: 17px }
+summary, input { cursor: pointer }
+:focus-visible { outline: 2px solid #007357; outline-offset: 1px }
+#play, #copy { background: #005d47; border-color: #005d47; color: white; min-width: 62px }
+#time { flex: 1; min-width: 24px; margin: 0; height: 32px; accent-color: #005d47 }
+#clock { font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 12px }
+#phase { flex: 1; min-width: 0; width: 0; text-overflow: ellipsis }
+#credit { font-size: 11px; color: #495666 }
+@media (max-width: 380px) {
+  button, select { padding: 0 6px }
+  .camera { gap: 3px; font-size: 12px }
+  button[data-zoom] { min-width: 30px }
+}
+@media (pointer: coarse) {
+  button, select { min-height: 40px }
+}
+
+@media (max-width: 300px) {
+  button, select { padding: 0 4px }
+  #play { min-width: 48px }
+  #credit { font-size: 10px }
+  .row { gap: 3px; font-size: 12px }
+}

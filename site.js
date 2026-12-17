@@ -187,7 +187,12 @@ async function select() {
   for (const match of r.movekit) {
     const a = element('a', 'MoveKit #' + match.id + ' · ' + match.name + ' ↗');
     a.href = 'https://movekit.com/exercises/' + encodeURIComponent(match.slug);
-    const p = element('p',''); p.append(a); $('links').append(p);
+    const embed = element('a', 'Preview player and copy embed HTML ↗');
+    const query = new URLSearchParams({ movekit: match.id, slug: match.slug });
+    embed.href = 'https://agrim.github.io/3d-human-exercise-model/embed.html?' + query;
+    const p = element('p','');
+    p.append(a, document.createElement('br'), embed);
+    $('links').append(p);
   }
   showRoles(r.muscles);
   document.querySelector('article').hidden = false;
