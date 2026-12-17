@@ -2,7 +2,7 @@
 
 **[Try the interactive 3D studio](https://agrim.github.io/3d-human-exercise-model/)** · [MoveKit example](https://agrim.github.io/3d-human-exercise-model/?movekit=326) · [Build the site](website/README.md)
 
-The [WebGL 2 studio](https://agrim.github.io/3d-human-exercise-model/) includes 716 catalog movements and the squat-and-curl authoring example. Each of the 697 MoveKit IDs has a dedicated EML recipe. Compare [the dumbbell squat](https://agrim.github.io/3d-human-exercise-model/?movekit=106) with [the kettlebell version](https://agrim.github.io/3d-human-exercise-model/?movekit=298). See [coverage and review limits](https://github.com/agrim/exercise-markup-language/tree/9e8c38e2f199d608899afa4821215992381d3420/integrations/movekit).
+The [WebGL 2 studio](https://agrim.github.io/3d-human-exercise-model/) includes 716 catalog movements and the squat-and-curl authoring example. Each of the 697 MoveKit IDs has a dedicated Exercise Markup Language (EML) recipe. The review sampled two views per catalog entry across 18 batches. The current release includes corrections to support points, single-leg poses, machine geometry and camera framing. Compare [the dumbbell squat](https://agrim.github.io/3d-human-exercise-model/?movekit=106) with [the kettlebell version](https://agrim.github.io/3d-human-exercise-model/?movekit=298). See [coverage and review limits](https://github.com/agrim/exercise-markup-language/tree/dfd0de544b55c302c59c3d2ba2d7da287d939b9a/integrations/movekit).
 
 Exercise data by [MoveKit](https://movekit.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names and identifiers were linked to independently authored EML movements. Media and commercial instructions are excluded.
 
@@ -43,7 +43,7 @@ Use Xcode on macOS with an iOS 17 or newer simulator or device. Check out the wr
 
 ```sh
 git clone https://github.com/agrim/exercise-markup-language.git ../eml
-git -C ../eml checkout 9e8c38e2f199d608899afa4821215992381d3420
+git -C ../eml checkout dfd0de544b55c302c59c3d2ba2d7da287d939b9a
 git lfs pull --include="Revision/Sources/ExerciseDummy/Resources/*.bin"
 bash Revision/Runtime/bootstrap.sh
 open HumanExerciseModels.xcodeproj
@@ -59,4 +59,4 @@ From the wrapper root, run `python3 V3/preview.py` with the EML virtual environm
 
 - [Revision/Preview](Revision/Preview) contains the iOS catalog, EML editor and playback UI.
 - [Revision/Runtime](Revision/Runtime) embeds the EML compiler for iOS. [ExerciseDummy](Revision/Sources/ExerciseDummy) interprets the compiled frames and renders the anatomy, equipment and muscle colors.
-- The EML repository owns the language, fluent authoring API, catalog and reference joint profile. V3 owns the Blender master, exercise renderer and iOS wrapper. [EML at the tested authoring revision](https://github.com/agrim/exercise-markup-language/tree/9e8c38e2f199d608899afa4821215992381d3420) · [V3 Blender master and build scripts](V3)
+- The EML repository owns the language, fluent authoring API, catalog and reference joint profile. V3 owns the Blender master, exercise renderer and iOS wrapper. [EML at the tested authoring revision](https://github.com/agrim/exercise-markup-language/tree/dfd0de544b55c302c59c3d2ba2d7da287d939b9a) · [V3 Blender master and build scripts](V3)
