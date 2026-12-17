@@ -4,17 +4,12 @@
     "pose": "seated",
     "joints": {
       "bothUpperArm": [
-        -14,
+        -4,
         0,
-        1
+        4
       ],
       "bothForearm": [
         -6,
-        0,
-        0
-      ],
-      "bothHand": [
-        0,
         0,
         0
       ]
@@ -22,7 +17,7 @@
   },
   "equipment": [
     {
-      "id": "item-0",
+      "id": "seat",
       "kind": "training-chair",
       "position": [
         0,
@@ -31,47 +26,114 @@
       ]
     },
     {
-      "id": "item-1",
-      "kind": "secure-rope-anchor",
+      "id": "axle",
+      "kind": "straight-bar",
       "position": [
-        0.48,
         0,
-        0
+        0.533816,
+        -0.202173
       ]
     },
     {
-      "id": "item-2",
-      "kind": "short-grip",
-      "follow": {
-        "joint": "leftHand",
-        "offset": [
-          0.01,
-          -0.072,
-          0.05
+      "id": "left-bearing",
+      "kind": "secure-rope-anchor",
+      "position": [
+        0.356,
+        0.533816,
+        -0.202173
+      ]
+    },
+    {
+      "id": "left-arm",
+      "kind": "wrist-spindle",
+      "position": [
+        0.356,
+        0.517725,
+        -0.012855
+      ],
+      "rotation": [
+        0,
+        -94.85819,
+        90
+      ],
+      "sockets": {
+        "anchor": [
+          -0.19,
+          0,
+          0
         ],
-        "grip": true
+        "handle": [
+          0.19,
+          0,
+          0
+        ]
       }
     },
     {
-      "id": "item-3",
+      "id": "left-handle",
+      "kind": "machine-handle",
+      "position": [
+        0.298999,
+        0.501634,
+        0.176462
+      ],
+      "sockets": {
+        "anchor": [
+          0.057001,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "right-bearing",
       "kind": "secure-rope-anchor",
       "position": [
-        -0.48,
-        0,
-        0
+        -0.356,
+        0.533816,
+        -0.202173
       ]
     },
     {
-      "id": "item-4",
-      "kind": "short-grip",
-      "follow": {
-        "joint": "rightHand",
-        "offset": [
-          -0.01,
-          -0.072,
-          0.05
+      "id": "right-arm",
+      "kind": "wrist-spindle",
+      "position": [
+        -0.356,
+        0.517725,
+        -0.012855
+      ],
+      "rotation": [
+        0,
+        -94.85819,
+        90
+      ],
+      "sockets": {
+        "anchor": [
+          -0.19,
+          0,
+          0
         ],
-        "grip": true
+        "handle": [
+          0.19,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "right-handle",
+      "kind": "machine-handle",
+      "position": [
+        -0.298999,
+        0.501634,
+        0.176462
+      ],
+      "sockets": {
+        "anchor": [
+          -0.057001,
+          0,
+          0
+        ]
       }
     }
   ],
@@ -85,7 +147,72 @@
           "bothClavicle": [
             0,
             0,
-            28
+            25
+          ],
+          "bothUpperArm": [
+            -4,
+            0,
+            -20
+          ]
+        }
+      },
+      "items": {
+        "left-arm": {
+          "position": [
+            0.356,
+            0.549907,
+            -0.012855
+          ],
+          "rotation": [
+            0,
+            -85.14181,
+            90
+          ],
+          "controlPosition": [
+            0.356,
+            0.533816,
+            -0.01149
+          ]
+        },
+        "left-handle": {
+          "position": [
+            0.298999,
+            0.565998,
+            0.176462
+          ],
+          "controlPosition": [
+            0.298999,
+            0.533816,
+            0.179192
+          ]
+        },
+        "right-arm": {
+          "position": [
+            -0.356,
+            0.549907,
+            -0.012855
+          ],
+          "rotation": [
+            0,
+            -85.14181,
+            90
+          ],
+          "controlPosition": [
+            -0.356,
+            0.533816,
+            -0.01149
+          ]
+        },
+        "right-handle": {
+          "position": [
+            -0.298999,
+            0.565998,
+            0.176462
+          ],
+          "controlPosition": [
+            -0.298999,
+            0.533816,
+            0.179192
           ]
         }
       }
@@ -93,7 +220,57 @@
     {
       "id": "return",
       "seconds": 1.25,
-      "actions": []
+      "actions": [],
+      "items": {
+        "left-arm": {
+          "controlPosition": [
+            0.356,
+            0.533816,
+            -0.01149
+          ],
+          "position": [
+            0.356,
+            0.517725,
+            -0.012855
+          ]
+        },
+        "left-handle": {
+          "controlPosition": [
+            0.298999,
+            0.533816,
+            0.179192
+          ],
+          "position": [
+            0.298999,
+            0.501634,
+            0.176462
+          ]
+        },
+        "right-arm": {
+          "controlPosition": [
+            -0.356,
+            0.533816,
+            -0.01149
+          ],
+          "position": [
+            -0.356,
+            0.517725,
+            -0.012855
+          ]
+        },
+        "right-handle": {
+          "controlPosition": [
+            -0.298999,
+            0.533816,
+            0.179192
+          ],
+          "position": [
+            -0.298999,
+            0.501634,
+            0.176462
+          ]
+        }
+      }
     }
   ],
   "repeat": {
@@ -101,40 +278,43 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    51,
+    9
   ],
   "muscles": {
     "primary": [
-      "trapezius"
+      "upperTrapezius"
     ],
-    "secondary": []
+    "secondary": [
+      "trapezius",
+      "forearms"
+    ]
   },
-  "connections": [
+  "instructions": "Sit upright with your feet flat and one lever handle in each hand. Keep your elbows straight. Raise both shoulders together, then lower the handles under control.",
+  "id": "studio-lever-seated-shrug",
+  "title": "Lever Seated Shrug",
+  "contacts": [
     {
-      "from": {
-        "item": "item-2",
-        "socket": "center"
-      },
-      "to": {
-        "item": "item-1",
-        "socket": "center"
-      },
-      "kind": "cable"
+      "effector": "leftHeel",
+      "target": "start"
     },
     {
-      "from": {
-        "item": "item-4",
-        "socket": "center"
-      },
-      "to": {
-        "item": "item-3",
-        "socket": "center"
-      },
-      "kind": "cable"
+      "effector": "rightHeel",
+      "target": "start"
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "left-handle",
+        "socket": "handle"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "right-handle",
+        "socket": "handle"
+      }
     }
-  ],
-  "instructions": "Keep the elbows extended. Raise the shoulders straight toward the ears, pause and lower.",
-  "id": "studio-lever-seated-shrug",
-  "title": "Lever Seated Shrug"
+  ]
 }

@@ -2,7 +2,7 @@
   "eml": "1.1",
   "id": "mk-kettlebell-sumo-deadlift",
   "title": "Kettlebell Sumo Deadlift",
-  "instructions": "Keep the knees soft. Push the hips back and tip the trunk forward, then extend the hips to stand.",
+  "instructions": "Stand wide with toes turned out and both hands on one kettlebell between the feet. Extend the knees and hips to stand, then lower the bell between the knees.",
   "start": {
     "pose": "lower-floor-pull",
     "root": [
@@ -51,19 +51,19 @@
       "effector": "leftBall",
       "target": {
         "point": [
-          0.275,
+          0.435,
           0,
           0.175
         ]
       },
       "pole": [
-        0.4,
+        0.85,
         0,
-        0.92
+        0.9
       ],
       "rotation": [
         0,
-        16,
+        30,
         0
       ]
     },
@@ -71,19 +71,19 @@
       "effector": "rightBall",
       "target": {
         "point": [
-          -0.275,
+          -0.435,
           0,
           0.175
         ]
       },
       "pole": [
-        -0.4,
+        -0.85,
         0,
-        0.92
+        0.9
       ],
       "rotation": [
         0,
-        -16,
+        -30,
         0
       ]
     },
@@ -135,7 +135,7 @@
       "detail": {
         "root": [
           0,
-          -0.2052,
+          -0.2237,
           -0.12
         ]
       },
@@ -143,12 +143,12 @@
         "load": {
           "position": [
             0,
-            0.43774,
+            0.41924,
             0.148
           ],
           "controlPosition": [
             0,
-            0.30774,
+            0.29849,
             0.1465
           ]
         }
@@ -166,7 +166,7 @@
       "detail": {
         "root": [
           0,
-          -0.02,
+          -0.057,
           -0.006
         ]
       },
@@ -174,12 +174,12 @@
         "load": {
           "position": [
             0,
-            0.71493,
+            0.67793,
             0.17
           ],
           "controlPosition": [
             0,
-            0.591,
+            0.56325,
             0.159
           ]
         }
@@ -197,7 +197,7 @@
       "detail": {
         "root": [
           0,
-          -0.2052,
+          -0.2237,
           -0.12
         ]
       },
@@ -205,12 +205,12 @@
         "load": {
           "position": [
             0,
-            0.43774,
+            0.41924,
             0.148
           ],
           "controlPosition": [
             0,
-            0.591,
+            0.56325,
             0.159
           ]
         }
@@ -229,7 +229,7 @@
           ],
           "controlPosition": [
             0,
-            0.30774,
+            0.29849,
             0.1465
           ]
         }
@@ -253,8 +253,8 @@
     ]
   },
   "camera": [
-    139,
-    13
+    26,
+    9
   ],
   "constraints": [
     {

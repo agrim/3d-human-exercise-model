@@ -2,125 +2,214 @@
   "eml": "1.1",
   "id": "mk-machine-dips",
   "title": "Machine Dips",
-  "instructions": "Hold the rails at your sides, lower by bending the elbows and press to the top.",
+  "instructions": "Sit against the back pad with both feet planted and grasp the handles by your sides. Press them down, then guide them back up while keeping the hips seated.",
   "start": {
-    "pose": "upper-assisted-dip-support-grip-both",
+    "pose": "seated",
     "joints": {
-      "leftUpperArm": [
-        5.81,
-        0.9,
-        3.23
+      "bothUpperArm": [
+        36,
+        0,
+        16
       ],
-      "leftForearm": [
-        -4.39,
-        -0.7,
-        0.01
-      ],
-      "leftHand": [
-        -89.93,
-        -67.43,
-        104.17
-      ],
-      "rightUpperArm": [
-        5.68,
-        -0.87,
-        -3.29
-      ],
-      "rightForearm": [
-        -4.27,
-        0.67,
-        -0.03
-      ],
-      "rightHand": [
-        -92.31,
-        67.38,
-        -106.2
+      "bothForearm": [
+        -97,
+        0,
+        91
       ]
     }
   },
   "equipment": [
     {
-      "id": "station",
-      "kind": "assisted-dip-machine",
+      "id": "seat",
+      "kind": "training-chair",
       "position": [
         0,
         0,
-        0.02
+        0.041
+      ]
+    },
+    {
+      "id": "frame",
+      "kind": "press-frame",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "sockets": {
+        "pivot0": [
+          0.475,
+          0.58356,
+          -0.35
+        ],
+        "pivot1": [
+          -0.475,
+          0.58356,
+          -0.35
+        ]
+      }
+    },
+    {
+      "id": "left-handle",
+      "kind": "machine-handle",
+      "position": [
+        0.28,
+        0.736,
+        0.15
+      ],
+      "rotation": [
+        0,
+        -52,
+        90
       ],
       "sockets": {
         "anchor": [
+          -0.06,
           0,
-          1.13,
-          0
-        ],
-        "leftGrip": [
-          0.25,
-          1.11113,
-          0
-        ],
-        "rightGrip": [
-          -0.25,
-          1.11113,
           0
         ]
       }
     },
     {
-      "id": "platform",
-      "kind": "assistance-knee-pad",
+      "id": "right-handle",
+      "kind": "machine-handle",
       "position": [
+        -0.28,
+        0.736,
+        0.15
+      ],
+      "rotation": [
         0,
-        0.7276,
-        0.02
-      ]
+        52,
+        -90
+      ],
+      "sockets": {
+        "anchor": [
+          0.06,
+          0,
+          0
+        ]
+      }
     }
   ],
   "contacts": [
     {
       "effector": "leftGrip",
       "target": {
-        "item": "station",
-        "socket": "leftGrip"
-      }
+        "item": "left-handle",
+        "socket": "center"
+      },
+      "rotation": [
+        -72,
+        -52,
+        90
+      ],
+      "pole": [
+        0.21,
+        -0.3,
+        -1
+      ]
     },
     {
       "effector": "rightGrip",
       "target": {
-        "item": "station",
-        "socket": "rightGrip"
-      }
+        "item": "right-handle",
+        "socket": "center"
+      },
+      "rotation": [
+        -72,
+        52,
+        -90
+      ],
+      "pole": [
+        -0.21,
+        -0.3,
+        -1
+      ]
     }
   ],
   "supports": [
     {
-      "body": "bothShin",
-      "surface": "platform"
+      "body": "pelvis",
+      "surface": "seat"
     }
   ],
   "phases": [
     {
-      "id": "lower",
-      "seconds": 1.6,
-      "actions": [
-        {
-          "use": "upper-dip",
-          "amount": 1
-        }
-      ],
-      "items": {
-        "platform": {
-          "position": [
+      "id": "press",
+      "seconds": 1.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            7,
             0,
-            0.4876,
-            0.02
+            14
+          ],
+          "bothForearm": [
+            -14,
+            -88,
+            16
+          ]
+        }
+      },
+      "items": {
+        "left-handle": {
+          "position": [
+            0.28,
+            0.505,
+            0.15
+          ],
+          "controlPosition": [
+            0.28,
+            0.6205,
+            0.179
+          ]
+        },
+        "right-handle": {
+          "position": [
+            -0.28,
+            0.505,
+            0.15
+          ],
+          "controlPosition": [
+            -0.28,
+            0.6205,
+            0.179
           ]
         }
       }
     },
     {
-      "id": "press",
-      "seconds": 1.6,
-      "actions": []
+      "id": "return",
+      "seconds": 1.65,
+      "actions": [],
+      "items": {
+        "left-handle": {
+          "position": [
+            0.28,
+            0.736,
+            0.15
+          ],
+          "controlPosition": [
+            0.28,
+            0.6205,
+            0.179
+          ]
+        },
+        "right-handle": {
+          "position": [
+            -0.28,
+            0.736,
+            0.15
+          ],
+          "controlPosition": [
+            -0.28,
+            0.6205,
+            0.179
+          ]
+        }
+      }
     }
   ],
   "repeat": {
@@ -129,48 +218,70 @@
   },
   "muscles": {
     "primary": [
-      "triceps",
       "pectorals",
-      "upperPectorals"
+      "triceps"
     ],
     "secondary": [
       "anteriorDeltoids"
     ]
   },
   "camera": [
-    32,
-    9
+    50,
+    10
   ],
   "constraints": [
     {
       "kind": "support",
-      "landmark": "leftShin",
+      "landmark": "pelvis",
       "offset": [
-        0.0026,
-        -0.031,
-        0.0364
+        0,
+        -0.09,
+        0
       ],
       "surface": {
-        "item": "platform",
+        "item": "seat",
         "part": 0
       },
-      "min": -0.004,
+      "min": -0.005,
+      "max": 0.005
+    },
+    {
+      "kind": "support",
+      "landmark": "leftHeel",
+      "surface": "floor",
+      "min": -0.005,
       "max": 0.006
     },
     {
       "kind": "support",
-      "landmark": "rightShin",
-      "offset": [
-        -0.0026,
-        -0.031,
-        0.0364
-      ],
-      "surface": {
-        "item": "platform",
-        "part": 0
-      },
-      "min": -0.004,
+      "landmark": "rightHeel",
+      "surface": "floor",
+      "min": -0.005,
       "max": 0.006
+    }
+  ],
+  "connections": [
+    {
+      "kind": "link",
+      "from": {
+        "item": "frame",
+        "socket": "pivot0"
+      },
+      "to": {
+        "item": "left-handle",
+        "socket": "anchor"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "frame",
+        "socket": "pivot1"
+      },
+      "to": {
+        "item": "right-handle",
+        "socket": "anchor"
+      }
     }
   ]
 }

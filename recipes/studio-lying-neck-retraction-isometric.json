@@ -4,12 +4,12 @@
     "pose": "supine",
     "joints": {
       "bothUpperArm": [
-        -26,
+        12,
         0,
-        9
+        1
       ],
       "bothForearm": [
-        -54,
+        0,
         0,
         0
       ],
@@ -43,16 +43,46 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    72,
+    20
   ],
   "muscles": {
-    "primary": [
-      "upperTrapezius"
-    ],
+    "primary": [],
     "secondary": []
   },
-  "instructions": "Rest face up. Tuck the chin slightly and hold without lifting the shoulders.",
+  "instructions": "The head stays supported and the shoulders rest on the floor. The chin stays gently tucked for the full hold. Deep neck muscles are not shown on this model.",
   "id": "studio-lying-neck-retraction-isometric",
-  "title": "Lying Neck Retraction Isometric"
+  "title": "Lying Neck Retraction Isometric",
+  "contacts": [
+    {
+      "effector": "leftBall",
+      "target": {
+        "point": [
+          0.143,
+          0.003,
+          0.54
+        ]
+      },
+      "pole": [
+        0.1,
+        1,
+        0.25
+      ]
+    },
+    {
+      "effector": "rightBall",
+      "target": {
+        "point": [
+          -0.143,
+          0.003,
+          0.54
+        ]
+      },
+      "pole": [
+        -0.1,
+        1,
+        0.25
+      ]
+    }
+  ]
 }

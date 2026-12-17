@@ -4,82 +4,120 @@
     "pose": "lower-ready",
     "joints": {
       "pelvis": [
-        -68,
+        -55,
         0,
         0
       ],
       "bothFoot": [
-        68,
+        49,
         0,
         0
       ],
       "bothUpperArm": [
-        -81,
-        0,
-        4
+        -86,
+        12,
+        0
       ],
       "bothForearm": [
-        -8,
+        -3,
         0,
         0
       ],
-      "bothHand": [
+      "bothClavicle": [
         0,
-        0,
+        -12,
         0
       ]
     },
     "root": [
       0,
-      -0.4841940527396954,
-      -0.7519461060536646
+      -0.3495178,
+      -0.6444879
     ]
   },
   "equipment": [
     {
-      "id": "item-0",
-      "kind": "secure-rope-anchor",
+      "id": "frame",
+      "kind": "rack",
       "position": [
         0,
-        2.26,
-        1.12
-      ]
+        0,
+        -0.06
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.29,
+          2.03,
+          -0.35
+        ],
+        "rightGrip": [
+          -0.29,
+          2.03,
+          -0.35
+        ]
+      }
     },
     {
-      "id": "item-1",
-      "kind": "short-grip",
-      "follow": {
-        "joint": "leftHand",
-        "offset": [
-          0.01,
-          -0.072,
-          0.05
-        ],
-        "grip": true
-      },
+      "id": "left-handle",
+      "kind": "single-handle",
+      "position": [
+        0.269267,
+        1.360691,
+        -0.773944
+      ],
       "rotation": [
         0,
-        90,
-        0
-      ]
+        60,
+        90
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.064,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.064,
+          0,
+          0
+        ],
+        "anchor": [
+          0,
+          0,
+          0.125
+        ]
+      }
     },
     {
-      "id": "item-2",
-      "kind": "short-grip",
-      "follow": {
-        "joint": "rightHand",
-        "offset": [
-          -0.01,
-          -0.072,
-          0.05
-        ],
-        "grip": true
-      },
+      "id": "right-handle",
+      "kind": "single-handle",
+      "position": [
+        -0.269267,
+        1.360691,
+        -0.773944
+      ],
       "rotation": [
         0,
-        90,
-        0
-      ]
+        60,
+        90
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.064,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.064,
+          0,
+          0
+        ],
+        "anchor": [
+          0,
+          0,
+          0.125
+        ]
+      }
     }
   ],
   "phases": [
@@ -90,41 +128,26 @@
       "detail": {
         "joints": {
           "pelvis": [
-            -63,
+            -51.82572,
             0,
             0
           ],
           "bothFoot": [
-            63,
+            45.82572,
             0,
             0
           ],
           "bothUpperArm": [
-            -80,
-            0,
-            4
-          ],
-          "bothForearm": [
-            -8,
-            0,
-            0
-          ],
-          "bothHand": [
-            0,
-            0,
+            -89.11999,
+            -12.25852,
             0
           ],
           "bothClavicle": [
             0,
-            -18,
+            15,
             0
           ]
-        },
-        "root": [
-          0,
-          -0.41981370471122753,
-          -0.7226062911167664
-        ]
+        }
       }
     },
     {
@@ -138,50 +161,115 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    77,
+    8
   ],
   "muscles": {
     "primary": [
-      "trapezius"
+      "trapezius",
+      "rhomboids"
     ],
-    "secondary": []
+    "secondary": [
+      "posteriorDeltoids"
+    ]
   },
   "contacts": [
     {
-      "effector": "leftBall",
+      "effector": "leftHeel",
       "target": "start"
     },
     {
-      "effector": "rightBall",
+      "effector": "rightHeel",
       "target": "start"
+    },
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "left-handle",
+        "socket": "handle"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "right-handle",
+        "socket": "handle"
+      }
     }
   ],
   "connections": [
     {
+      "kind": "link",
       "from": {
-        "item": "item-1",
-        "socket": "center"
+        "item": "left-handle",
+        "socket": "leftGrip"
       },
       "to": {
-        "item": "item-0",
-        "socket": "center"
-      },
-      "kind": "rope"
+        "item": "left-handle",
+        "socket": "anchor"
+      }
     },
     {
+      "kind": "link",
       "from": {
-        "item": "item-2",
-        "socket": "center"
+        "item": "left-handle",
+        "socket": "rightGrip"
       },
       "to": {
-        "item": "item-0",
-        "socket": "center"
+        "item": "left-handle",
+        "socket": "anchor"
+      }
+    },
+    {
+      "kind": "rope",
+      "from": {
+        "item": "left-handle",
+        "socket": "anchor"
       },
-      "kind": "rope"
+      "to": {
+        "item": "frame",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "right-handle",
+        "socket": "leftGrip"
+      },
+      "to": {
+        "item": "right-handle",
+        "socket": "anchor"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "right-handle",
+        "socket": "rightGrip"
+      },
+      "to": {
+        "item": "right-handle",
+        "socket": "anchor"
+      }
+    },
+    {
+      "kind": "rope",
+      "from": {
+        "item": "right-handle",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "frame",
+        "socket": "rightGrip"
+      }
     }
   ],
-  "instructions": "With straight arms, draw the shoulder blades together, then release.",
+  "instructions": "Hold both strap handles with long arms. Keep both feet planted and your body straight. Draw your shoulder blades together to lift your chest, then release without bending your elbows.",
   "id": "studio-suspended-inverted-shrug",
-  "title": "Suspended Inverted Shrug"
+  "title": "Suspended Inverted Shrug",
+  "rootAnchor": {
+    "joint": "leftFoot",
+    "target": "start"
+  }
 }

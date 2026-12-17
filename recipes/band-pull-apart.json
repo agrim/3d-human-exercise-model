@@ -4,16 +4,33 @@
   "title": "Band Pull-Apart",
   "instructions": "Start with the band stretched between the hands at shoulder height. Move both arms apart, then bring them forward.",
   "start": {
-    "pose": "lower-arms-front", "root": [0, -0.025, 0],
+    "pose": "lower-arms-front",
+    "root": [
+      0,
+      -0.025,
+      0
+    ],
     "stance": {
       "width": 0.32,
       "toeOut": 5
+    },
+    "joints": {
+      "bothUpperArm": [
+        -76,
+        2,
+        5
+      ],
+      "bothForearm": [
+        -9,
+        0,
+        0
+      ]
     }
   },
   "equipment": [
     {
       "id": "left-end",
-      "kind": "resistance-band",
+      "kind": "short-grip",
       "follow": {
         "joint": "leftHand",
         "offset": [
@@ -26,7 +43,7 @@
     },
     {
       "id": "right-end",
-      "kind": "resistance-band",
+      "kind": "short-grip",
       "follow": {
         "joint": "rightHand",
         "offset": [
@@ -67,7 +84,16 @@
           "use": "lower-horizontal-open",
           "amount": 1
         }
-      ]
+      ],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [
+            -76,
+            56,
+            2
+          ]
+        }
+      }
     },
     {
       "id": "return",
@@ -89,8 +115,8 @@
     "secondary": []
   },
   "camera": [
-    139,
-    13
+    20,
+    11
   ],
   "connections": [
     {

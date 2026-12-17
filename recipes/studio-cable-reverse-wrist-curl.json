@@ -1,59 +1,155 @@
 {
   "eml": "1.1",
+  "id": "studio-cable-reverse-wrist-curl",
+  "title": "Cable Reverse Wrist Curl",
+  "instructions": "Take the straight bar from the low pulley with both palms down. Rest the forearms on the thighs with the hands past the knees. Lift the knuckles by extending the wrists, then lower the bar without moving the elbows.",
   "start": {
     "pose": "seated",
+    "root": [
+      0.0,
+      -0.340765,
+      0.007652
+    ],
     "joints": {
+      "pelvis": [
+        33,
+        0,
+        0
+      ],
+      "spine": [
+        12,
+        0,
+        0
+      ],
+      "chest": [
+        10,
+        0,
+        0
+      ],
+      "neck": [
+        -15,
+        0,
+        0
+      ],
+      "head": [
+        -9,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -108.131,
+        6.726,
+        1.467
+      ],
       "bothUpperArm": [
-        0,
-        0,
-        5
+        -29.924,
+        -13.376,
+        -13.84
       ],
       "bothForearm": [
-        -84,
-        0,
-        0
+        -79.097,
+        -17.881,
+        165.024
       ],
       "bothHand": [
-        -20,
-        0,
-        0
+        -16.764,
+        -30.531,
+        19.277
       ]
     }
   },
   "equipment": [
     {
-      "id": "item-0",
+      "id": "chair",
       "kind": "training-chair",
       "position": [
         0,
         0,
-        0.041
+        0.0055
       ]
     },
     {
       "id": "load",
       "kind": "straight-bar",
       "position": [
-        0.0,
-        0.87811,
-        0.31205
-      ]
+        0,
+        0.434998,
+        0.527372
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.129997,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.129997,
+          0,
+          0
+        ]
+      }
     },
     {
-      "id": "item-2",
+      "id": "pulley",
       "kind": "cable-machine",
       "position": [
-        0.29,
         0,
-        0.92
+        0,
+        0.78
       ],
       "sockets": {
         "anchor": [
           0,
           0.085,
-          0
+          -0.115
         ]
       }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "load",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "load",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "orientation",
+      "joint": "bothHand",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "maxAngle": 40
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "load",
+        "socket": "center"
+      },
+      "to": {
+        "item": "pulley",
+        "socket": "anchor"
+      },
+      "kind": "cable"
     }
   ],
   "phases": [
@@ -63,34 +159,24 @@
       "actions": [],
       "detail": {
         "joints": {
-          "bothUpperArm": [
-            0,
-            0,
-            5
-          ],
-          "bothForearm": [
-            -84,
-            0,
-            0
-          ],
           "bothHand": [
-            27,
-            0,
-            0
+            45.236,
+            -30.531,
+            19.277
           ]
         }
       },
       "items": {
         "load": {
           "position": [
-            0.0,
-            0.81513,
-            0.3419
+            0,
+            0.510051,
+            0.577573
           ],
           "controlPosition": [
-            0.0,
-            0.8528,
-            0.34013
+            0,
+            0.458603,
+            0.573286
           ]
         }
       }
@@ -102,14 +188,14 @@
       "items": {
         "load": {
           "position": [
-            0.0,
-            0.87811,
-            0.31205
+            0,
+            0.434998,
+            0.527372
           ],
           "controlPosition": [
-            0.0,
-            0.8528,
-            0.34013
+            0,
+            0.458603,
+            0.573286
           ]
         }
       }
@@ -119,27 +205,14 @@
     "mode": "loop",
     "count": 1
   },
-  "camera": [117, 13],
+  "camera": [
+    74,
+    15
+  ],
   "muscles": {
     "primary": [
       "forearms"
     ],
     "secondary": []
-  },
-  "connections": [
-    {
-      "from": {
-        "item": "load",
-        "socket": "center"
-      },
-      "to": {
-        "item": "item-2",
-        "socket": "anchor"
-      },
-      "kind": "cable"
-    }
-  ],
-  "instructions": "Support the forearms on the thighs and move the handle at the wrists. Keep the elbows still.",
-  "id": "studio-cable-reverse-wrist-curl",
-  "title": "Cable Reverse Wrist Curl"
+  }
 }

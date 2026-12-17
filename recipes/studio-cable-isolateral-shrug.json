@@ -2,19 +2,24 @@
   "eml": "1.1",
   "start": {
     "pose": "lower-ready",
+    "root": [
+      0,
+      -0.0082935,
+      0
+    ],
     "joints": {
-      "bothUpperArm": [
-        -14,
+      "leftUpperArm": [
+        -4,
         0,
-        1
+        4
       ],
-      "bothForearm": [
-        -6,
+      "rightUpperArm": [
+        0,
         0,
         0
       ],
-      "bothHand": [
-        0,
+      "bothForearm": [
+        -6,
         0,
         0
       ]
@@ -22,24 +27,24 @@
   },
   "equipment": [
     {
-      "id": "item-0",
+      "id": "tower",
       "kind": "cable-machine",
       "position": [
-        0.48,
+        0.515,
         0,
-        0.68
+        0.4
       ],
       "sockets": {
-        "center": [
+        "anchor": [
           0,
-          1.36,
-          0
+          0.125,
+          -0.115
         ]
       }
     },
     {
-      "id": "item-1",
-      "kind": "short-grip",
+      "id": "handle",
+      "kind": "cable-handle",
       "follow": {
         "joint": "leftHand",
         "offset": [
@@ -48,6 +53,23 @@
           0.05
         ],
         "grip": true
+      },
+      "sockets": {
+        "leftGrip": [
+          0.064,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.064,
+          0,
+          0
+        ],
+        "anchor": [
+          0.018,
+          -0.112,
+          0.006
+        ]
       }
     }
   ],
@@ -61,7 +83,12 @@
           "leftClavicle": [
             0,
             0,
-            28
+            25
+          ],
+          "leftUpperArm": [
+            -4,
+            0,
+            -20
           ]
         }
       }
@@ -77,29 +104,86 @@
     "count": 1
   },
   "camera": [
-    117,
-    13
+    -17,
+    8
   ],
   "muscles": {
     "primary": [
-      "trapezius"
+      "upperTrapezius"
     ],
-    "secondary": []
+    "secondary": [
+      "trapezius",
+      "forearms"
+    ]
   },
   "connections": [
     {
+      "kind": "link",
       "from": {
-        "item": "item-1",
-        "socket": "center"
+        "item": "handle",
+        "socket": "leftGrip"
       },
       "to": {
-        "item": "item-0",
-        "socket": "center"
+        "item": "handle",
+        "socket": "anchor"
+      }
+    },
+    {
+      "kind": "link",
+      "from": {
+        "item": "handle",
+        "socket": "rightGrip"
       },
-      "kind": "cable"
+      "to": {
+        "item": "handle",
+        "socket": "anchor"
+      }
+    },
+    {
+      "kind": "cable",
+      "from": {
+        "item": "handle",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "tower",
+        "socket": "anchor"
+      }
     }
   ],
-  "instructions": "Keep the elbows extended. Raise the shoulders straight toward the ears, pause and lower.",
+  "instructions": "Stand beside the low pulley and hold the handle in your left hand. Keep your arm long and your torso still. Lift only your left shoulder, then lower it slowly. Repeat on the other side.",
   "id": "studio-cable-isolateral-shrug",
-  "title": "Cable Isolateral Shrug"
+  "title": "Cable Isolateral Shrug",
+  "sideFocus": {
+    "groups": [
+      "upperTrapezius",
+      "trapezius",
+      "forearms"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "effector": "leftHeel",
+      "target": "start"
+    },
+    {
+      "effector": "leftBall",
+      "target": "start"
+    },
+    {
+      "effector": "rightHeel",
+      "target": "start"
+    },
+    {
+      "effector": "rightBall",
+      "target": "start"
+    }
+  ]
 }

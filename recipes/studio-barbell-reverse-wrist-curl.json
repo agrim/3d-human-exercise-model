@@ -1,118 +1,126 @@
 {
   "eml": "1.1",
+  "id": "studio-barbell-reverse-wrist-curl",
+  "title": "Barbell Reverse Wrist Curl",
+  "instructions": "Hold the barbell with both palms down. Rest the forearms on the thighs with the hands past the knees. Lift the knuckles by extending the wrists, then lower the bar without moving the elbows.",
   "start": {
     "pose": "seated",
+    "root": [
+      0.0,
+      -0.340765,
+      0.007652
+    ],
     "joints": {
+      "pelvis": [
+        33,
+        0,
+        0
+      ],
+      "spine": [
+        12,
+        0,
+        0
+      ],
+      "chest": [
+        10,
+        0,
+        0
+      ],
+      "neck": [
+        -15,
+        0,
+        0
+      ],
+      "head": [
+        -9,
+        0,
+        0
+      ],
+      "bothThigh": [
+        -108.131,
+        6.726,
+        1.467
+      ],
       "bothUpperArm": [
-        0,
-        0,
-        5
+        -29.924,
+        -13.376,
+        -13.84
       ],
       "bothForearm": [
-        -84,
-        0,
-        0
+        -79.097,
+        -17.881,
+        165.024
       ],
       "bothHand": [
-        -20,
-        0,
-        0
-      ],
-      "bothIndex3": [
-        -29.48,
-        -5.7,
-        2.79
-      ],
-      "bothThumbBase": [
-        -5.13,
-        -11.65,
-        -16.22
-      ],
-      "bothThumb1": [
-        -8.47,
-        -16.03,
-        -27.72
-      ],
-      "bothThumb2": [
-        -5.8,
-        -20.86,
-        -25.33
-      ],
-      "bothIndex1": [
-        -48.59,
-        -6.98,
-        5.0
-      ],
-      "bothIndex2": [
-        -63.41,
-        -10.86,
-        10.13
-      ],
-      "bothMiddle1": [
-        -48.8,
-        -4.86,
-        3.49
-      ],
-      "bothMiddle2": [
-        -63.89,
-        -4.75,
-        4.47
-      ],
-      "bothMiddle3": [
-        -29.9,
-        -2.46,
-        1.21
-      ],
-      "bothRing1": [
-        -48.97,
-        -1.92,
-        1.38
-      ],
-      "bothRing2": [
-        -63.99,
-        -1.39,
-        1.31
-      ],
-      "bothRing3": [
-        -29.92,
-        -2.26,
-        1.12
-      ],
-      "bothLittle1": [
-        -48.88,
-        3.88,
-        -2.79
-      ],
-      "bothLittle2": [
-        -63.89,
-        4.76,
-        -4.48
-      ],
-      "bothLittle3": [
-        -29.81,
-        3.45,
-        -1.7
+        -16.764,
+        -30.531,
+        19.277
       ]
     }
   },
   "equipment": [
     {
-      "id": "item-0",
+      "id": "chair",
       "kind": "training-chair",
       "position": [
         0,
         0,
-        0.041
+        0.0055
       ]
     },
     {
       "id": "load",
       "kind": "barbell",
       "position": [
-        0.0,
-        0.87811,
-        0.31205
-      ]
+        0,
+        0.434998,
+        0.527372
+      ],
+      "sockets": {
+        "leftGrip": [
+          0.129997,
+          0,
+          0
+        ],
+        "rightGrip": [
+          -0.129997,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "load",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "load",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "kind": "orientation",
+      "joint": "bothHand",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "maxAngle": 40
     }
   ],
   "phases": [
@@ -122,34 +130,24 @@
       "actions": [],
       "detail": {
         "joints": {
-          "bothUpperArm": [
-            0,
-            0,
-            5
-          ],
-          "bothForearm": [
-            -84,
-            0,
-            0
-          ],
           "bothHand": [
-            27,
-            0,
-            0
+            45.236,
+            -30.531,
+            19.277
           ]
         }
       },
       "items": {
         "load": {
           "position": [
-            0.0,
-            0.81513,
-            0.3419
+            0,
+            0.510051,
+            0.577573
           ],
           "controlPosition": [
-            0.0,
-            0.8528,
-            0.34013
+            0,
+            0.458603,
+            0.573286
           ]
         }
       }
@@ -161,14 +159,14 @@
       "items": {
         "load": {
           "position": [
-            0.0,
-            0.87811,
-            0.31205
+            0,
+            0.434998,
+            0.527372
           ],
           "controlPosition": [
-            0.0,
-            0.8528,
-            0.34013
+            0,
+            0.458603,
+            0.573286
           ]
         }
       }
@@ -179,16 +177,13 @@
     "count": 1
   },
   "camera": [
-    48,
-    12
+    67,
+    16
   ],
   "muscles": {
     "primary": [
       "forearms"
     ],
     "secondary": []
-  },
-  "instructions": "Rest the forearms over the thighs. Move the load through the wrists while keeping the elbows still.",
-  "id": "studio-barbell-reverse-wrist-curl",
-  "title": "Barbell Reverse Wrist Curl"
+  }
 }
