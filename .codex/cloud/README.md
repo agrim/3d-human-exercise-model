@@ -1,6 +1,6 @@
 # Codex Cloud setup
 
-Select both `agrim/3d-human-exercise-model` and `agrim/exercise-markup-language` when creating the environment. This wrapper embeds EML from a separate source checkout; it is not a package-manager dependency or a submodule. V3 fluent authoring uses EML 1.1 with the Python Recipe builder. Select EML `main` at tested revision `2e3a9fb276da5f2b5c1c088365059aee83bee2c0` or a compatible revision. That distribution includes the same V3 geometry for the OpenGym exporter, fluent recipes and native playback. [Chained recipe workflow](../../V3/README.md#author-a-chained-exercise)
+Select both `agrim/3d-human-exercise-model` and `agrim/exercise-markup-language` when creating the environment. This wrapper embeds EML from a separate source checkout; it is not a package-manager dependency or a submodule. V3 fluent authoring uses EML 1.1 with the Python Recipe builder. For V4 playback select EML `v4` at tested revision `679d71072f69107ece75f37ce2323bd36f0bb49c` or a compatible revision with `Program.demonstration`. That distribution includes the same V3 geometry for the OpenGym exporter, fluent recipes and native playback. [Chained recipe workflow](../../V3/README.md#author-a-chained-exercise)
 
 ## Installation
 

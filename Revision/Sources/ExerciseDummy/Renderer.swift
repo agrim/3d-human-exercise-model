@@ -9,6 +9,39 @@ struct SceneUniforms {
   var passiveMuscle = SIMD4<Float>(0.27, 0.34, 0.39, 0.70)
   var wristPivots = (SIMD4<Float>.zero, SIMD4<Float>.zero)
   var wristTurns = (SIMD4<Float>(0, 0, 0, 1), SIMD4<Float>(0, 0, 0, 1))
+  var muscleLeft = SIMD4<Float>.zero
+  var muscleRight = SIMD4<Float>.zero
+  var breathing = SIMD4<Float>.zero
+}
+
+/// The two renderers derive the same fields from the interpolated skeleton.
+/// Using the unmirrored pose keeps left and right bound to the original vertices.
+struct SurfaceMotion {
+  let left, right: SIMD4<Float>
+  let breathing: SIMD4<Float>
+
+  init(positions p: [SIMD3<Float>], indices: [String: Int], phase: Float, duration: Float) {
+    func axis(_ a: String, _ b: String) -> SIMD3<Float> {
+      guard let i = indices[a], let j = indices[b] else { return .zero }
+      let v = p[j] - p[i]
+      return v / max(0.00001, simd_length(v))
+    }
+    let torso = axis("pelvis", "neck")
+    func side(_ s: String) -> SIMD4<Float> {
+      let arm = axis(s+"UpperArm", s+"Forearm")
+      let thigh = axis(s+"Thigh", s+"Shin")
+      return SIMD4(
+        0.5 - 0.5 * dot(arm, axis(s+"Forearm", s+"Hand")),
+        0.5 - 0.5 * dot(thigh, axis(s+"Shin", s+"Foot")),
+        0.5 + 0.5 * dot(arm, torso), 0.5 + 0.5 * dot(thigh, torso))
+    }
+    left = side("left")
+    right = side("right")
+    let angle = 2 * Float.pi * max(1, (duration / 4).rounded()) * phase
+    let depth = min(1, duration / 3)
+    breathing = SIMD4(depth * (0.5 + 0.5 * cos(angle - 0.45)),
+                      depth * (0.5 + 0.5 * cos(angle - 0.13)), 0, 1)
+  }
 }
 
 @MainActor
@@ -17,6 +50,7 @@ final class Renderer {
   let queue: MTLCommandQueue
   let model: ModelData
   let body: BodyMesh
+  private let surfaceIndices: [String: Int]
   private let wristIndices: [Int]
   let bodyPipeline, stagePipeline, shadowPipeline: MTLRenderPipelineState
   let sampleCount: Int
@@ -43,6 +77,7 @@ final class Renderer {
   init(device: MTLDevice, model: ModelData, anatomy: URL? = nil) throws {
     self.device = device
     self.model = model
+    surfaceIndices = Dictionary(uniqueKeysWithValues: model.joints.enumerated().map { ($1.name, $0) })
     wristIndices = try (model.wristPivots ?? []).map { name in
       guard let i = model.joints.firstIndex(where: { $0.name == name }), model.joints[i].parent >= 0
       else {
@@ -370,6 +405,11 @@ final class Renderer {
     var s = scene(
       clip: clip, pose: pose, yaw: yaw, pitch: pitch, zoom: zoom,
       aspect: Float(width) / Float(height))
+    let motion = SurfaceMotion(
+      positions: sampled.positions, indices: surfaceIndices, phase: phase, duration: clip.duration)
+    s.muscleLeft = motion.left
+    s.muscleRight = motion.right
+    s.breathing = motion.breathing
     if wristIndices.count == 2 {
       // Relative turns are invariant to reflection. Use the rigid, unmirrored transforms.
       func wrist(_ i: Int) -> (SIMD4<Float>, SIMD4<Float>) {
@@ -403,6 +443,10 @@ final class Renderer {
           indexBufferOffset: 0)
       }
       draw(body.gpu, palette)
+      guard !meshes.isEmpty else { return }
+      var propScene = s
+      propScene.breathing = .zero
+      enc.setVertexBytes(&propScene, length: MemoryLayout<SceneUniforms>.stride, index: 1)
       for i in meshes.indices {
         var transform = pose.props[i]
         enc.setVertexBytes(&transform, length: 64, index: 2)

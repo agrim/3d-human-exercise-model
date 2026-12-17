@@ -32,6 +32,34 @@ final class StudioIntegrationTests: XCTestCase {
 
   private var emlRoot: URL { Bundle.main.bundleURL.appendingPathComponent("EML") }
 
+  @MainActor func testPressBalanceAndBreathingDuringAHold() async throws {
+    for id in ["overhead-press", "dumbbell-shoulder-press", "machine-shoulder-press", "plank"] {
+      let source = try Data(contentsOf: emlRoot.appendingPathComponent("exercises/\(id).json"))
+      let data = try await EMLCompiler.compile(source, strict: true)
+      let wire = try JSONDecoder().decode(Wire.self, from: data)
+      let start = try XCTUnwrap(wire.frames.first)
+      let shift = wire.frames.map { simd_distance(start.root, $0.root) }.max() ?? 0
+      if id == "overhead-press" {
+        XCTAssertGreaterThan(shift, 0.012)
+        XCTAssertLessThan(shift, 0.035)
+      } else {
+        XCTAssertLessThan(shift, 0.0001, id)
+      }
+      if id == "plank" {
+        XCTAssertTrue(wire.frames.allSatisfy { $0.rotations == start.rotations })
+        let player = try ExercisePlayer(emlRoot: emlRoot, compiledClip: data)
+        func pixels(_ phase: Float) throws -> Data {
+          try player.send(.seek(phase))
+          let image = try player.snapshot(width: 480, height: 480)
+          return try XCTUnwrap(image.dataProvider?.data) as Data
+        }
+        let inhale = try pixels(0)
+        let exhale = try pixels(0.5)
+        XCTAssertNotEqual(inhale, exhale, "The rib cage should still move during a hold")
+      }
+    }
+  }
+
   @MainActor func testChainedSquatAndCurlPlaysWithAuthoredMuscleRoles() async throws {
     let suite = UUID().uuidString
     let storage = URL.temporaryDirectory.appending(path: suite)

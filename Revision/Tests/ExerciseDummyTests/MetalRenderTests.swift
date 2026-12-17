@@ -7,6 +7,60 @@ import simd
 
 /// Uses actual GPU timestamps on an offscreen drawable, excluding PNG readback and screen presentation.
 final class MetalRenderTests: XCTestCase {
+  @MainActor func testSurfaceMotionOnGPU() throws {
+    guard let device = MTLCreateSystemDefaultDevice() else { throw XCTSkip("Metal unavailable") }
+    let source = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+      .deletingLastPathComponent().deletingLastPathComponent()
+      .appendingPathComponent("Sources/ExerciseDummy/Shaders/ExerciseDummy.metal")
+    let shader = try String(contentsOf: source, encoding: .utf8) + """
+
+      kernel void probe(const device float4 *xyz [[buffer(0)]], constant Scene &s [[buffer(1)]],
+                        device float4 *out [[buffer(2)]], uint i [[thread_position_in_grid]]) {
+        Vertex v = {};
+        v.position = packed_float3(xyz[i].xyz);
+        out[i] = float4(surfacePosition(v,s),1);
+      }
+      """
+    let library = try device.makeLibrary(source: shader, options: nil)
+    let pipe = try device.makeComputePipelineState(function: XCTUnwrap(library.makeFunction(name: "probe")))
+    let samples: [SIMD4<Float>] = [
+      [0, 1.235, 0.13, 1], [0, 1.07, 0.13, 1], [0.19, 1.255, 0.05, 1],
+      [-0.19, 1.255, 0.05, 1], [0.251, 0.885, 0.037, 1], [0.073, 0, 0, 1],
+    ]
+    let zero = SIMD4<Float>.zero
+    var scene = SceneUniforms(
+      vp: matrix_identity_float4x4, lightVP: matrix_identity_float4x4,
+      right: zero, up: zero, back: zero, center: zero, key: zero, footA: zero, footB: zero,
+      handA: zero, handB: zero)
+    scene.muscleLeft.x = 1
+    let queue = try XCTUnwrap(device.makeCommandQueue())
+    func render(_ breath: SIMD4<Float>) throws -> [SIMD4<Float>] {
+      scene.breathing = breath
+      let output = try XCTUnwrap(device.makeBuffer(length: samples.count * 16, options: .storageModeShared))
+      let command = try XCTUnwrap(queue.makeCommandBuffer())
+      let encoder = try XCTUnwrap(command.makeComputeCommandEncoder())
+      encoder.setComputePipelineState(pipe)
+      samples.withUnsafeBytes { encoder.setBytes($0.baseAddress!, length: $0.count, index: 0) }
+      encoder.setBytes(&scene, length: MemoryLayout<SceneUniforms>.stride, index: 1)
+      encoder.setBuffer(output, offset: 0, index: 2)
+      let size = MTLSize(width: samples.count, height: 1, depth: 1)
+      encoder.dispatchThreads(size, threadsPerThreadgroup: size)
+      encoder.endEncoding()
+      command.commit()
+      command.waitUntilCompleted()
+      if let error = command.error { throw error }
+      let ptr = output.contents().bindMemory(to: SIMD4<Float>.self, capacity: samples.count)
+      return Array(UnsafeBufferPointer(start: ptr, count: samples.count))
+    }
+    XCTAssertEqual(try render(.zero), samples, "Apparatus must stay rigid")
+    let full = try render([1, 1, 0, 1])
+    let empty = try render([0, 0, 0, 1])
+    XCTAssertGreaterThan(full[0].z - empty[0].z, 0.011)
+    XCTAssertGreaterThan(full[1].z - empty[1].z, 0.008)
+    XCTAssertGreaterThan(full[2].z - full[3].z, 0.01)
+    XCTAssertEqual(full[4...], samples[4...], "Wrist and sole stay fixed")
+  }
+
   /// A 50:50 blend at a 150° wrist turn previously collapsed to cos(75°) of
   /// the bind radius. Run the same skin function used by the surface and shadow passes.
   @MainActor func testWristTwistPreservesRadiusOnGPU() throws {

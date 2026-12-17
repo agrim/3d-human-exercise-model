@@ -14,6 +14,7 @@ struct Scene {
     float4 shadows[4]; // contact center in world xyz, radius in meters
     float4 sideWeights, passiveMuscle;
     float4 wristPivots[2], wristTurns[2];
+    float4 muscleLeft, muscleRight, breathing;
 };
 struct Surface {
     float4 position [[position]];
@@ -48,12 +49,53 @@ float4x4 skinMatrix(Vertex v, const device float4x4 *joints, constant Scene &s) 
     }
     return t;
 }
+// Smooth fields in bind space, in metres. Never split the skin at a material seam.
+float belly(float d) {
+    float b = max(0.0f, 1.0f - d*d);
+    return b*b;
+}
+float3 shape(float3 p, float4 muscle, float2 breath) {
+    float x = abs(p.x), y = p.y, z = p.z;
+    float arm = smoothstep(0.135f, 0.179f, x);
+    float front = smoothstep(-0.045f, 0.090f, z);
+    float ribs = belly((y - 1.235f)/0.225f) * (1.0f-arm) * breath.x;
+    float abdomen = belly((y - 1.070f)/0.180f) * (1.0f-arm) * breath.y;
+    p.x += p.x * (0.044f*ribs + 0.020f*abdomen);
+    p.y += 0.008f*ribs * front;
+    p.z += (0.012f*ribs + 0.009f*abdomen) * front;
+
+    // Elbow flexion shortens the anterior belly and lengthens the posterior one.
+    float upper = arm * belly((y - 1.255f)/0.133f);
+    float flex = muscle.x - 0.24f;
+    float biceps = smoothstep(-0.025f, 0.040f, z);
+    p.z += upper * flex * (0.004f + 0.010f*biceps);
+    p.y += upper * flex * biceps * 0.009f;
+    float cap = arm * belly((y - 1.362f)/0.108f) * muscle.z;
+    p.x += sign(p.x) * cap * 0.006f;
+    p.y += cap * 0.006f;
+
+    // Knee bend and hip folding redistribute thigh, hamstring and glute volume.
+    float leg = 1.0f - smoothstep(0.134f, 0.169f, x);
+    float thigh = leg * belly((y - 0.670f)/0.208f);
+    float knee = muscle.y - 0.15f;
+    p.z -= thigh * (0.007f*knee - 0.005f*muscle.w*(1.0f-front));
+    p.y += thigh * knee * (0.013f*front - 0.007f);
+    p.z -= 0.010f * leg * belly((y - 0.855f)/0.14f) * (1.0f-front) * muscle.w;
+    p.z += 0.005f * belly((y - 0.298f)/0.151f) * (1.0f-front) * knee;
+    return p;
+}
+float3 surfacePosition(Vertex v, constant Scene &s) {
+    float3 p = float3(v.position);
+    if (s.breathing.w == 0) return p; // Equipment stays rigid.
+    float4 muscle = mix(s.muscleRight, s.muscleLeft, smoothstep(-0.035f, 0.035f, p.x));
+    return shape(p, muscle, s.breathing.xy);
+}
 vertex float4 shadowVertex(uint id [[vertex_id]],
                            const device Vertex *mesh [[buffer(0)]],
                            constant Scene &s [[buffer(1)]],
                            const device float4x4 *joints [[buffer(2)]]) {
     Vertex v = mesh[id];
-    return s.lightVP * (skinMatrix(v,joints,s) * float4(float3(v.position),1));
+    return s.lightVP * (skinMatrix(v,joints,s) * float4(surfacePosition(v,s),1));
 }
 float lightVisibility(float3 p, constant Scene &s, depth2d<float> shadow) {
     float3 sc = (s.lightVP*float4(p,1)).xyz;
@@ -74,7 +116,7 @@ vertex Surface bodyVertex(uint id [[vertex_id]],
                           const device float4 *palette [[buffer(3)]]) {
     Vertex v = mesh[id];
     float4x4 t = skinMatrix(v,joints,s);
-    float4 world = t * float4(float3(v.position),1);
+    float4 world = t * float4(surfacePosition(v,s),1);
     // Cofactor columns give the inverse-transpose normal direction under weighted
     // skinning and under the nonuniform scaling of authored equipment transforms.
     float3 a = t[0].xyz, b = t[1].xyz, c = t[2].xyz;

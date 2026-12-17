@@ -1,8 +1,8 @@
-# V3 movement studio
+# V4 movement studio
 
 [Open the interactive model](https://agrim.github.io/3d-human-exercise-model/) · [Try a MoveKit ID](https://agrim.github.io/3d-human-exercise-model/?movekit=357)
 
-The studio pairs the V3 geometry with EML 1.1 clips. It includes the [squat and curl](../V3/Examples/squat-and-curl.json) example, an exercise browser and a selector for each muscle region. Select **Show exercise roles** to restore phase-specific colors.
+Build from the matching EML `v4` branch. The studio pairs the V3 geometry with the V4 player and EML 1.1 demonstration clips. It includes the [squat and curl](../V3/Examples/squat-and-curl.json) example, an exercise browser and a selector for each muscle region. Select **Show exercise roles** to restore phase-specific colors.
 
 The EML [static builder](https://github.com/agrim/exercise-markup-language/tree/main/website) owns the shared player, compiler and MoveKit bridge. Run its model build with this checkout as the `--model` argument. It checks the rig, mesh and geometry credits byte for byte before export. Publish the generated directory to the gh-pages branch.
 

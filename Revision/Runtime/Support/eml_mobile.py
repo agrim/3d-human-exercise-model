@@ -27,7 +27,7 @@ def compile_bytes(source, strict=False):
     if samples * cycles > MAX_SAMPLES:
         raise Error("preview-budget", "/repeat", "Shorten the preview to 3,600 sampled poses")
     # Raw previews retain diagnostics for inspection. Authored saves and exports must conform.
-    clip = program.compile(FPS, strict=strict)
+    clip = program.demonstration(FPS, strict=strict)
     if cycles > 1:
         clip["travelCycles"] = [list(program.frames(FPS, cycle)) for cycle in range(1, cycles)]
     return json.dumps(clip, allow_nan=False, separators=(",", ":")).encode("utf-8")

@@ -1,4 +1,14 @@
-# V3 exercise human for Simple Trainer
+# V4 exercise human for Simple Trainer
+
+Use the `v4` branches of this repository and EML together. The tested EML revision is `679d71072f69107ece75f37ce2323bd36f0bb49c`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton.
+
+## V4 motion
+
+- EML’s `Program.demonstration` adds small shifts driven by the paths of the hands and pelvis. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.
+- Metal and WebGL animate the existing skin. Breathing expands the upper abdomen and rib cage with a short delay between them. Elbow, shoulder, hip and knee angles drive local changes in muscle contour, independently of exercise highlights. Equipment remains rigid. The Metal shadow pass uses the same surface as the visible body.
+- These cues approximate changes in shape. The model does not calculate internal diaphragm motion, muscle forces or ground reaction forces. Use `Program.compile` for the authored reference frames.
+
+## Published studio
 
 **[Try the interactive 3D studio](https://agrim.github.io/3d-human-exercise-model/)** · [MoveKit example](https://agrim.github.io/3d-human-exercise-model/?movekit=326) · [Build the site](website/README.md)
 
@@ -6,11 +16,11 @@ The [WebGL 2 studio](https://agrim.github.io/3d-human-exercise-model/) includes 
 
 Exercise data by [MoveKit](https://movekit.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Names and identifiers were linked to independently authored EML movements. Media and commercial instructions are excluded.
 
-V3 uses an editable MakeHuman-derived athletic body, a Blender armature fitted to EML’s 51 joint pivots, and 28 highlightable muscle groups. The muscle regions share the skin and move with it. The on-device mesh uses two indexed Metal buffers totaling 1.29 MB. The Blender master is an authoring asset.
+V4 reuses V3’s editable MakeHuman-derived athletic body, a Blender armature fitted to EML’s 51 joint pivots, and 28 highlightable muscle groups. The muscle regions share the skin and move with it. The on-device mesh uses two indexed Metal buffers totaling 1.29 MB. The Blender master is an authoring asset.
 
 [Open the model and authoring guide](V3/README.md) · [View the exercise renders](V3/Review/exercises.jpg)
 
-Author custom exercises with EML’s Python `Recipe` builder. Run `python3 V3/preview.py --recipe V3/Examples/squat_and_curl.py` to play the chain on the V3 human. Add `--export my-exercise.json` to produce a portable EML file for Exercise Studio or Simple Trainer. [Chained authoring and setup](V3/README.md#author-a-chained-exercise)
+Author custom exercises with EML’s Python `Recipe` builder. Run `python3 V3/preview.py --recipe V3/Examples/squat_and_curl.py` to play the chain on the V4 human. Add `--export my-exercise.json` to produce a portable EML file for Exercise Studio or Simple Trainer. [Chained authoring and setup](V3/README.md#author-a-chained-exercise)
 
 ## Exercise Studio for iOS
 
@@ -43,20 +53,20 @@ Use Xcode on macOS with an iOS 17 or newer simulator or device. Check out the wr
 
 ```sh
 git clone https://github.com/agrim/exercise-markup-language.git ../eml
-git -C ../eml checkout 440d0631fa848de541e74cf45e9f4b07f865173a
+git -C ../eml switch v4
 git lfs pull --include="Revision/Sources/ExerciseDummy/Resources/*.bin"
 bash Revision/Runtime/bootstrap.sh
 open HumanExerciseModels.xcodeproj
 ```
 
-If you already have the EML checkout, use it directly. To build against another location, pass `EML_ROOT=/absolute/path/to/eml` as an Xcode build setting. Build the **HumanExerciseModels** scheme. Each build stages the EML compiler and recipes together with V3’s anatomy buffers. Rebuild after changing EML in the checkout. Installed apps play from their own bundle, including when the Mac or viewer is offline. Only the build machine needs to fetch the compiler dependencies.
+If you already have the EML checkout, use its `v4` branch. To build against another location, pass `EML_ROOT=/absolute/path/to/eml` as an Xcode build setting. Build the **HumanExerciseModels** scheme. Each build stages the EML compiler and recipes together with V3’s anatomy buffers. Rebuild after changing EML in the checkout. Installed apps play from their own bundle, including when the Mac or viewer is offline. Only the build machine needs to fetch the compiler dependencies.
 
 ## Compare with the browser
 
-From the wrapper root, run `python3 V3/preview.py` with the EML virtual environment prepared. Open the local viewer, choose an exercise, then press **Play**. You can orbit, scrub the timeline, or load a custom EML JSON file. [Open V3 in the browser](http://127.0.0.1:8766/?id=bodyweight-squat)
+From the wrapper root, run `python3 V3/preview.py` with the EML virtual environment prepared. Open the local viewer, choose an exercise, then press **Play**. You can orbit, scrub the timeline, or load a custom EML JSON file. [Open the local viewer](http://127.0.0.1:8766/?id=overhead-press)
 
 ## Repository layout
 
 - [Revision/Preview](Revision/Preview) contains the iOS catalog, EML editor and playback UI.
 - [Revision/Runtime](Revision/Runtime) embeds the EML compiler for iOS. [ExerciseDummy](Revision/Sources/ExerciseDummy) interprets the compiled frames and renders the anatomy, equipment and muscle colors.
-- The EML repository owns the language, fluent authoring API, catalog and reference joint profile. V3 owns the Blender master, exercise renderer and iOS wrapper. [EML at the tested authoring revision](https://github.com/agrim/exercise-markup-language/tree/440d0631fa848de541e74cf45e9f4b07f865173a) · [V3 Blender master and build scripts](V3)
+- The EML repository owns the language, fluent authoring API, catalog and reference joint profile. This repository owns the Blender master, exercise renderer and iOS wrapper. [EML project](https://github.com/agrim/exercise-markup-language) · [V3 Blender master and build scripts](V3)
