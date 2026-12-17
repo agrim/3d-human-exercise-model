@@ -1,6 +1,6 @@
 # V4 exercise human for Simple Trainer
 
-Use the `v4` branches of this repository and EML together. The tested EML revision is `57d5b2218542636ad825f03f412240bc10a30ac2`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton.
+Use the `v4` branches of this repository and EML together. The tested EML revision is `6c3c6a0be89af9c6a40fe7108fbe34f99ad062fc`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
 
 [Open the detailed Blender master](V4/ExerciseHuman.blend) · [Geometry profiles and shape editing](V4/README.md)
 
@@ -8,8 +8,8 @@ The detailed body is the default in the local preview and iOS Exercise Studio. U
 
 ## V4 motion
 
-- EML’s `Program.demonstration` adds small shifts driven by the paths of the hands and pelvis. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.
-- Metal and WebGL blend 11 editable Blender shape keys before skinning. When the chest rests against a pad, the lower ribs expand sideways. Breathing expands the upper abdomen and rib cage with a short delay between them. Elbow, shoulder, hip and knee angles drive local changes in muscle contour, independently of exercise highlights. Equipment remains rigid. The Metal shadow pass uses the same surface as the visible body.
+- EML’s `Program.demonstration` estimates weight transfer using the combined center of mass, its acceleration, and planted foot contacts. It also adjusts motion within the authored phases of six exercises using video-derived wrist and hip profiles. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.
+- Metal and WebGL blend 11 editable Blender shape keys before skinning. When the chest rests against a pad, the lower ribs expand sideways. Breathing expands the upper abdomen and rib cage with a short delay between them. Damped springs respond to joint angle and estimated load, changing elbow, shoulder, hip and knee contours independently of exercise highlights. Equipment remains rigid. The Metal shadow pass uses the same surface as the visible body.
 - These cues approximate changes in shape. The model does not calculate internal diaphragm motion, muscle forces or ground reaction forces. Use `Program.compile` for the authored reference frames.
 
 ## Published studio

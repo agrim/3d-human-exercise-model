@@ -60,6 +60,8 @@ def weights(frame, duration):
         out.extend([.5-.5*arm@axis(side+"Forearm", side+"Hand"),
                     .5-.5*leg@axis(side+"Shin", side+"Foot"),
                     .5+.5*arm@torso, .5+.5*leg@torso])
+    if "simulation" in frame:
+        out = [0, *frame["simulation"]]
     forward = np.cross(axis("rightUpperArm", "leftUpperArm"), torso)
     supported = any(s["body"] == "chest" for s in frame.get("supports", []))
     pressure = np.clip((-forward[1]-.2)/.5, 0, 1) if supported else 0
@@ -102,6 +104,22 @@ def skin(frame, duration, select):
     return body
 
 
+def check_tracks(stage):
+    sizes, breaths = [], []
+    for entry in json.loads((stage/"catalog.json").read_text()):
+        name = entry["id"]
+        clip = json.loads((stage/"clips"/(name+".json")).read_text())
+        track = np.asarray(clip["dynamics"])
+        assert track.shape[1:] == (10,) and 2 <= len(track) <= 3601, name
+        assert np.all((0 <= track) & (track <= 1)), name
+        if clip["repeat"]["mode"] != "once":
+            assert np.array_equal(track[0], track[-1]), name
+        breaths.append((float(np.ptp(track[:, 0])), name))
+        sizes.append(len(json.dumps(clip["dynamics"], separators=(",", ":"))))
+    assert min(breaths)[0] > 0, min(breaths)
+    print(len(sizes), "tracks, median bytes", np.median(sizes), "smallest rib excursion", min(breaths))
+
+
 def check(stage):
     kit = json.loads((stage/"equipment.json").read_text())
     owner = VERTICES["ids"][:, 0]
@@ -116,6 +134,11 @@ def check(stage):
             select = np.isin(owner, torso + [NAMES.index(k+"Thigh") for k in ("left", "right")])
             back = {"leg-press": 8, "chest-supported-dumbbell-row": 0}.get(name, 1)
         for frame in clip["frames"]:
+            if "dynamics" in clip:
+                track = np.asarray(clip["dynamics"])
+                x = frame["time"]/clip["duration"]*(len(track)-1)
+                i = min(int(x), len(track)-2)
+                frame["simulation"] = track[i]+(track[i+1]-track[i])*(x-i)
             if name in FLOOR:
                 limits.append(skin(frame, clip["duration"], slice(None))[:, 1].min())
                 continue
@@ -144,4 +167,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
     validate()
     if args.stage:
+        check_tracks(args.stage)
         check(args.stage)

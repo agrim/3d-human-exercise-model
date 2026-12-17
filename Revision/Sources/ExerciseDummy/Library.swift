@@ -99,6 +99,7 @@ struct Clip: Decodable {
   var frames: [Keyframe]
   let equipment: [Equipment]
   let track: String?
+  var dynamics: [[Float]]?
   var cycles = 1
   var travelFrames: [[Keyframe]] = []
   var emlPartOffsets: [simd_float4x4]?
@@ -123,6 +124,7 @@ struct Clip: Decodable {
     self.frames = frames
     self.equipment = equipment
     track = nil
+    dynamics = wire.dynamics
     cycles = wire.repeatPolicy.count
     self.travelFrames = travelFrames
     emlPartOffsets = partOffsets

@@ -21,7 +21,7 @@ struct SurfaceMotion {
   let breathing: SIMD4<Float>
 
   init(positions p: [SIMD3<Float>], indices: [String: Int], phase: Float, duration: Float,
-       detailed: Bool, chestSupported: Bool) {
+       detailed: Bool, chestSupported: Bool, dynamics: [[Float]]? = nil) {
     func axis(_ a: String, _ b: String) -> SIMD3<Float> {
       guard let i = indices[a], let j = indices[b] else { return .zero }
       let v = p[j] - p[i]
@@ -35,6 +35,21 @@ struct SurfaceMotion {
         0.5 - 0.5 * dot(arm, axis(s+"Forearm", s+"Hand")),
         0.5 - 0.5 * dot(thigh, axis(s+"Shin", s+"Foot")),
         0.5 + 0.5 * dot(arm, torso), 0.5 + 0.5 * dot(thigh, torso))
+    }
+    // Uniform samples over one repetition, validated by CompiledEML.
+    if detailed, let dynamics {
+      let x = min(1, max(0, phase)) * Float(dynamics.count - 1)
+      let i = min(Int(x), dynamics.count - 2)
+      func value(_ j: Int) -> Float {
+        let a = dynamics[i][j]
+        return a + (dynamics[i+1][j] - a) * (x - Float(i))
+      }
+      left = SIMD4(value(2), value(3), value(4), value(5))
+      right = SIMD4(value(6), value(7), value(8), value(9))
+      let facing = cross(axis("rightUpperArm", "leftUpperArm"), torso)
+      let load = chestSupported ? min(1, max(0, (-facing.y - 0.2) / 0.5)) : 0
+      breathing = SIMD4(value(0)*(1-load), value(1)*(1-0.65*load), value(0)*load, 2)
+      return
     }
     left = side("left")
     right = side("right")
@@ -422,8 +437,10 @@ final class Renderer {
       aspect: Float(width) / Float(height))
     let annotation = clip.annotation(at: phase)
     let motion = SurfaceMotion(
-      positions: sampled.positions, indices: surfaceIndices, phase: phase, duration: clip.duration,
-      detailed: body.correctiveOffset != nil, chestSupported: annotation?.chestSupported == true)
+      positions: sampled.positions, indices: surfaceIndices,
+      phase: clip.dynamics == nil ? phase : clip.sampleLocation(phase).phase, duration: clip.duration,
+      detailed: body.correctiveOffset != nil, chestSupported: annotation?.chestSupported == true,
+      dynamics: clip.dynamics)
     s.muscleLeft = motion.left
     s.muscleRight = motion.right
     s.breathing = motion.breathing

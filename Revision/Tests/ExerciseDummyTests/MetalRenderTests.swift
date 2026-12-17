@@ -7,6 +7,15 @@ import simd
 
 /// Uses actual GPU timestamps on an offscreen drawable, excluding PNG readback and screen presentation.
 final class MetalRenderTests: XCTestCase {
+  func testInterpolatedSimulationChannels() {
+    let sample = SurfaceMotion(
+      positions: [], indices: [:], phase: 0.25, duration: 4, detailed: true, chestSupported: false,
+      dynamics: [[0,0.5,1,0,0,0,0,0,0,1], [1,0,0,0,0,0,1,1,0,0]])
+    XCTAssertEqual(sample.breathing, [0.25,0.375,0,2])
+    XCTAssertEqual(sample.left, [0.75,0,0,0])
+    XCTAssertEqual(sample.right, [0.25,0.25,0,0.75])
+  }
+
   @MainActor func testSurfaceMotionOnGPU() throws {
     guard let device = MTLCreateSystemDefaultDevice() else { throw XCTSkip("Metal unavailable") }
     let source = URL(fileURLWithPath: #filePath).deletingLastPathComponent()

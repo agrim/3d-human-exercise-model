@@ -98,11 +98,12 @@ struct CompiledEML: Decodable {
   let camera: [Float]
   let frames: [Sample]
   let travelCycles: [[Sample]]?
+  let dynamics: [[Float]]?
   let sideFocus: SideFocus?
 
   enum CodingKeys: String, CodingKey {
     case eml, id, title, duration, joints, muscles, equipment, connections, camera, frames,
-      sideFocus, travelCycles
+      sideFocus, travelCycles, dynamics
     case repeatPolicy = "repeat"
   }
 
@@ -117,6 +118,11 @@ struct CompiledEML: Decodable {
       Set(equipment.map(\.id)).count == equipment.count
     else {
       throw invalid("Invalid version, skeleton, muscles, duration or repetition policy.")
+    }
+    if let dynamics {
+      guard (2...3601).contains(dynamics.count),
+        dynamics.allSatisfy({ $0.count == 10 && $0.allSatisfy { $0.isFinite && (0...1).contains($0) } })
+      else { throw invalid("Invalid breathing and deformation samples.") }
     }
     let moving = (repeatPolicy.travel ?? .zero) != .zero
     let later = travelCycles ?? []

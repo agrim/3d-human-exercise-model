@@ -22,7 +22,17 @@ In Blender, select the anatomy mesh and open **Object Data Properties → Shape 
 - **Rib expansion** raises the anterior chest and widens the lower ribs. **Supported ribs** redirects that movement laterally when the front of the chest rests on equipment. **Abdominal pressure** lets the abdominal wall move ahead of the ribs.
 - **Elbow**, **Shoulder**, **Knee** and **Hip** have independent left and right shapes. They respond to the angle between the corresponding bones. Highlight colors remain independent of these changes.
 
-The authoring pass relaxes displacements over adjacent surface vertices and couples the opposing layers near the armpit. The resulting shape keys store actual alternate vertex positions. Playback blends them before skeletal skinning, including their normal changes. The timing and weights are still inferred. No internal organs, measured breathing traces or tissue forces are simulated.
+The authoring pass relaxes displacements over adjacent surface vertices and couples the opposing layers near the armpit. The resulting shape keys store actual alternate vertex positions. Playback blends them before skeletal skinning, including their normal changes. The detailed Metal and WebGL players interpolate ten weights baked by EML. Older clips retain the time and joint-angle fallback.
+
+## Motion and breathing
+
+A reduced-order simulation estimates shifts in foot pressure from a lumped center of mass and horizontal acceleration during supported standing movements. The pose solver then restores foot contacts and grip targets. Seated, prone and travelling exercises retain their support rules.
+
+A respiratory oscillator follows changes in gravitational potential during a rep. The abdomen responds ahead of the ribs and adapts to hip flexion. Damped springs allow the surface to lag joint movement. Estimated hand loads and lever arms modulate the shoulder and elbow shapes. These are animation controls. The model has no internal diaphragm geometry, individualized mass measurements or measured muscle forces.
+
+See [the video comparison](COMPARISON.md) for the six movements with measured timing corrections, the eight MoveKit preview checks and the local side-by-side reviewer.
+
+## Exporting the detailed mesh
 
 Preserve vertex order, material boundaries, the rig and key names. Reset sliders to zero before exporting. Use Blender 5.2.1 LTS and run these commands from the repository root.
 

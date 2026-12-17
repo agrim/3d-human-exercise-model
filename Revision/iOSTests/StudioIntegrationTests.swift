@@ -26,6 +26,7 @@ final class StudioIntegrationTests: XCTestCase {
     let customSource: String?
   }
   private struct Wire: Decodable {
+    let dynamics: [[Float]]?
     let duration: Double
     let frames: [Sample]
   }
@@ -37,6 +38,10 @@ final class StudioIntegrationTests: XCTestCase {
       let source = try Data(contentsOf: emlRoot.appendingPathComponent("exercises/\(id).json"))
       let data = try await EMLCompiler.compile(source, strict: true)
       let wire = try JSONDecoder().decode(Wire.self, from: data)
+      let track = try XCTUnwrap(wire.dynamics)
+      XCTAssertTrue(track.allSatisfy { $0.count == 10 })
+      XCTAssertEqual(track.first, track.last)
+      XCTAssertNotEqual(track[0][0], track[track.count/2][0])
       let start = try XCTUnwrap(wire.frames.first)
       let shift = wire.frames.map { simd_distance(start.root, $0.root) }.max() ?? 0
       if id == "overhead-press" {

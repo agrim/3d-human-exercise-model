@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>V4 movement review</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f8f7;color:#18352e;max-width:1250px;margin:auto;padding:3vw;font:16px/1.5 system-ui}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{justify-content:space-between}
+h1{font-size:27px;letter-spacing:-.03em}h2{font-size:16px}a{color:#08654d}
+button,select{cursor:pointer;border:1px solid #bbcfc7;border-radius:8px;background:white;padding:9px;color:inherit;font:inherit;max-width:100%}
+button:disabled{opacity:.55;cursor:default}#load,#play{background:#10634d;border-color:transparent;color:white}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px}section{min-width:0}canvas,video{display:block;width:100%;height:48vh;border-radius:14px;background:#eaf0ee}canvas{touch-action:none}
+footer{margin-top:16px}input{flex:1;accent-color:#10634d}p{color:#506960;font-size:14px}
+@media(max-width:680px){main{grid-template-columns:1fr;gap:0}canvas,video{height:28vh}h1{margin:0}}
+</style>
+<header><h1>V4 movement review</h1><select aria-label="Exercise" disabled></select></header>
+<nav><button id="load" disabled>Load MoveKit preview</button><button id="start" disabled>Mark start</button><button id="end" disabled>Mark end</button><button id="clear" disabled>Clear marks</button></nav>
+<main>
+<section><h2>Simple Trainer · EML</h2><canvas aria-label="Rotatable anatomy model"></canvas></section>
+<section><h2>MoveKit · Evaluation only</h2><video controls muted loop playsinline preload="none"></video></section>
+</main>
+<footer><button id="play" disabled>Play</button><input type="range" min="0" max="1" step=".0001" value="0" aria-label="Rep progress" disabled><output></output></footer>
+<p role="status">Loading the local model…</p>
+<p>Drag the model to rotate. Scrub the MoveKit video and mark two successive starts of the same movement to compare one rep at the same speed.</p>
+<p>Exercise data by <a href="https://movekit.com">MoveKit</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Exercise IDs matched to EML. <a href="https://github.com/movekit-dev/exercise-database/blob/main/NOTICE">Preview terms</a> · <a href="ATTRIBUTION.md">Anatomy credits</a></p>
+<script type="module">
+import {Atlas} from './mesh.js';
+const $=query=>document.querySelector(query);
+const list=$('select'), video=$('video'), seek=$('input'), play=$('#play'), status=$('[role=status]');
+const read=async(path,bytes=false)=>{
+  const response=await fetch(path);
+  if(!response.ok)throw Error('Could not load '+path);
+  return bytes?response.arrayBuffer():response.json();
+};
+async function setup(){
+  const [catalog,...assets]=await Promise.all([read('matches'),read('model.json'),read('vertices.bin',true),read('indices.bin',true),read('equipment.json')]);
+  const atlas=new Atlas($('canvas'),...assets);
+  for(const [key,item] of Object.entries(catalog).sort((a,b)=>a[1].title.localeCompare(b[1].title)))
+    list.add(new Option(item.title+' · '+key,key));
+  let first=null,last=null,raf=0,origin=0;
+  function pause(){
+    cancelAnimationFrame(raf);raf=0;play.textContent='Play';video.pause();
+  }
+  function draw(u){
+    seek.value=u;atlas.time=u*atlas.clip.duration;atlas.draw();
+    $('output').textContent=atlas.time.toFixed(2)+' s';
+  }
+  function tick(now){
+    if(last!==null){
+      if(video.paused){pause();return}
+      if(video.currentTime>=last||video.currentTime<first-.02)video.currentTime=first;
+      draw(Math.max(0,(video.currentTime-first)/(last-first)));
+    }else draw(((now-origin)/1000/atlas.clip.duration)%1);
+    raf=requestAnimationFrame(tick);
+  }
+  function clear(){
+    pause();first=last=null;
+    $('#end').disabled=$('#clear').disabled=true;
+  }
+  list.onchange=async()=>{
+    clear();list.disabled=play.disabled=seek.disabled=$('#load').disabled=$('#start').disabled=true;
+    video.removeAttribute('src');video.load();
+    status.textContent='Loading pose…';
+    const clip=await read('clips/'+encodeURIComponent(catalog[list.value].recipe)+'.json');
+    atlas.setClip(clip);draw(0);
+    list.disabled=play.disabled=seek.disabled=$('#load').disabled=false;
+    status.textContent='Local model ready. Loading a preview contacts MoveKit.';
+  };
+  $('#load').onclick=()=>{
+    clear();video.src=catalog[list.value].url;video.load();
+    status.textContent='Loading preview…';
+  };
+  video.onloadeddata=()=>{$('#start').disabled=false;status.textContent='Preview ready. Mark the start of a rep.'};
+  video.onerror=()=>{if(video.hasAttribute('src'))status.textContent='Preview unavailable. The local model still works.'};
+  $('#start').onclick=()=>{
+    clear();first=video.currentTime;$('#end').disabled=$('#clear').disabled=false;
+    status.textContent='Start at '+first.toFixed(2)+' s. Scrub to the next start and mark the end.';
+  };
+  $('#end').onclick=()=>{
+    pause();
+    if(video.currentTime<=first+.1){status.textContent='Choose a later end time.';return}
+    last=video.currentTime;video.currentTime=first;draw(0);
+    status.textContent='Linked rep · '+(last-first).toFixed(2)+' s. Play or scrub below.';
+  };
+  $('#clear').onclick=()=>{clear();status.textContent='Independent playback.'};
+  seek.oninput=()=>{pause();draw(+seek.value);if(last!==null)video.currentTime=first+(last-first)*seek.value};
+  play.onclick=async()=>{
+    if(raf){pause();return}
+    if(last!==null){
+      video.currentTime=first+Number(seek.value)*(last-first);
+      await video.play();
+    }
+    origin=performance.now()-atlas.time*1000;
+    play.textContent='Pause';raf=requestAnimationFrame(tick);
+  };
+  new ResizeObserver(()=>{if(atlas.clip)atlas.draw()}).observe($('canvas'));
+  list.value='122';await list.onchange();
+}
+setup().catch(error=>{status.textContent=error.message});
+</script></html>
