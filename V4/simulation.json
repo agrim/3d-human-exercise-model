@@ -313,29 +313,28 @@
    "videoTiming": false
   },
   "concentration-curl": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "aa19cebc46c47f53",
-   "meanAngle": 4.4262,
+   "meanAngle": 1.4785,
    "optical": null,
-   "p95Angle": 16.0861,
-   "peak": 0.7039,
-   "rmsDemand": 67.0622,
-   "rmsReserve": 18.0579,
-   "rootForce": 1.2375,
+   "p95Angle": 4.2605,
+   "peak": 0.6821,
+   "pelvisRegistrationDegrees": 12,
+   "rmsDemand": 63.1476,
+   "rmsReserve": 17.3456,
+   "rootForce": 1.2455,
    "videoTiming": false
   },
   "crunch": {
    "excluded": [],
    "fingerprint": "d6c909b488c00dc4",
-   "meanAngle": 1.67,
+   "meanAngle": 1.6993,
    "optical": null,
    "p95Angle": 3.9045,
-   "peak": 0.7478,
-   "rmsDemand": 14.624,
-   "rmsReserve": 1.1618,
-   "rootForce": 2.2254,
+   "peak": 0.8586,
+   "rmsDemand": 14.9079,
+   "rmsReserve": 1.1439,
+   "rootForce": 4.1887,
    "videoTiming": false
   },
   "dead-bug": {
@@ -641,13 +640,13 @@
   "hip-adduction": {
    "excluded": [],
    "fingerprint": "d01ea9f4153d403c",
-   "meanAngle": 1.0037,
+   "meanAngle": 1.0026,
    "optical": null,
-   "p95Angle": 2.5303,
-   "peak": 0.2699,
-   "rmsDemand": 21.8854,
-   "rmsReserve": 2.885,
-   "rootForce": 2.0995,
+   "p95Angle": 2.5219,
+   "peak": 0.2694,
+   "rmsDemand": 21.8319,
+   "rmsReserve": 3.0022,
+   "rootForce": 1.7302,
    "videoTiming": false
   },
   "hip-thrust": {
@@ -927,17 +926,15 @@
    "videoTiming": false
   },
   "mk-90-90-hip-switches": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "1c32162ab386a923",
-   "meanAngle": 6.4091,
+   "meanAngle": 2.1639,
    "optical": null,
-   "p95Angle": 34.1746,
-   "peak": 0.7891,
-   "rmsDemand": 46.3757,
-   "rmsReserve": 19.0185,
-   "rootForce": 88.1404,
+   "p95Angle": 8.0616,
+   "peak": 0.6429,
+   "rmsDemand": 42.2429,
+   "rmsReserve": 12.7108,
+   "rootForce": 81.2762,
    "videoTiming": false
   },
   "mk-abdominals-stretch-variation-four": {
@@ -1097,17 +1094,15 @@
    "videoTiming": false
   },
   "mk-back-extension": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "41f4976c047fde0d",
-   "meanAngle": 1.8149,
+   "meanAngle": 0.2388,
    "optical": null,
-   "p95Angle": 19.491,
-   "peak": 0.6383,
-   "rmsDemand": 48.6407,
-   "rmsReserve": 13.8289,
-   "rootForce": 17.7116,
+   "p95Angle": 0.4359,
+   "peak": 0.6341,
+   "rmsDemand": 47.8592,
+   "rmsReserve": 8.932,
+   "rootForce": 9.4444,
    "videoTiming": false
   },
   "mk-backpack-curls": {
@@ -1135,17 +1130,15 @@
    "videoTiming": false
   },
   "mk-backstroke-swim": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "780329ed41c4cc15",
    "meanAngle": 1.0396,
    "optical": null,
    "p95Angle": 1.7589,
-   "peak": 0.998,
-   "rmsDemand": 27.5564,
-   "rmsReserve": 10.6414,
-   "rootForce": 826.4141,
+   "peak": 0.7405,
+   "rmsDemand": 23.6303,
+   "rmsReserve": 10.7882,
+   "rootForce": 38.0359,
    "videoTiming": false
   },
   "mk-band-assisted-pull-up": {
@@ -1259,13 +1252,13 @@
   "mk-band-lateral-raise": {
    "excluded": [],
    "fingerprint": "8d52a68cde1c4506",
-   "meanAngle": 1.0863,
+   "meanAngle": 1.0897,
    "optical": null,
    "p95Angle": 1.9962,
-   "peak": 0.3646,
-   "rmsDemand": 23.4492,
-   "rmsReserve": 1.6883,
-   "rootForce": 1.3381,
+   "peak": 0.3696,
+   "rmsDemand": 23.4002,
+   "rmsReserve": 1.7083,
+   "rootForce": 1.7672,
    "videoTiming": false
   },
   "mk-band-leg-curl": {
@@ -1473,17 +1466,15 @@
    "videoTiming": false
   },
   "mk-barbell-banded-back-squat": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "768b2f83ef8464a9",
-   "meanAngle": 10.5098,
+   "meanAngle": 2.7502,
    "optical": null,
-   "p95Angle": 24.2486,
-   "peak": 0.6559,
-   "rmsDemand": 45.8489,
-   "rmsReserve": 7.0172,
-   "rootForce": 3.0584,
+   "p95Angle": 10.9249,
+   "peak": 0.6314,
+   "rmsDemand": 42.419,
+   "rmsReserve": 8.7841,
+   "rootForce": 3.12,
    "videoTiming": false
   },
   "mk-barbell-behind-the-back-30-degree-shrug": {
@@ -1511,31 +1502,27 @@
    "videoTiming": false
   },
   "mk-barbell-box-squats": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "9bc4ad44b844b488",
-   "meanAngle": 10.4436,
+   "meanAngle": 2.8517,
    "optical": null,
-   "p95Angle": 24.2396,
-   "peak": 0.6607,
-   "rmsDemand": 47.639,
-   "rmsReserve": 7.6061,
-   "rootForce": 3.0465,
+   "p95Angle": 9.5885,
+   "peak": 0.6326,
+   "rmsDemand": 44.3519,
+   "rmsReserve": 9.3885,
+   "rootForce": 3.7664,
    "videoTiming": false
   },
   "mk-barbell-bulgarian-split-squat": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "574e6e00e94a1a48",
-   "meanAngle": 10.8791,
+   "meanAngle": 2.2982,
    "optical": null,
-   "p95Angle": 24.1866,
-   "peak": 0.7023,
-   "rmsDemand": 60.2074,
-   "rmsReserve": 7.7931,
-   "rootForce": 12.9929,
+   "p95Angle": 5.5,
+   "peak": 0.7549,
+   "rmsDemand": 55.525,
+   "rmsReserve": 9.3679,
+   "rootForce": 13.7389,
    "videoTiming": false
   },
   "mk-barbell-clean-and-jerk": {
@@ -1587,17 +1574,15 @@
    "videoTiming": false
   },
   "mk-barbell-forward-lunges": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "5ec57481a4457e5e",
-   "meanAngle": 10.7187,
+   "meanAngle": 1.191,
    "optical": null,
-   "p95Angle": 24.2503,
-   "peak": 0.5718,
-   "rmsDemand": 47.4394,
-   "rmsReserve": 4.8138,
-   "rootForce": 28.4907,
+   "p95Angle": 2.6172,
+   "peak": 0.507,
+   "rmsDemand": 45.3703,
+   "rmsReserve": 6.5017,
+   "rootForce": 28.5396,
    "videoTiming": false
   },
   "mk-barbell-front-rack-step-up-knee-drive": {
@@ -1673,17 +1658,15 @@
    "videoTiming": false
   },
   "mk-barbell-lunge": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "ec186176a51b597b",
-   "meanAngle": 10.7568,
+   "meanAngle": 1.3047,
    "optical": null,
-   "p95Angle": 24.249,
-   "peak": 0.603,
-   "rmsDemand": 45.9167,
-   "rmsReserve": 4.5569,
-   "rootForce": 40.0476,
+   "p95Angle": 2.9517,
+   "peak": 0.5004,
+   "rmsDemand": 44.3348,
+   "rmsReserve": 6.3397,
+   "rootForce": 40.47,
    "videoTiming": false
   },
   "mk-barbell-muscle-snatch": {
@@ -1747,17 +1730,15 @@
    "videoTiming": false
   },
   "mk-barbell-reverse-lunge": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "06fb0a5f9227498a",
-   "meanAngle": 10.7124,
+   "meanAngle": 1.1853,
    "optical": null,
-   "p95Angle": 24.249,
-   "peak": 0.5706,
-   "rmsDemand": 46.7265,
-   "rmsReserve": 4.6388,
-   "rootForce": 26.7848,
+   "p95Angle": 2.6224,
+   "peak": 0.4914,
+   "rmsDemand": 44.227,
+   "rmsReserve": 6.3436,
+   "rootForce": 26.9773,
    "videoTiming": false
   },
   "mk-barbell-shrug": {
@@ -1809,31 +1790,27 @@
    "videoTiming": false
   },
   "mk-barbell-split-squat": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "8661db666f7227aa",
-   "meanAngle": 10.4771,
+   "meanAngle": 1.7642,
    "optical": null,
-   "p95Angle": 24.1941,
-   "peak": 0.5649,
-   "rmsDemand": 55.7273,
-   "rmsReserve": 4.6567,
-   "rootForce": 2.8388,
+   "p95Angle": 5.1068,
+   "peak": 0.4942,
+   "rmsDemand": 51.0255,
+   "rmsReserve": 6.8179,
+   "rootForce": 3.7802,
    "videoTiming": false
   },
   "mk-barbell-step-up-knee-drive": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "99b0dc2a2ab88f61",
-   "meanAngle": 10.8191,
+   "meanAngle": 0.9808,
    "optical": null,
-   "p95Angle": 24.2411,
-   "peak": 0.5911,
-   "rmsDemand": 45.0921,
-   "rmsReserve": 4.1627,
-   "rootForce": 26.0724,
+   "p95Angle": 2.5983,
+   "peak": 0.5908,
+   "rmsDemand": 41.5316,
+   "rmsReserve": 5.6243,
+   "rootForce": 27.7997,
    "videoTiming": false
   },
   "mk-barbell-stiff-leg-deadlifts": {
@@ -1873,17 +1850,15 @@
    "videoTiming": false
   },
   "mk-barbell-walking-lunge": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "8c4e23599c212b44",
-   "meanAngle": 10.7695,
+   "meanAngle": 1.6442,
    "optical": null,
-   "p95Angle": 24.5007,
-   "peak": 0.5924,
-   "rmsDemand": 46.3553,
-   "rmsReserve": 4.9581,
-   "rootForce": 17.633,
+   "p95Angle": 4.9252,
+   "peak": 0.5169,
+   "rmsDemand": 43.8061,
+   "rmsReserve": 6.5093,
+   "rootForce": 17.6356,
    "videoTiming": false
   },
   "mk-barbell-wrist-curl": {
@@ -2151,17 +2126,15 @@
    "videoTiming": false
   },
   "mk-breaststroke-swim": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "64a4f0a3aba90e3f",
    "meanAngle": 0.9492,
    "optical": null,
    "p95Angle": 2.6424,
-   "peak": 0.7216,
-   "rmsDemand": 64.5065,
-   "rmsReserve": 19.8644,
-   "rootForce": 827.0034,
+   "peak": 0.5242,
+   "rmsDemand": 24.5744,
+   "rmsReserve": 4.7819,
+   "rootForce": 61.2217,
    "videoTiming": false
   },
   "mk-broad-jump": {
@@ -2189,17 +2162,15 @@
    "videoTiming": false
   },
   "mk-butterfly-swim": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "c05133a15c2ca742",
    "meanAngle": 2.1641,
    "optical": null,
    "p95Angle": 1.7592,
-   "peak": 0.7503,
-   "rmsDemand": 65.4863,
-   "rmsReserve": 28.4993,
-   "rootForce": 829.8148,
+   "peak": 0.6734,
+   "rmsDemand": 37.062,
+   "rmsReserve": 19.5511,
+   "rootForce": 80.3108,
    "videoTiming": false
   },
   "mk-cable-30-degree-shrug": {
@@ -3057,13 +3028,13 @@
   "mk-dumbbell-bulgarian-split-squat": {
    "excluded": [],
    "fingerprint": "6f30e54de4f10f88",
-   "meanAngle": 1.6693,
+   "meanAngle": 1.839,
    "optical": null,
-   "p95Angle": 3.3927,
-   "peak": 0.6881,
-   "rmsDemand": 55.5535,
-   "rmsReserve": 6.3306,
-   "rootForce": 12.2566,
+   "p95Angle": 4.5019,
+   "peak": 0.7502,
+   "rmsDemand": 54.6176,
+   "rmsReserve": 6.398,
+   "rootForce": 12.3965,
    "videoTiming": false
   },
   "mk-dumbbell-close-grip-push-up": {
@@ -3847,17 +3818,15 @@
    "videoTiming": false
   },
   "mk-dumbbell-turkish-get-up": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "566be708627de9ac",
-   "meanAngle": 1.4024,
+   "meanAngle": 1.1269,
    "optical": null,
-   "p95Angle": 3.2783,
-   "peak": 0.9999,
-   "rmsDemand": 35.0175,
-   "rmsReserve": 8.1864,
-   "rootForce": 614.554,
+   "p95Angle": 3.2914,
+   "peak": 1.0,
+   "rmsDemand": 49.9437,
+   "rmsReserve": 9.0146,
+   "rootForce": 95.9044,
    "videoTiming": false
   },
   "mk-dumbbell-upright-row": {
@@ -4017,17 +3986,15 @@
    "videoTiming": false
   },
   "mk-freestyle-swim": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "6a4dcfe7d71bdf83",
    "meanAngle": 1.975,
    "optical": null,
    "p95Angle": 1.7591,
-   "peak": 0.7233,
-   "rmsDemand": 64.968,
-   "rmsReserve": 27.006,
-   "rootForce": 828.4807,
+   "peak": 0.6779,
+   "rmsDemand": 36.1767,
+   "rmsReserve": 17.2027,
+   "rootForce": 75.2138,
    "videoTiming": false
   },
   "mk-frog-pump": {
@@ -4763,17 +4730,15 @@
    "videoTiming": false
   },
   "mk-kettlebell-turkish-get-up": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "e31c3d0338395ed8",
-   "meanAngle": 1.4024,
+   "meanAngle": 1.1269,
    "optical": null,
-   "p95Angle": 3.2783,
+   "p95Angle": 3.2914,
    "peak": 1.0,
-   "rmsDemand": 36.5374,
-   "rmsReserve": 8.7472,
-   "rootForce": 635.8747,
+   "rmsDemand": 52.0596,
+   "rmsReserve": 9.2273,
+   "rootForce": 100.6468,
    "videoTiming": false
   },
   "mk-kettlebell-walking-lunges": {
@@ -4791,13 +4756,13 @@
   "mk-kettlebell-windmill": {
    "excluded": [],
    "fingerprint": "2ce91d7d4c5f54e4",
-   "meanAngle": 1.6578,
+   "meanAngle": 1.6569,
    "optical": null,
-   "p95Angle": 2.3455,
-   "peak": 0.6566,
-   "rmsDemand": 59.2344,
-   "rmsReserve": 9.3279,
-   "rootForce": 5.3495,
+   "p95Angle": 2.3636,
+   "peak": 0.6202,
+   "rmsDemand": 60.8778,
+   "rmsReserve": 13.4839,
+   "rootForce": 6.6884,
    "videoTiming": false
   },
   "mk-kickstand-dumbbell-romanian-deadlift": {
@@ -5677,17 +5642,15 @@
    "videoTiming": false
   },
   "mk-prone-y-t-raises": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "7cfbf7427d339a52",
-   "meanAngle": 5.197,
+   "meanAngle": 1.5924,
    "optical": null,
-   "p95Angle": 25.6848,
-   "peak": 0.7176,
-   "rmsDemand": 67.0631,
-   "rmsReserve": 19.4804,
-   "rootForce": 3.3153,
+   "p95Angle": 3.3032,
+   "peak": 0.7077,
+   "rmsDemand": 64.6768,
+   "rmsReserve": 16.4459,
+   "rootForce": 3.9461,
    "videoTiming": false
   },
   "mk-prying-goblet-squat": {
@@ -6255,17 +6218,15 @@
    "videoTiming": false
   },
   "mk-single-leg-back-extension": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "5a4ed583ebe76668",
-   "meanAngle": 2.4097,
+   "meanAngle": 0.8336,
    "optical": null,
-   "p95Angle": 19.491,
-   "peak": 0.6382,
-   "rmsDemand": 49.5498,
-   "rmsReserve": 13.942,
-   "rootForce": 17.7116,
+   "p95Angle": 3.3366,
+   "peak": 0.6342,
+   "rmsDemand": 48.7829,
+   "rmsReserve": 9.1034,
+   "rootForce": 9.4444,
    "videoTiming": false
   },
   "mk-single-leg-balance": {
@@ -6293,17 +6254,15 @@
    "videoTiming": false
   },
   "mk-single-leg-barbell-squat": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "d2597489721aa803",
-   "meanAngle": 10.8623,
+   "meanAngle": 2.0495,
    "optical": null,
-   "p95Angle": 24.2183,
-   "peak": 0.6846,
-   "rmsDemand": 61.5806,
-   "rmsReserve": 7.9842,
-   "rootForce": 9.0846,
+   "p95Angle": 4.8796,
+   "peak": 0.7042,
+   "rmsDemand": 58.8631,
+   "rmsReserve": 9.581,
+   "rootForce": 9.4801,
    "videoTiming": false
   },
   "mk-single-leg-bound": {
@@ -6511,31 +6470,27 @@
    "videoTiming": false
   },
   "mk-smith-machine-bulgarian-split-squat": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "a88d9199190fc369",
-   "meanAngle": 10.8791,
+   "meanAngle": 2.0648,
    "optical": null,
-   "p95Angle": 24.1866,
-   "peak": 0.7023,
-   "rmsDemand": 60.2074,
-   "rmsReserve": 7.7931,
-   "rootForce": 12.9929,
+   "p95Angle": 4.833,
+   "peak": 0.7,
+   "rmsDemand": 56.4747,
+   "rmsReserve": 9.1862,
+   "rootForce": 13.5139,
    "videoTiming": false
   },
   "mk-smith-machine-calf-raise": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "3ae2831623fcfe76",
-   "meanAngle": 10.9084,
+   "meanAngle": 1.089,
    "optical": null,
-   "p95Angle": 24.1557,
-   "peak": 0.5665,
-   "rmsDemand": 28.0188,
-   "rmsReserve": 3.1875,
-   "rootForce": 2.5195,
+   "p95Angle": 2.7838,
+   "peak": 0.4256,
+   "rmsDemand": 22.5147,
+   "rmsReserve": 5.0447,
+   "rootForce": 2.5016,
    "videoTiming": false
   },
   "mk-smith-machine-close-grip-bench-press": {
@@ -6707,17 +6662,16 @@
    "videoTiming": false
   },
   "mk-spiderman-stretch": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "0ec766c03c0c7398",
-   "meanAngle": 4.8331,
+   "meanAngle": 1.4232,
    "optical": null,
-   "p95Angle": 37.2065,
-   "peak": 0.3239,
-   "rmsDemand": 27.3383,
-   "rmsReserve": 2.1933,
-   "rootForce": 0.1162,
+   "p95Angle": 9.9789,
+   "peak": 0.7932,
+   "pelvisRegistrationDegrees": 36,
+   "rmsDemand": 35.3711,
+   "rmsReserve": 1.9936,
+   "rootForce": 0.1148,
    "videoTiming": false
   },
   "mk-split-jerk": {
@@ -7023,13 +6977,13 @@
   "mk-suspension-assisted-single-leg-squat": {
    "excluded": [],
    "fingerprint": "3cf9b11a48517102",
-   "meanAngle": 1.0845,
+   "meanAngle": 0.9186,
    "optical": null,
-   "p95Angle": 2.9643,
-   "peak": 0.6437,
-   "rmsDemand": 48.3006,
-   "rmsReserve": 4.055,
-   "rootForce": 7.2004,
+   "p95Angle": 2.931,
+   "peak": 0.6801,
+   "rmsDemand": 52.8789,
+   "rmsReserve": 5.9406,
+   "rootForce": 9.5282,
    "videoTiming": false
   },
   "mk-suspension-atomic-push-up": {
@@ -7047,13 +7001,13 @@
   "mk-suspension-biceps-curl": {
    "excluded": [],
    "fingerprint": "5b04cff5d3a02c88",
-   "meanAngle": 1.8931,
+   "meanAngle": 1.7453,
    "optical": null,
    "p95Angle": 4.0916,
-   "peak": 0.3177,
-   "rmsDemand": 28.2662,
-   "rmsReserve": 1.4133,
-   "rootForce": 81.0918,
+   "peak": 0.3409,
+   "rmsDemand": 28.4675,
+   "rmsReserve": 1.3987,
+   "rootForce": 81.1068,
    "videoTiming": false
   },
   "mk-suspension-body-saw": {
@@ -7095,13 +7049,13 @@
   "mk-suspension-chest-press": {
    "excluded": [],
    "fingerprint": "f23ee942aa4319aa",
-   "meanAngle": 0.8712,
+   "meanAngle": 0.8764,
    "optical": null,
    "p95Angle": 2.0289,
-   "peak": 0.6609,
-   "rmsDemand": 51.7214,
-   "rmsReserve": 4.863,
-   "rootForce": 99.7895,
+   "peak": 0.6596,
+   "rmsDemand": 51.5395,
+   "rmsReserve": 4.8151,
+   "rootForce": 99.5745,
    "videoTiming": false
   },
   "mk-suspension-chest-stretch": {
@@ -7311,13 +7265,13 @@
   "mk-suspension-lunge": {
    "excluded": [],
    "fingerprint": "7e4755276001445f",
-   "meanAngle": 0.5999,
+   "meanAngle": 0.6421,
    "optical": null,
-   "p95Angle": 1.9829,
-   "peak": 0.5695,
-   "rmsDemand": 50.4988,
-   "rmsReserve": 3.3532,
-   "rootForce": 2.9875,
+   "p95Angle": 2.255,
+   "peak": 0.5773,
+   "rmsDemand": 49.1883,
+   "rmsReserve": 3.4417,
+   "rootForce": 3.8032,
    "videoTiming": false
   },
   "mk-suspension-mountain-climber": {
@@ -7561,45 +7515,39 @@
    "videoTiming": false
   },
   "mk-swim-kick-drill": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "181c0d7a7d93c89f",
    "meanAngle": 0.9341,
    "optical": null,
    "p95Angle": 1.7588,
-   "peak": 0.7071,
-   "rmsDemand": 69.1602,
-   "rmsReserve": 20.0422,
-   "rootForce": 826.6394,
+   "peak": 0.34,
+   "rmsDemand": 23.099,
+   "rmsReserve": 1.9069,
+   "rootForce": 43.2992,
    "videoTiming": false
   },
   "mk-swim-pull-drill": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "e0f85c2004fca471",
    "meanAngle": 1.6208,
    "optical": null,
    "p95Angle": 1.0068,
-   "peak": 0.7233,
-   "rmsDemand": 65.0117,
-   "rmsReserve": 27.0318,
-   "rootForce": 828.5055,
+   "peak": 0.6782,
+   "rmsDemand": 35.9232,
+   "rmsReserve": 17.2194,
+   "rootForce": 51.7167,
    "videoTiming": false
   },
   "mk-swim-sprint-intervals": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "7162a8eddaecb2aa",
    "meanAngle": 2.0627,
    "optical": null,
    "p95Angle": 1.7591,
-   "peak": 0.7263,
-   "rmsDemand": 67.6762,
-   "rmsReserve": 29.8032,
-   "rootForce": 830.5352,
+   "peak": 0.6821,
+   "rmsDemand": 40.0829,
+   "rmsReserve": 19.1877,
+   "rootForce": 83.6245,
    "videoTiming": false
   },
   "mk-tate-press": {
@@ -7675,17 +7623,15 @@
    "videoTiming": false
   },
   "mk-toes-to-bar": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "7642eef6305405bc",
-   "meanAngle": 2.8648,
+   "meanAngle": 2.2701,
    "optical": null,
-   "p95Angle": 19.6083,
-   "peak": 0.6394,
-   "rmsDemand": 30.1078,
-   "rmsReserve": 10.0602,
-   "rootForce": 22.9785,
+   "p95Angle": 7.1131,
+   "peak": 1.0,
+   "rmsDemand": 37.1869,
+   "rmsReserve": 10.4488,
+   "rootForce": 25.7721,
    "videoTiming": false
   },
   "mk-towel-doorframe-row": {
@@ -7797,17 +7743,15 @@
    "videoTiming": false
   },
   "mk-turkish-get-up": {
-   "excluded": [
-    "support"
-   ],
+   "excluded": [],
    "fingerprint": "3a103db5afe256b4",
-   "meanAngle": 1.3961,
+   "meanAngle": 1.1258,
    "optical": null,
-   "p95Angle": 3.2699,
+   "p95Angle": 3.2916,
    "peak": 1.0,
-   "rmsDemand": 35.6014,
-   "rmsReserve": 8.2591,
-   "rootForce": 644.4033,
+   "rmsDemand": 52.0912,
+   "rmsReserve": 9.1873,
+   "rootForce": 97.6408,
    "videoTiming": false
   },
   "mk-two-arm-kettlebell-military-press": {
@@ -8027,17 +7971,16 @@
    "videoTiming": false
   },
   "mk-worlds-greatest-stretch": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "52bde95e5e1d3857",
-   "meanAngle": 4.7718,
+   "meanAngle": 1.3509,
    "optical": null,
-   "p95Angle": 37.2065,
-   "peak": 0.5602,
-   "rmsDemand": 35.7228,
-   "rmsReserve": 15.8458,
-   "rootForce": 4.3599,
+   "p95Angle": 9.9789,
+   "peak": 0.4994,
+   "pelvisRegistrationDegrees": 36,
+   "rmsDemand": 33.2808,
+   "rmsReserve": 13.5315,
+   "rootForce": 4.0778,
    "videoTiming": false
   },
   "mk-wrist-roller": {
@@ -8449,17 +8392,15 @@
    "videoTiming": false
   },
   "squat": {
-   "excluded": [
-    "pose"
-   ],
+   "excluded": [],
    "fingerprint": "22b47b7f472c57dd",
-   "meanAngle": 10.5098,
+   "meanAngle": 2.7502,
    "optical": null,
-   "p95Angle": 24.2486,
-   "peak": 0.6559,
-   "rmsDemand": 45.8489,
-   "rmsReserve": 7.0172,
-   "rootForce": 3.0584,
+   "p95Angle": 10.9249,
+   "peak": 0.6314,
+   "rmsDemand": 42.419,
+   "rmsReserve": 8.7841,
+   "rootForce": 3.12,
    "videoTiming": false
   },
   "standing-calf-raise": {

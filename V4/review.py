@@ -3,6 +3,7 @@ import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
+from reference_data import review_data
 from pathlib import Path
 
 
@@ -33,14 +34,11 @@ class Review(SimpleHTTPRequestHandler):
     def do_GET(self):
         route = self.path.partition("?")[0]
         if route == "/human-matches":
-            rows = json.loads(Path(__file__).with_name("video_comparison.json").read_text())["videos"]
+            rows, _ = review_data()
             results = {}
-            for key,row in rows.items():
-                recipe = row['recipe']
-                url = row["video"]
-                if not url.startswith("https://wger.de/media/exercise-video/"):
-                    raise ValueError("Unexpected reference host")
-                results[key] = dict(row, title=recipe.removeprefix("mk-").replace("-", " ").title(), url=url)
+            for key, row in rows.items():
+                recipe = row["recipe"]
+                results[key] = dict(row, title=recipe.removeprefix("mk-").replace("-", " ").title(), url=row["video"])
             body = json.dumps(results).encode()
             mime = "application/json"
         elif route in ("/human","/review"):

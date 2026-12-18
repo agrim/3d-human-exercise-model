@@ -32,9 +32,9 @@ if(human){
   $('h1').textContent='Human movement review';
   $('#switch').href='/review';
   $('#switch').textContent='MoveKit previews';
-  $('#load').textContent='Load wger video';
+  $('#load').textContent='Load video';
   $('section+section h2').textContent='Human demonstration';
-  $('p:last-of-type').innerHTML='Reference footage from <a href="https://wger.de">wger</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Joint estimates from single-camera video · <a href="ATTRIBUTION.md">Anatomy credits</a>';
+  $('p:last-of-type').innerHTML='Public-domain footage via DVIDS. Use of DoD imagery does not imply endorsement. Other recordings from <a href="https://wger.de">wger</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Joint estimates from single-camera video · <a href="ATTRIBUTION.md">Anatomy credits</a>';
 }
 const list=$('select'), video=$('video'), seek=$('input'), play=$('#play'), status=$('[role=status]');
 const read=async(path,bytes=false)=>{
@@ -46,7 +46,7 @@ async function setup(){
   const [catalog,...assets]=await Promise.all([read(human?'human-matches':'matches'),read('model.json'),read('vertices.bin',true),read('indices.bin',true),read('equipment.json')]);
   const atlas=new Atlas($('canvas'),...assets);
   for(const [key,item] of Object.entries(catalog).sort((a,b)=>a[1].title.localeCompare(b[1].title)))
-    list.add(new Option(item.title+' · '+key,key));
+    list.add(new Option(item.title+' · '+(human?item.provider+' ':'')+key+(item.fitted?' · Fitted':''),key));
   let first=null,last=null,raf=0,origin=0,offset=0;
   function pause(){
     cancelAnimationFrame(raf);raf=0;play.textContent='Play';video.pause();
@@ -75,12 +75,17 @@ async function setup(){
     atlas.setClip(clip);draw(0);
     list.disabled=play.disabled=seek.disabled=$('#load').disabled=false;
     const row=catalog[list.value];
-    status.textContent=human?'Load the public video from wger to compare.':'Local model ready. Loading a preview contacts MoveKit.';
+    status.textContent=human?'Load a public demonstration to compare.':'Local model ready. Loading a preview contacts MoveKit.';
     if(human){
+      $('section+section h2').textContent=row.fitted?'Human demonstration · Timing source':'Human demonstration';
+      $('#load').textContent='Load '+row.provider+' video';
       const summary=row.cycles?
          row.cycles+' tracked cycles · '+row.angle+' · '+row.videoSeconds+' s median vs '+row.modelSeconds+' s authored · '+row.videoRange+'° vs '+row.modelRange+'°'+(row.rangeFlag?' · Check range and camera angle':''):
          'Manual comparison · '+row.reason;
-      $('#detail').textContent=row.author+' via wger · '+summary+'. Variations in equipment, technique or view may affect the comparison.';
+      $('#detail').textContent=row.author+' via '+row.provider+' · '+summary+'. Variations in equipment, technique or view may affect the comparison.';
+      const source=document.createElement('a');
+      source.href=row.source;source.target='_blank';source.rel='noopener';source.textContent='Original recording';
+      $('#detail').append(' ',source);
     }
   };
   $('#load').onclick=()=>{
@@ -119,7 +124,7 @@ async function setup(){
     play.textContent='Pause';raf=requestAnimationFrame(tick);
   };
   new ResizeObserver(()=>{if(atlas.clip)atlas.draw()}).observe($('canvas'));
-  list.value=human?'119':'122';await list.onchange();
+  list.value=human?'d3':'122';await list.onchange();
 }
 setup().catch(error=>{status.textContent=error.message});
 </script></html>

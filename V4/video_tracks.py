@@ -1,12 +1,14 @@
-"""Local, pose measurements of licensed wger videos. No video is shipped."""
+"""Local pose measurements from wger and public-domain DVIDS videos. No video is shipped."""
 
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 from urllib.request import urlopen
 
 import numpy as np
+from reference_data import recordings
 
 
 def track(model, path):
@@ -56,12 +58,13 @@ def references():
     ]
 
 
-def extract(folder, fetch=False):
+def extract(folder, fetch=False, extended=False):
     cache = folder / "skeletons"
     cache.mkdir(parents=True, exist_ok=True)
     (folder / "videos").mkdir(exist_ok=True)
-    for key, row in references().items():
-        if not key.isdigit():
+    rows = recordings() if extended else references()
+    for key, row in rows.items():
+        if not re.fullmatch(r"[wd]?[0-9]+", key):
             raise ValueError(key)
         movie = folder / "videos" / f"{key}.mp4"
         out = cache / (movie.stem + ".npz")
@@ -69,7 +72,12 @@ def extract(folder, fetch=False):
             continue
         if not movie.exists() and fetch:
             url = row["video"]
-            if not url.startswith("https://wger.de/media/exercise-video/"):
+            if not url.startswith(
+                (
+                    "https://wger.de/media/exercise-video/",
+                    "https://d34w7g4gy10iej.cloudfront.net/video/",
+                )
+            ):
                 raise ValueError(url)
             with urlopen(url, timeout=90) as response:
                 data = response.read(64 * 1024 * 1024)
@@ -89,7 +97,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("folder", type=Path)
     parser.add_argument(
-        "--fetch", action="store_true", help="Download missing wger source files"
+        "--fetch", action="store_true", help="Download missing source files"
+    )
+    parser.add_argument(
+        "--extended",
+        action="store_true",
+        help="Use the combined DVIDS and wger inventory",
     )
     args = parser.parse_args()
-    extract(args.folder, args.fetch)
+    extract(args.folder, args.fetch, args.extended)

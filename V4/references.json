@@ -1,0 +1,1613 @@
+{
+ "d3": {
+  "source": "https://www.dvidshub.net/video/548426/barbell-back-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808542/DOD_104808542-1024x576-1769k.mp4",
+  "sha256": "a2b4ceeaaa71f951c5ea363567220db7e5261a0d3143a13d7cda423490e9ef40",
+  "recipe": "squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d4": {
+  "source": "https://www.dvidshub.net/video/548428/barbell-bulgarian-split-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808550/DOD_104808550-1024x576-1769k.mp4",
+  "sha256": "79b91af3320b3aaa204cf59f6478230a8293a87dfa2ae145ecb928d11d0ca537",
+  "recipe": "mk-barbell-bulgarian-split-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d5": {
+  "source": "https://www.dvidshub.net/video/548431/barbell-deadlift",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808562/DOD_104808562-1024x576-1769k.mp4",
+  "sha256": "e9fc05fcfc6845b2664a207a5a4a23466e18274c5967127da101dfad0e645390",
+  "recipe": "deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d6": {
+  "source": "https://www.dvidshub.net/video/548433/barbell-front-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808597/DOD_104808597-1024x576-1769k.mp4",
+  "sha256": "8a97cbed561aa3580571e6bd57d7f5298cd5eb604f4264a681236e6a5c041ef9",
+  "recipe": "front-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d8": {
+  "source": "https://www.dvidshub.net/video/548437/barbell-romanian-deadlift",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808616/DOD_104808616-1024x576-1769k.mp4",
+  "sha256": "c98bf01435a77571bbe19ac15fe1c5fc7eefd9fe17f38a4b66b589b9a079e6b1",
+  "recipe": "romanian-deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d9": {
+  "source": "https://www.dvidshub.net/video/548441/barbell-split-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808620/DOD_104808620-1024x576-1769k.mp4",
+  "sha256": "47bd25d7195abacf6593579fcafa2fa2f92849df3a6aa15b03c5a935d18ba9a8",
+  "recipe": "mk-barbell-split-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d10": {
+  "source": "https://www.dvidshub.net/video/548450/dumbbell-bulgarian-split-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808692/DOD_104808692-1024x576-1769k.mp4",
+  "sha256": "0ae88edc69d7a16372568bba303c0d12ec6b954cfd9d84f7fc74a40966754406",
+  "recipe": "mk-dumbbell-bulgarian-split-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d12": {
+  "source": "https://www.dvidshub.net/video/548459/dumbbell-romanian-deadlift",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104808713/DOD_104808713-1024x576-1769k.mp4",
+  "sha256": "5d51156267a8689e5d5b08521821548e8f52bd0fc56c0464344b9b66985c610a",
+  "recipe": "dumbbell-romanian-deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d16": {
+  "source": "https://www.dvidshub.net/video/548726/hexbar-deadlift",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104811548/DOD_104811548-1024x576-1769k.mp4",
+  "sha256": "b34fa14d2a33b94af071a783d47fe35ae0a0193acaba429e0b2a1de41d657321",
+  "recipe": "trap-bar-deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d18": {
+  "source": "https://www.dvidshub.net/video/548733/kettlebell-goblet-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104811558/DOD_104811558-1024x576-1769k.mp4",
+  "sha256": "1e097957afa04b715877f1d9e251e12ded3b519b37607ceee1e30d7eabe9eb57",
+  "recipe": "goblet-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d21": {
+  "source": "https://www.dvidshub.net/video/548744/kettlebell-swing",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104811572/DOD_104811572-1024x576-1769k.mp4",
+  "sha256": "8689b913deda2aeb0139fbf750343fb75be6e8624936f541d3eb15abbe0d3ec7",
+  "recipe": "kettlebell-swing",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d25": {
+  "source": "https://www.dvidshub.net/video/548825/trx-single-leg-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104812016/DOD_104812016-1024x576-1769k.mp4",
+  "sha256": "ed6598e2aadfa70883dcf6d020758a73fa66fdf182d91448b7cd5658f31391af",
+  "recipe": "mk-suspension-assisted-single-leg-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d27": {
+  "source": "https://www.dvidshub.net/video/549282/barbell-forward-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104816382/DOD_104816382-1024x576-1769k.mp4",
+  "sha256": "4f2cfee194e71074c4e75c0242dd869d081930f0b9ca3ca17277c435b3272622",
+  "recipe": "mk-barbell-forward-lunges",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d29": {
+  "source": "https://www.dvidshub.net/video/549287/barbell-reverse-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104816408/DOD_104816408-1024x576-1769k.mp4",
+  "sha256": "b47acc1c881b853c36bc45432a74e3654aefe26cea4257ff4aebb0c4f69c57ea",
+  "recipe": "mk-barbell-reverse-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d32": {
+  "source": "https://www.dvidshub.net/video/549290/dumbbell-lateral-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104816438/DOD_104816438-1024x576-1769k.mp4",
+  "sha256": "05f0374b191efc1d268868d5dd2817d64320b5dc08173469af0b1b638da1966b",
+  "recipe": "mk-dumbbell-lateral-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d34": {
+  "source": "https://www.dvidshub.net/video/549334/dumbbell-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104816902/DOD_104816902-1024x576-1769k.mp4",
+  "sha256": "2265fea7b08b9d2974173acb6f137a193227049e154f8fe2a5e5e21e44648d25",
+  "recipe": "mk-dumbbell-alternating-forward-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d35": {
+  "source": "https://www.dvidshub.net/video/549336/dumbbell-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104816910/DOD_104816910-1024x576-1769k.mp4",
+  "sha256": "3563ee6bdeeca3c6401b00a4ba15384ee5a28ed059ce7d03ddcde52355af3a3f",
+  "recipe": "mk-dumbbell-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d39": {
+  "source": "https://www.dvidshub.net/video/549351/prisoner-squat-jump",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104817003/DOD_104817003-640x360-691k.mp4",
+  "sha256": "ec5d145a979b85c019c703e1026963cdeded55124cdc47b350ab77601b27da21",
+  "recipe": "mk-jump-squats",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d49": {
+  "source": "https://www.dvidshub.net/video/550429/box-jump",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104829403/DOD_104829403-1024x576-1769k.mp4",
+  "sha256": "13a239987128e4c0e2798f3d79e7397c4cf7e31fbc0b63624bdb0c9adbd337be",
+  "recipe": "mk-box-jump",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d55": {
+  "source": "https://www.dvidshub.net/video/551038/dumbbell-single-leg-step-down",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104836141/DOD_104836141-1024x576-1769k.mp4",
+  "sha256": "8f89ffa57c1bb9293b2f55b2e7b32436f354afb4a8197b2bcd5d6b17aa7d7a44",
+  "recipe": "mk-single-leg-step-down",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d63": {
+  "source": "https://www.dvidshub.net/video/551142/single-leg-bound-hold",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104837406/DOD_104837406-1024x576-1769k.mp4",
+  "sha256": "a37d9a15e445e84818d9316c8a7f8282f1e70032facbed35bb4aceb12ddcfdee",
+  "recipe": "mk-single-leg-bound",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d71": {
+  "source": "https://www.dvidshub.net/video/551163/trx-hip-hinge-single-leg",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104837685/DOD_104837685-1024x576-1769k.mp4",
+  "sha256": "b1c2dcc6b13e0f5d9b0c154bc501942141389001882d56d280803c1f715fb90a",
+  "recipe": "mk-suspension-assisted-single-leg-hinge",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d72": {
+  "source": "https://www.dvidshub.net/video/551166/trx-hip-hinge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104837700/DOD_104837700-1024x576-1769k.mp4",
+  "sha256": "08867d62f46a4410b316a2ecaade1eba299b0da17ecfa06a5ecf35be10366cb3",
+  "recipe": "mk-suspension-assisted-hip-hinge",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d73": {
+  "source": "https://www.dvidshub.net/video/551169/trx-jump-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104837733/DOD_104837733-1024x576-1769k.mp4",
+  "sha256": "d395acd8f7627e6e33a093def8c94662f4908fbf0bf6a37ac247fc7300b3a33a",
+  "recipe": "mk-suspension-assisted-jump-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d74": {
+  "source": "https://www.dvidshub.net/video/551361/bear-crawl",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104840691/DOD_104840691-1024x576-1769k.mp4",
+  "sha256": "6928e1b33e548453e166abc1ab6fd30e46e5d440243735957bbf30758917e163",
+  "recipe": "bear-crawl",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d78": {
+  "source": "https://www.dvidshub.net/video/551381/frontal-leg-swing",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104840801/DOD_104840801-1024x576-1769k.mp4",
+  "sha256": "a936684973411c674f86fb7cc1f8003137593c6aafa223df6b1b8ad46f60a967",
+  "recipe": "mk-leg-swings",
+  "angle": "spread",
+  "license": "Public domain"
+ },
+ "d88": {
+  "source": "https://www.dvidshub.net/video/551823/sagittal-leg-swing",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849745/DOD_104849745-1024x576-1769k.mp4",
+  "sha256": "e83a3839c93618c8bc3bdeddfb9cb392defb49101220de0566a11db4de62af8f",
+  "recipe": "mk-leg-swings-front-to-back",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d89": {
+  "source": "https://www.dvidshub.net/video/551827/single-leg-balance",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849764/DOD_104849764-1024x576-1769k.mp4",
+  "sha256": "da0b970fd798960c8e326547b067ade4bc4b8d980bd44c7bf9ee3d76b99560bd",
+  "recipe": "mk-single-leg-balance",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d90": {
+  "source": "https://www.dvidshub.net/video/551828/spiderman",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849765/DOD_104849765-1024x576-1769k.mp4",
+  "sha256": "3a3ff470a0c8cd8ed1a7ed7b49f585fa453b000fcd75f3c4ecfd31a0cf4f3fd0",
+  "recipe": "mk-spiderman-stretch",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d92": {
+  "source": "https://www.dvidshub.net/video/551832/stationary-forward-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849799/DOD_104849799-1024x576-1769k.mp4",
+  "sha256": "e0d458cf10020a36ca44c5b2031f2edc12214a00d14ea21868603254f6c4e0ae",
+  "recipe": "lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d93": {
+  "source": "https://www.dvidshub.net/video/551833/stationary-reverse-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849830/DOD_104849830-1024x576-1769k.mp4",
+  "sha256": "fb564598f5184e4539b893ca0ffd516c0b731148296603dca79a70fa86f7f830",
+  "recipe": "reverse-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d95": {
+  "source": "https://www.dvidshub.net/video/551841/supine-straight-leg-raise",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849850/DOD_104849850-1024x576-1769k.mp4",
+  "sha256": "bd716bc74761b5ee339b811eb6cf6659ed35ea743d177cb8301e28f77740e9b2",
+  "recipe": "mk-lying-straight-leg-raise",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d99": {
+  "source": "https://www.dvidshub.net/video/551850/walking-knee-hug",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849868/DOD_104849868-1024x576-1769k.mp4",
+  "sha256": "b7a9bba897660269f2df5efc51f12094c0b9d282c4d9fb926484cf673d8f11bd",
+  "recipe": "mk-walking-knee-hugs",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d102": {
+  "source": "https://www.dvidshub.net/video/551862/walking-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849907/DOD_104849907-1024x576-1769k.mp4",
+  "sha256": "26146ded2efc114294f221fcada8d744b0cdad484aa9853ecdbba96dd351efd9",
+  "recipe": "walking-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d106": {
+  "source": "https://www.dvidshub.net/video/558574/high-knees",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1710/DOD_104966749/DOD_104966749-1024x576-1769k.mp4",
+  "sha256": "b4daab12d7946738e4bd4819248b9b942d2de9fe839f5c775affa8e8c5e86cd5",
+  "recipe": "mk-high-knees-running",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d107": {
+  "source": "https://www.dvidshub.net/video/558587/mountain-climbers",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1710/DOD_104966777/DOD_104966777-1024x576-1769k.mp4",
+  "sha256": "c792337cc2b8625d02db8e3f5013bdba74e9f7d33dea392937409322b1f70df3",
+  "recipe": "mountain-climber",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d115": {
+  "source": "https://www.dvidshub.net/video/636838/band-tricep-kickback",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106173355/DOD_106173355-1024x576-1769k.mp4",
+  "sha256": "2e1a14282150b7098cb6ca40f3d0229a18c9b5ac006a4e6de656e3a41bf1e35e",
+  "recipe": "mk-band-tricep-kickbacks",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d116": {
+  "source": "https://www.dvidshub.net/video/636919/dumbbel-arnold-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106174432/DOD_106174432-1024x576-1769k.mp4",
+  "sha256": "006e47d905ca9dffe211bb3f394a1e478d0f7b1d45dc42356386c12271fbcc76",
+  "recipe": "arnold-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d117": {
+  "source": "https://www.dvidshub.net/video/636920/dumbbell-bench-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106174433/DOD_106174433-1024x576-1769k.mp4",
+  "sha256": "c4ca7b08e652ac7b9a6e17649a57f0715f701701d0661a20d7827904b53e8da7",
+  "recipe": "dumbbell-bench-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d118": {
+  "source": "https://www.dvidshub.net/video/636921/dumbbell-bent-over-rows",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106174434/DOD_106174434-1024x576-1769k.mp4",
+  "sha256": "417d4011bb689706f2d7a2cce884a901495d035699718993e240787e61b1556b",
+  "recipe": "mk-dumbbell-neutral-grip-bent-over-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d119": {
+  "source": "https://www.dvidshub.net/video/636927/dumbbell-incline-bench-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106174446/DOD_106174446-1024x576-1769k.mp4",
+  "sha256": "cd1077e567ea632203aaa4def373810bc6d1ed1df4ceeb0ab4953783a34b16be",
+  "recipe": "incline-dumbbell-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d122": {
+  "source": "https://www.dvidshub.net/video/638178/kettlebell-military-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106190640/DOD_106190640-1024x576-1769k.mp4",
+  "sha256": "57f6ae76760c80519a9ca5fe92b062f8f1e48c8cc3b9667c285f7d2605416356",
+  "recipe": "mk-two-arm-kettlebell-military-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d123": {
+  "source": "https://www.dvidshub.net/video/638181/double-kettlebell-push-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106190643/DOD_106190643-1024x576-1769k.mp4",
+  "sha256": "c7ffcfdcc12fff5c094e7c49ecad459e724746d561456cfa70f8a0d449dfc34c",
+  "recipe": "mk-kettlebell-push-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d129": {
+  "source": "https://www.dvidshub.net/video/638236/pushups",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106191274/DOD_106191274-1024x576-1769k.mp4",
+  "sha256": "a7ea67710ffc300115c22f2c9443c35c317738bb31aa1420ed78c89061e58509",
+  "recipe": "push-up",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d132": {
+  "source": "https://www.dvidshub.net/video/639889/abdominal-crunch",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106210954/DOD_106210954-1024x576-1769k.mp4",
+  "sha256": "0b8f9922aa5466f62aafc71e4c9d8f9db52fc7f90ad7dcbe553e3bb0b2152e64",
+  "recipe": "crunch",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d133": {
+  "source": "https://www.dvidshub.net/video/639911/barbell-bench-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106211024/DOD_106211024-1024x576-1769k.mp4",
+  "sha256": "15d3da7fd1dfdd8629cb9c4f79a79b74f90967fccfbe39f610d0ec300b1ef983",
+  "recipe": "bench-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d134": {
+  "source": "https://www.dvidshub.net/video/639914/barbell-bent-over-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106211099/DOD_106211099-1024x576-1769k.mp4",
+  "sha256": "c46c94d8c2947260896241996aa9a5c87694855eb61be970e46e87d0d136eecd",
+  "recipe": "mk-barbell-bent-over-row-overhand",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d135": {
+  "source": "https://www.dvidshub.net/video/639920/barbell-good-monrning",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106211117/DOD_106211117-1024x576-1769k.mp4",
+  "sha256": "efc3878624ca883ef573c1165e959d4509fad60115ac31d346cd983befc9f6da",
+  "recipe": "mk-good-mornings",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d137": {
+  "source": "https://www.dvidshub.net/video/639931/barbell-standing-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106211170/DOD_106211170-1024x576-1769k.mp4",
+  "sha256": "e2a0cd91910e7a50ed8b96a7fe7646d8520a29f1e0868b0edc54b47d094d6947",
+  "recipe": "overhead-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d138": {
+  "source": "https://www.dvidshub.net/video/639937/dead-hang-pullup",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106211182/DOD_106211182-1024x576-1769k.mp4",
+  "sha256": "fbbac4b03b70ff2b405de409ee90b558b68078461e7013c45ded51383131ef7e",
+  "recipe": "pull-up",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d143": {
+  "source": "https://www.dvidshub.net/video/640237/plank",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215226/DOD_106215226-1024x576-1769k.mp4",
+  "sha256": "ccfc4e0e7bf94a98de7cbba53539fea2f5f6211b1d127e919920c70b674fd4c8",
+  "recipe": "plank",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d144": {
+  "source": "https://www.dvidshub.net/video/640254/side-plank",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215246/DOD_106215246-1024x576-1769k.mp4",
+  "sha256": "cc8a0911df3a3fadf6f275f8b6554e8b1039c207f832e032777eb9071d2c3039",
+  "recipe": "side-plank",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d145": {
+  "source": "https://www.dvidshub.net/video/640262/trx-bicep-curls",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215263/DOD_106215263-1024x576-1769k.mp4",
+  "sha256": "02565f3ecc1dbce35833fcb3b107e2b33b79756bab3312312c76c033334ca6d8",
+  "recipe": "mk-suspension-biceps-curl",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d146": {
+  "source": "https://www.dvidshub.net/video/640264/trx-burpee",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215280/DOD_106215280-1024x576-1769k.mp4",
+  "sha256": "7ca117d97bac0ff21647300065190d0504f85ff22d50ed710c16817d042ab6fe",
+  "recipe": "mk-suspension-burpee",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d148": {
+  "source": "https://www.dvidshub.net/video/640286/trx-tricep-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215398/DOD_106215398-1024x576-1769k.mp4",
+  "sha256": "2d96166b96e970d1da739e18cbad28d68e48073afcf0318191fe81ac252d748b",
+  "recipe": "mk-suspension-standing-triceps-extension",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d158": {
+  "source": "https://www.dvidshub.net/video/642053/trx-plank-hands",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106233674/DOD_106233674-1024x576-1769k.mp4",
+  "sha256": "001622478e764cfa6645cd15d9ade0303aceb92358296e63aaf8e7266c4a2834",
+  "recipe": "mk-suspension-high-plank",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d159": {
+  "source": "https://www.dvidshub.net/video/642054/trx-side-plank",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106233675/DOD_106233675-1024x576-1769k.mp4",
+  "sha256": "eb3f428f5b3fa89daa95deac0f37c4d54893b31a71215f8d7e5e6aabb9a9f13f",
+  "recipe": "mk-suspension-side-plank",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d160": {
+  "source": "https://www.dvidshub.net/video/642055/trx-single-leg-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106233676/DOD_106233676-1024x576-1769k.mp4",
+  "sha256": "1351be1fafe1ea684b25b40a760db38384cef3581bc00b21dafc25868e445adb",
+  "recipe": "mk-suspension-assisted-single-leg-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d166": {
+  "source": "https://www.dvidshub.net/video/679682/kettlebell-clean",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106741522/DOD_106741522-640x480-922k.mp4",
+  "sha256": "3dc59c6c8585f682ee9aac06a600636e895ae0792f11ba8b11c648c55cb0b01e",
+  "recipe": "kettlebell-clean",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d169": {
+  "source": "https://www.dvidshub.net/video/679700/kettlebell-windmill",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106741555/DOD_106741555-640x480-922k.mp4",
+  "sha256": "37db0f3e5da303c017bfd460c3c1e6df0165b92a32e410511353ad21329d42ae",
+  "recipe": "mk-kettlebell-windmill",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d176": {
+  "source": "https://www.dvidshub.net/video/692525/power-clean",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1906/DOD_106947803/DOD_106947803.mp4",
+  "sha256": "a422e09b66105f58fb82bc6093f9a3980ec1d271c9d7fbf3533be1e08f0c99af",
+  "recipe": "mk-power-clean",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d182": {
+  "source": "https://www.dvidshub.net/video/692907/trx-hip-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1906/DOD_106953300/DOD_106953300.mp4",
+  "sha256": "89abc82de57783867edceeaf453165d99b82ede6a7f4760de280087bbddcd5d1",
+  "recipe": "mk-suspension-hip-press",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d185": {
+  "source": "https://www.dvidshub.net/video/694423/trx-push-up",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1907/DOD_106974730/DOD_106974730-640x480-922k.mp4",
+  "sha256": "98248a3cb03abb53aee2df623eaa82de873bf2129feb99f40061cdc63652c287",
+  "recipe": "mk-suspension-feet-elevated-push-up",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d190": {
+  "source": "https://www.dvidshub.net/video/694607/trx-step-back-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1907/DOD_106977776/DOD_106977776-640x480-922k.mp4",
+  "sha256": "4a4243792ed154b0511d8365de1cdc02a1cc1f341d6772e18cd9b6867dfdd425",
+  "recipe": "mk-suspension-assisted-reverse-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d206": {
+  "source": "https://www.dvidshub.net/video/753244/burpee",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/2005/DOD_107821132/DOD_107821132-1024x576-1769k.mp4",
+  "sha256": "a44c5b23d05e0438fd006725e391620abac2e0994be95541cf61811eff0dbb45",
+  "recipe": "burpee",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d211": {
+  "source": "https://www.dvidshub.net/video/754731/kettlebell-swing",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/2006/DOD_107837833/DOD_107837833-1024x576-1769k.mp4",
+  "sha256": "addc7dc786ab2a1b2cda17106b2581775899936253b70b62dc7e6341c188d897",
+  "recipe": "kettlebell-swing",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d232": {
+  "source": "https://www.dvidshub.net/video/465137/do-pull-up",
+  "author": "Cpl. Carson Gramley",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1605/DOD_103327454/DOD_103327454-1024x576-1769k.mp4",
+  "sha256": "9fed3d580b41a10363c85c69a2c41312415a3c7c97ee3281bfc4a138498e0f8c",
+  "recipe": "pull-up",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d236": {
+  "source": "https://www.dvidshub.net/video/517483/barbell-dead-lift",
+  "author": "Capt. Joshua Pena",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1704/DOD_104245015/DOD_104245015-1024x576-1769k.mp4",
+  "sha256": "f9ce05f20c04a24fdcdc17ec5800fe1351232d0de682ce7bb5130a9865664956",
+  "recipe": "deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d239": {
+  "source": "https://www.dvidshub.net/video/517494/barbell-romanian-deadlift",
+  "author": "Capt. Joshua Pena",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1704/DOD_104245077/DOD_104245077-1024x576-1769k.mp4",
+  "sha256": "35f9fff4b2c8b21a5969ac5c7437a0a2cbb8458e15c8555d01bb7355190c0b1e",
+  "recipe": "romanian-deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d241": {
+  "source": "https://www.dvidshub.net/video/517516/dumbbell-romanian-deadlift",
+  "author": "Capt. Joshua Pena",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1704/DOD_104245183/DOD_104245183-1024x576-1769k.mp4",
+  "sha256": "ed56ea3c836017f09095566d04db130f3a01c441966b2634c35009eda4a7bdc8",
+  "recipe": "dumbbell-romanian-deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d244": {
+  "source": "https://www.dvidshub.net/video/517533/kettlebell-goblet-squat",
+  "author": "Capt. Joshua Pena",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1704/DOD_104245302/DOD_104245302-1024x576-1769k.mp4",
+  "sha256": "2236de0222b72e87b4aa8797942a65bda01f8698c2b44580b8dcbbad914568aa",
+  "recipe": "goblet-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d247": {
+  "source": "https://www.dvidshub.net/video/517548/kettlebell-swing",
+  "author": "Capt. Joshua Pena",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1704/DOD_104245320/DOD_104245320-1024x576-1769k.mp4",
+  "sha256": "f2cbe4602d12dd610c55571e51846dcf5ba1fac247dbd18c4ac54cf66b065b32",
+  "recipe": "kettlebell-swing",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d249": {
+  "source": "https://www.dvidshub.net/video/517573/trx-single-leg-squat",
+  "author": "Capt. Joshua Pena",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1704/DOD_104245387/DOD_104245387-1024x576-1769k.mp4",
+  "sha256": "061bc4b8eac128b576fd2c974ffa1971393b0f8b1725178587300ae4efe962d1",
+  "recipe": "mk-suspension-assisted-single-leg-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d254": {
+  "source": "https://www.dvidshub.net/video/548831/trx-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1708/DOD_104812034/DOD_104812034-1024x576-1769k.mp4",
+  "sha256": "665c8049926966f5b7d25c0f9efd36dee43d74de1e5fe2d0d8e79b5b37313265",
+  "recipe": "mk-suspension-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d262": {
+  "source": "https://www.dvidshub.net/video/549973/trx-curtsy-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104823970/DOD_104823970-1024x576-1769k.mp4",
+  "sha256": "04283f0b2ccaa9acc502287ecb5d57f00393819d565c64dd8f27665dee56e054",
+  "recipe": "mk-suspension-crossing-balance-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d263": {
+  "source": "https://www.dvidshub.net/video/549980/trx-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104824031/DOD_104824031-1024x576-1769k.mp4",
+  "sha256": "8b11b7880e5f86e552cb21e2760d35201bfbf82c5ec133397d7829678d31bda9",
+  "recipe": "mk-suspension-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d264": {
+  "source": "https://www.dvidshub.net/video/549981/trx-reverse-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104824059/DOD_104824059-1024x576-1769k.mp4",
+  "sha256": "2e10aea67e353ece036ab96f94c6193cb181b7eac0ff5646e81af46e00c30a02",
+  "recipe": "mk-suspension-assisted-reverse-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d266": {
+  "source": "https://www.dvidshub.net/video/551039/dumbbell-snatch",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104836154/DOD_104836154-1024x576-1769k.mp4",
+  "sha256": "53811c7890323606087b429e3ef83524f8cb961c08c16e8c2efda8750f946bc5",
+  "recipe": "mk-single-arm-dumbbell-snatch",
+  "angle": "arm",
+  "license": "Public domain"
+ },
+ "d270": {
+  "source": "https://www.dvidshub.net/video/551837/stationary-squat",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1709/DOD_104849840/DOD_104849840-1024x576-1769k.mp4",
+  "sha256": "3b82ead850f106e0691385008fa8af0fe48b1f973a68ac098b7f3acf49e6f340",
+  "recipe": "bodyweight-squat",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d279": {
+  "source": "https://www.dvidshub.net/video/558593/speed-skaters",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1710/DOD_104966783/DOD_104966783-1024x576-1769k.mp4",
+  "sha256": "6211840a8f12cc5c49c51bef30537c8060bb3adb9024ec97c065d67052ed7c55",
+  "recipe": "mk-skater-bound",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d282": {
+  "source": "https://www.dvidshub.net/video/590723/follow-me-fitness-normal-base-push-up",
+  "author": "Cpl. David Delgadillo",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1803/DOD_105434180/DOD_105434180-1024x576-1769k.mp4",
+  "sha256": "9bef8ee2ad96ce1004a03057896978c7d6e332883f8fa6f5825926819983d74a",
+  "recipe": "push-up",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d284": {
+  "source": "https://www.dvidshub.net/video/636831/band-side-lateral-raise",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106173336/DOD_106173336-1024x576-1769k.mp4",
+  "sha256": "a7a4e1edd3f489fad720be993949526c92943ba1762a9388c81c36745d9a03bb",
+  "recipe": "mk-band-lateral-raise",
+  "angle": "arm",
+  "license": "Public domain"
+ },
+ "d285": {
+  "source": "https://www.dvidshub.net/video/636850/clap-chest-pushups",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106173382/DOD_106173382-1024x576-1769k.mp4",
+  "sha256": "19fabd719505e6a7eb6663aa4f39365d5fbcab2c7c4df331751363bb04e854c7",
+  "recipe": "mk-plyometric-push-up-test",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d286": {
+  "source": "https://www.dvidshub.net/video/636923/dumbbell-curl",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106174436/DOD_106174436-1024x576-1769k.mp4",
+  "sha256": "afecb2811216a09040a550b3a252945bb04a48097e8749b860b295957a3603e2",
+  "recipe": "dumbbell-curl",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d287": {
+  "source": "https://www.dvidshub.net/video/636924/dumbbell-hammer-curl",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106174443/DOD_106174443-1024x576-1769k.mp4",
+  "sha256": "789f555544f9afd4052713c18d5be88e0d2f92ff1cf74d4d472caa3736d1b359",
+  "recipe": "hammer-curl",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d295": {
+  "source": "https://www.dvidshub.net/video/640241/prone-superman",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215233/DOD_106215233-1024x576-1769k.mp4",
+  "sha256": "43cd0982a58eca76efd256b354210fc45b79bd09344b62935b2355117a782d08",
+  "recipe": "mk-supermans",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "d296": {
+  "source": "https://www.dvidshub.net/video/640257/smith-machine-inverted-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215252/DOD_106215252-1024x576-1769k.mp4",
+  "sha256": "3697b59105079799cb8df0bf606a67017bd246e1486cde891c4802d60d59e692",
+  "recipe": "inverted-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d297": {
+  "source": "https://www.dvidshub.net/video/640266/trx-chest-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215291/DOD_106215291-1024x576-1769k.mp4",
+  "sha256": "7dc960ac8da63952152040561c4cb4320f5a6b7d1e04bde54b61f64f015ed51e",
+  "recipe": "mk-suspension-chest-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d298": {
+  "source": "https://www.dvidshub.net/video/640267/trx-high-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215298/DOD_106215298-1024x576-1769k.mp4",
+  "sha256": "0f57929890304318a420184b06b733a3d57e8fc14b7825ec6129978626162be2",
+  "recipe": "mk-suspension-face-pull",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d300": {
+  "source": "https://www.dvidshub.net/video/640272/trx-inverted-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215324/DOD_106215324-1024x576-1769k.mp4",
+  "sha256": "cce43ab3f1de370e0f2e7fe964a7e9ea363bdc1b75af1b819d9cb2088e34b182",
+  "recipe": "mk-suspension-inverted-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d301": {
+  "source": "https://www.dvidshub.net/video/640277/trx-low-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215371/DOD_106215371-1024x576-1769k.mp4",
+  "sha256": "f20893af388c730eee91a9be2c9e4d008cbf55d604697c982aa4266e98a5820b",
+  "recipe": "mk-suspension-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d302": {
+  "source": "https://www.dvidshub.net/video/640281/trx-single-arm-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106215387/DOD_106215387-1024x576-1769k.mp4",
+  "sha256": "2e47442f6953ac6e08f45e887cb029f6e96022c798cb8bc2d8fd0cd08e6cec54",
+  "recipe": "mk-suspension-single-arm-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d306": {
+  "source": "https://www.dvidshub.net/video/642040/trx-crunch-elbows",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106233655/DOD_106233655-1024x576-1769k.mp4",
+  "sha256": "67cde2f39136a00daa949cdedcdbe60b8a3ad2c57d091b2f3aec5296d50aad98",
+  "recipe": "mk-suspension-knee-tuck",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d308": {
+  "source": "https://www.dvidshub.net/video/642048/trx-mountain-climbers",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106233663/DOD_106233663-1024x576-1769k.mp4",
+  "sha256": "3ad8ed2e4903c82c78a872b641de75651d02fac6f4bff458fcc312ce88ab2a4c",
+  "recipe": "mk-suspension-mountain-climber",
+  "angle": "ankle",
+  "license": "Public domain"
+ },
+ "d310": {
+  "source": "https://www.dvidshub.net/video/642051/trx-pike",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1811/DOD_106233666/DOD_106233666-1024x576-1769k.mp4",
+  "sha256": "eda5d7cd06ea30b54f3eb267e3369be76e16a52564b5944055d1d7bf531f1805",
+  "recipe": "mk-suspension-pike",
+  "angle": "arm",
+  "license": "Public domain"
+ },
+ "d311": {
+  "source": "https://www.dvidshub.net/video/679633/clap-pushups",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106741273/DOD_106741273-1024x576-1769k.mp4",
+  "sha256": "5fe65a0b870a6ddf50d5da66764dd31543ddb91a97eb025f56f99c739171c322",
+  "recipe": "mk-plyometric-push-up-test",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d312": {
+  "source": "https://www.dvidshub.net/video/679638/close-grip-bench-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106741278/DOD_106741278.mp4",
+  "sha256": "41a4b2bc1916654fddd9e61df60cc58c7fd8de0493a65f4f7b9796b3e2209f27",
+  "recipe": "close-grip-bench-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d316": {
+  "source": "https://www.dvidshub.net/video/679697/kettlebell-row-single-arm",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1905/DOD_106741547/DOD_106741547.mp4",
+  "sha256": "8e493327bb799d777cfa3f8fffc8f47857994135a710d7c85759cff13c018fb6",
+  "recipe": "mk-kettlebell-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d319": {
+  "source": "https://www.dvidshub.net/video/692514/military-press",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1906/DOD_106947765/DOD_106947765.mp4",
+  "sha256": "eb4fe4acecf9924d71a8a2a9967bbed104491e39b7af8b2218c5e6ed94c3c2ab",
+  "recipe": "overhead-press",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d320": {
+  "source": "https://www.dvidshub.net/video/692520/mountain-climbers",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1906/DOD_106947789/DOD_106947789-1024x576-1769k.mp4",
+  "sha256": "5ce05f2e7e6d1a8bc7ad90e634bd8bdea9e8dc11f041245a36db3cd8e21b23d6",
+  "recipe": "mountain-climber",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d321": {
+  "source": "https://www.dvidshub.net/video/692857/reverse-lunge",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1906/DOD_106953166/DOD_106953166.mp4",
+  "sha256": "6cfb49d823b1fd4e39487943c655a34cfc9e0a7f8ffb50ed3448be1b7f7c784e",
+  "recipe": "reverse-lunge",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d324": {
+  "source": "https://www.dvidshub.net/video/692901/trx-hmastring-curl",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1906/DOD_106953294/DOD_106953294.mp4",
+  "sha256": "bc5a3dfdd0bc2f2a8656b70eb6cedb6f0ffef0ece834f4c639a84f1a5338c54f",
+  "recipe": "mk-suspension-hamstring-curl",
+  "angle": "knee",
+  "license": "Public domain"
+ },
+ "d325": {
+  "source": "https://www.dvidshub.net/video/694415/trx-mid-row",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1907/DOD_106974689/DOD_106974689-640x480-922k.mp4",
+  "sha256": "2f1b8cab1ce9796970d384c8a0763f34617872b5c21ad2a4da964593eec618cb",
+  "recipe": "mk-suspension-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d326": {
+  "source": "https://www.dvidshub.net/video/694429/trx-split-fly",
+  "author": "Capt. Matthew Holfinger",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/1907/DOD_106974763/DOD_106974763-640x480-922k.mp4",
+  "sha256": "d731763325c457bfceda18bea82ba6dbe752aca3ac52922fd3035d28ac492fe8",
+  "recipe": "mk-suspension-split-fly",
+  "angle": "arm",
+  "license": "Public domain"
+ },
+ "d347": {
+  "source": "https://www.dvidshub.net/video/768141/bent-over-row-fitness-workout",
+  "author": "Petty Officer 2nd Class Robert Price",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/2010/DOD_108006461/DOD_108006461-1024x576-1769k.mp4",
+  "sha256": "8cab860f0b11abfebd41594be711c4212d14743d578a7754dfc79488d7fd4001",
+  "recipe": "row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d349": {
+  "source": "https://www.dvidshub.net/video/773835/one-arm-bent-over-row-fitness-workout",
+  "author": "Petty Officer 2nd Class Robert Price",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/2011/DOD_108075521/DOD_108075521-1024x576-1769k.mp4",
+  "sha256": "60577a04863a4e64e5c627d1a6fd01abefb2c32730b3d17150e705bba0d3cc79",
+  "recipe": "single-arm-dumbbell-row",
+  "angle": "elbow",
+  "license": "Public domain"
+ },
+ "d350": {
+  "source": "https://www.dvidshub.net/video/774020/banded-romanian-deadlift-fitness-workout",
+  "author": "Petty Officer 2nd Class Robert Price",
+  "video": "https://d34w7g4gy10iej.cloudfront.net/video/2011/DOD_108077046/DOD_108077046-1024x576-1769k.mp4",
+  "sha256": "96e5b6ede8ba8c92ab6ea2a89c8a41fdc95135778ed6e778d92453dc0e5bfc51",
+  "recipe": "mk-band-romanian-deadlift",
+  "angle": "hip",
+  "license": "Public domain"
+ },
+ "w80": {
+  "source": "https://wger.de/media/exercise-video/256/c45375e3-e0a6-4d1b-ac0d-0364c97e399f.mp4",
+  "video": "https://wger.de/media/exercise-video/256/c45375e3-e0a6-4d1b-ac0d-0364c97e399f.mp4",
+  "sha256": "f0609071690a5d383e0f15064c1fdb342e2f54dea252c3dbffa00da450aa8a0c",
+  "author": "Goulart",
+  "recipe": "dumbbell-front-raise",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w86": {
+  "source": "https://wger.de/media/exercise-video/1690/b1e020da-fd83-4953-b3b0-248cdfae675b.MP4",
+  "video": "https://wger.de/media/exercise-video/1690/b1e020da-fd83-4953-b3b0-248cdfae675b.MP4",
+  "sha256": "a178dcbcb61b65f0d08e7f35911f114c6eff4dd72ca3df624e5982c33049cda7",
+  "author": "Goulart",
+  "recipe": "mk-cable-low-to-high-fly",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w88": {
+  "source": "https://wger.de/media/exercise-video/1922/ca41bcdc-e07b-40d3-a8c5-49cc59713710.MP4",
+  "video": "https://wger.de/media/exercise-video/1922/ca41bcdc-e07b-40d3-a8c5-49cc59713710.MP4",
+  "sha256": "106cea344b5f41f81750b7910f417b7f6a6ad63331cf34a4329eabda078296a4",
+  "author": "Goulart",
+  "recipe": "cable-chest-fly",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w101": {
+  "source": "https://wger.de/media/exercise-video/2623/a04b82ad-1c7f-4d11-92d1-45984f343f39.mp4",
+  "video": "https://wger.de/media/exercise-video/2623/a04b82ad-1c7f-4d11-92d1-45984f343f39.mp4",
+  "sha256": "7819699edc84f699ff4de2088d5e2564e21b92ff126ab20f4196f558f6b10b84",
+  "author": "Goulart",
+  "recipe": "neutral-grip-lat-pulldown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w105": {
+  "source": "https://wger.de/media/exercise-video/1117/164a6d0d-dacf-44f3-81f1-8e74a35b0300.mp4",
+  "video": "https://wger.de/media/exercise-video/1117/164a6d0d-dacf-44f3-81f1-8e74a35b0300.mp4",
+  "sha256": "b557c9a6bc34177629d5732050940599b43ba5c21e70200273d5a993131f16b3",
+  "author": "Goulart",
+  "recipe": "seated-cable-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w120": {
+  "source": "https://wger.de/media/exercise-video/566/7e0d9484-1226-486c-9c57-990fac0e258a.mp4",
+  "video": "https://wger.de/media/exercise-video/566/7e0d9484-1226-486c-9c57-990fac0e258a.mp4",
+  "sha256": "d841a9093503032072187c9ea8c9ad1cbc19745afa1ffa33bd2b0376fd730826",
+  "author": "Goulart",
+  "recipe": "overhead-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w123": {
+  "source": "https://wger.de/media/exercise-video/1744/252137db-e041-426c-8445-dc1278283e1d.mp4",
+  "video": "https://wger.de/media/exercise-video/1744/252137db-e041-426c-8445-dc1278283e1d.mp4",
+  "sha256": "3d5bc8815dd61c4ca7ca6b3a1adf46bd4cf4f0f1ca43f28ceed23813e5d20694",
+  "author": "Goulart",
+  "recipe": "mk-machine-lateral-raise",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w124": {
+  "source": "https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4",
+  "video": "https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4",
+  "sha256": "447932976eac0753a40df1deded52721c54504785021f4a739f6a4386ff05d0d",
+  "author": "Goulart",
+  "recipe": "reverse-pec-deck",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w125": {
+  "source": "https://wger.de/media/exercise-video/1725/e5b7deff-3201-4e96-a6f9-64f0a316dd02.mp4",
+  "video": "https://wger.de/media/exercise-video/1725/e5b7deff-3201-4e96-a6f9-64f0a316dd02.mp4",
+  "sha256": "39067fd1a0a164bb9d81439f606983e85c0377a87211ee3cc995eb45860e3ad1",
+  "author": "Goulart",
+  "recipe": "machine-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w127": {
+  "source": "https://wger.de/media/exercise-video/693/61140d65-3014-49b6-9d18-f98f71153e03.mp4",
+  "video": "https://wger.de/media/exercise-video/693/61140d65-3014-49b6-9d18-f98f71153e03.mp4",
+  "sha256": "226fe9d1dce12fa04d908e3d10c3fadd1afb60bbf192f26856c691b6fad71f44",
+  "author": "Goulart",
+  "recipe": "mk-barbell-upright-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w135": {
+  "source": "https://wger.de/media/exercise-video/660/8dd24e01-ea03-4140-9ffd-361f74ebe38f.MP4",
+  "video": "https://wger.de/media/exercise-video/660/8dd24e01-ea03-4140-9ffd-361f74ebe38f.MP4",
+  "sha256": "ed573c10085864f2079e4d37d98aa70fc200be1570777a90f7d65f4d4f97cded",
+  "author": "Goulart",
+  "recipe": "bar-triceps-pushdown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w145": {
+  "source": "https://wger.de/media/exercise-video/615/341081aa-218d-4011-8e71-fe3ffde3a20e.mp4",
+  "video": "https://wger.de/media/exercise-video/615/341081aa-218d-4011-8e71-fe3ffde3a20e.mp4",
+  "sha256": "791ad105d37d5d20ab58d3ebba5e53b6e7c6db1608fe1c3547f2ce8b260df675",
+  "author": "Goulart",
+  "recipe": "squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w148": {
+  "source": "https://wger.de/media/exercise-video/1747/7af1d939-4e91-40ad-85f0-07cd809597c9.mp4",
+  "video": "https://wger.de/media/exercise-video/1747/7af1d939-4e91-40ad-85f0-07cd809597c9.mp4",
+  "sha256": "757903229c955a5da371c8b4c36a77df0006bb3f8890294b27bf4d161842bafa",
+  "author": "Goulart",
+  "recipe": "smith-machine-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w166": {
+  "source": "https://wger.de/media/exercise-video/1928/8548f3aa-ea45-46ed-99d0-ebdf1b5c2dd1.mp4",
+  "video": "https://wger.de/media/exercise-video/1928/8548f3aa-ea45-46ed-99d0-ebdf1b5c2dd1.mp4",
+  "sha256": "ef61234b2031b656cb9bcfc89ac4d0968d729065ba998ee712ba5cc18270f49e",
+  "author": "Goulart",
+  "recipe": "seated-cable-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w176": {
+  "source": "https://wger.de/media/exercise-video/1480/c02011b0-2a2e-4fc1-a5d7-fb5c861b65ad.mp4",
+  "video": "https://wger.de/media/exercise-video/1480/c02011b0-2a2e-4fc1-a5d7-fb5c861b65ad.mp4",
+  "sha256": "43667e0ea59255512546b8aa028fab623831f5e7ffe9aa30d96b68679ebce350",
+  "author": "Goulart",
+  "recipe": "lying-dumbbell-triceps-extension",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w61": {
+  "source": "https://wger.de/media/exercise-video/246/75eb8c88-922e-45c5-8be3-ac073f62b63f.MP4",
+  "video": "https://wger.de/media/exercise-video/246/75eb8c88-922e-45c5-8be3-ac073f62b63f.MP4",
+  "sha256": "ad1e5d0d18ff50dd25271423fa6ec0d72178ad67879c8c298ecf8a11c22f59db",
+  "author": "Goulart",
+  "recipe": "mk-ez-bar-skullcrusher",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w92": {
+  "source": "https://wger.de/media/exercise-video/1304/ea87c7bf-0ef3-498f-947a-a44ba41768b4.mp4",
+  "video": "https://wger.de/media/exercise-video/1304/ea87c7bf-0ef3-498f-947a-a44ba41768b4.mp4",
+  "sha256": "cf7ce92cc505affba00fb36c28ff017da7cd60f24052388c6a0196704e7dc598",
+  "author": "Goulart",
+  "recipe": "mk-meadows-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w97": {
+  "source": "https://wger.de/media/exercise-video/655/e5cf126f-aec4-46af-9dc7-045a60c22def.mp4",
+  "video": "https://wger.de/media/exercise-video/655/e5cf126f-aec4-46af-9dc7-045a60c22def.mp4",
+  "sha256": "44a8c495706ada7c962d940a0347e2611b75337627409a11d22e48b1371b5376",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-tricep-kickback",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w103": {
+  "source": "https://wger.de/media/exercise-video/2623/df4f0227-97da-458a-9dbb-113e41e881be.mp4",
+  "video": "https://wger.de/media/exercise-video/2623/df4f0227-97da-458a-9dbb-113e41e881be.mp4",
+  "sha256": "be77fb28a7abef50a73f9587a4add47f369e1ecd3439904dbb2f5aba7cf55f01",
+  "author": "Goulart",
+  "recipe": "neutral-grip-lat-pulldown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w106": {
+  "source": "https://wger.de/media/exercise-video/1117/b81d062c-e1ce-461d-8c1e-c7761e97a14d.mp4",
+  "video": "https://wger.de/media/exercise-video/1117/b81d062c-e1ce-461d-8c1e-c7761e97a14d.mp4",
+  "sha256": "587f6ed8de2701990c8737a7acba89279257af618e72896935af9ede3eef7c3b",
+  "author": "Goulart",
+  "recipe": "seated-cable-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w108": {
+  "source": "https://wger.de/media/exercise-video/1726/5225e2d2-7491-46d6-8fe4-935dadee9342.mp4",
+  "video": "https://wger.de/media/exercise-video/1726/5225e2d2-7491-46d6-8fe4-935dadee9342.mp4",
+  "sha256": "3a52e20f2280ce7eb7bdcfb76b87232e3eb94fafffc173b952ff7050a2e40432",
+  "author": "Goulart",
+  "recipe": "straight-arm-pulldown",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w109": {
+  "source": "https://wger.de/media/exercise-video/1726/ab84fb49-1811-4fb4-a1bb-e13dd25d3d01.mp4",
+  "video": "https://wger.de/media/exercise-video/1726/ab84fb49-1811-4fb4-a1bb-e13dd25d3d01.mp4",
+  "sha256": "15710429ff387fdb7e5d099b33e17981146d18931126c8ebc551cd9e854aacbc",
+  "author": "Goulart",
+  "recipe": "straight-arm-pulldown",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w112": {
+  "source": "https://wger.de/media/exercise-video/567/73530bff-ee9d-4334-b62a-c91ba8357f0e.mp4",
+  "video": "https://wger.de/media/exercise-video/567/73530bff-ee9d-4334-b62a-c91ba8357f0e.mp4",
+  "sha256": "9259d08807bae055f465b7e05df9c9c7316b095755e74e70860296f6bde5d312",
+  "author": "Goulart",
+  "recipe": "dumbbell-shoulder-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w113": {
+  "source": "https://wger.de/media/exercise-video/567/2f18950d-186f-463d-9dcf-9b9d09fb9ec2.mp4",
+  "video": "https://wger.de/media/exercise-video/567/2f18950d-186f-463d-9dcf-9b9d09fb9ec2.mp4",
+  "sha256": "5ae62a917cb993c68875d8a9a97e8b16bfe668ab188c4d199538a90ac486e5bc",
+  "author": "Goulart",
+  "recipe": "dumbbell-shoulder-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w114": {
+  "source": "https://wger.de/media/exercise-video/567/f8d771f9-492f-4743-a45d-747a3ef735ae.mp4",
+  "video": "https://wger.de/media/exercise-video/567/f8d771f9-492f-4743-a45d-747a3ef735ae.mp4",
+  "sha256": "7d2b32e5e503464a39334ba4ab3a46cad2dc534499fdfecde36960ed65c5ca20",
+  "author": "Goulart",
+  "recipe": "dumbbell-shoulder-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w115": {
+  "source": "https://wger.de/media/exercise-video/543/4f3465ab-8ff8-445b-960e-8ac67ca53772.mp4",
+  "video": "https://wger.de/media/exercise-video/543/4f3465ab-8ff8-445b-960e-8ac67ca53772.mp4",
+  "sha256": "c80e43c109da71c2e152455fe4ecd1fd4e35a1704f492c670f3d8b2e076ad649",
+  "author": "Goulart",
+  "recipe": "machine-shoulder-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w132": {
+  "source": "https://wger.de/media/exercise-video/465/be212721-5167-4a2f-9a16-70d8a8c5aec7.mp4",
+  "video": "https://wger.de/media/exercise-video/465/be212721-5167-4a2f-9a16-70d8a8c5aec7.mp4",
+  "sha256": "85b91cc2548b81e2bde4d16db15bcab8c4eb77a75a4c774d6e4cf316b34dab07",
+  "author": "Goulart",
+  "recipe": "preacher-curl",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w134": {
+  "source": "https://wger.de/media/exercise-video/275/aa8b1e86-f7ab-45c1-8bc7-19275b47cacb.mp4",
+  "video": "https://wger.de/media/exercise-video/275/aa8b1e86-f7ab-45c1-8bc7-19275b47cacb.mp4",
+  "sha256": "647d244538a0c9163c2367fbd54b0fb5acd8ee995f80e591e3b3fd2dbc6aae3f",
+  "author": "Goulart",
+  "recipe": "mk-cable-rope-hammer-curl",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w137": {
+  "source": "https://wger.de/media/exercise-video/1900/007caf9d-6be0-4e9e-8b72-577a666d23e5.MP4",
+  "video": "https://wger.de/media/exercise-video/1900/007caf9d-6be0-4e9e-8b72-577a666d23e5.MP4",
+  "sha256": "92e7214af772fbe8dc47a25c5bbb34d45d7b5921d772b060c4a008397dffd498",
+  "author": "Goulart",
+  "recipe": "rope-triceps-pushdown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w142": {
+  "source": "https://wger.de/media/exercise-video/246/b3f1101f-c5b3-4a36-9f0b-7c1b9448035b.MP4",
+  "video": "https://wger.de/media/exercise-video/246/b3f1101f-c5b3-4a36-9f0b-7c1b9448035b.MP4",
+  "sha256": "3b4a4adf811da63c52c2010418a09609bae95808e67ece5e22dfddf2b50cfa7a",
+  "author": "Goulart",
+  "recipe": "mk-ez-bar-skullcrusher",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w147": {
+  "source": "https://wger.de/media/exercise-video/615/85da86e9-0b89-49dc-b0ba-d7e19c9b6544.mp4",
+  "video": "https://wger.de/media/exercise-video/615/85da86e9-0b89-49dc-b0ba-d7e19c9b6544.mp4",
+  "sha256": "b4c0890e9150f8330112fd747c90a7934f45dec42cb70c471bfafc9d302600d8",
+  "author": "Goulart",
+  "recipe": "squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w159": {
+  "source": "https://wger.de/media/exercise-video/1748/56056cd6-fa65-4e96-83c3-25410d71cd47.mp4",
+  "video": "https://wger.de/media/exercise-video/1748/56056cd6-fa65-4e96-83c3-25410d71cd47.mp4",
+  "sha256": "f958c2e57e131947718dddf15bc9f28f28f21cf5c12a816d15cbddbcd65ec3be",
+  "author": "Goulart",
+  "recipe": "hip-abduction",
+  "angle": "spread",
+  "license": "CC BY-SA 4.0"
+ },
+ "w161": {
+  "source": "https://wger.de/media/exercise-video/1775/4e40061f-6f69-4ba0-9938-af7081180401.mp4",
+  "video": "https://wger.de/media/exercise-video/1775/4e40061f-6f69-4ba0-9938-af7081180401.mp4",
+  "sha256": "ccac00fee01b139ec2f3b03748ce01b13eded284a39c9781ee024ddc021af7ab",
+  "author": "Goulart",
+  "recipe": "reverse-pec-deck",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w164": {
+  "source": "https://wger.de/media/exercise-video/1725/c0b21805-f0f8-4d42-8e09-595b6232c3e7.mp4",
+  "video": "https://wger.de/media/exercise-video/1725/c0b21805-f0f8-4d42-8e09-595b6232c3e7.mp4",
+  "sha256": "b8b6d2551dad76654eb0985142635e23c25b2ccfa015f9c5e4a7f86e5b047a4c",
+  "author": "Goulart",
+  "recipe": "machine-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w167": {
+  "source": "https://wger.de/media/exercise-video/1928/d8be6b5f-b1c1-4ba2-9f78-2b9ac23556bb.mp4",
+  "video": "https://wger.de/media/exercise-video/1928/d8be6b5f-b1c1-4ba2-9f78-2b9ac23556bb.mp4",
+  "sha256": "5a0d394954789e582fa1b00c78a1e898c259ad5a100f70652e810f16bf33ba03",
+  "author": "Goulart",
+  "recipe": "seated-cable-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w168": {
+  "source": "https://wger.de/media/exercise-video/1928/15baaad5-e272-4c98-8141-ad4d07ed6fee.mp4",
+  "video": "https://wger.de/media/exercise-video/1928/15baaad5-e272-4c98-8141-ad4d07ed6fee.mp4",
+  "sha256": "8c6424ce5c4a090f9e0577cabfb72ed17427d79b524a9cfc9c6cd635f3039486",
+  "author": "Goulart",
+  "recipe": "seated-cable-row",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w170": {
+  "source": "https://wger.de/media/exercise-video/256/d89c8ebc-60dc-49ac-a10d-fdfb6e14ee9f.mp4",
+  "video": "https://wger.de/media/exercise-video/256/d89c8ebc-60dc-49ac-a10d-fdfb6e14ee9f.mp4",
+  "sha256": "88b1ed6d55ae01bc191893b5f1d3cb642b41a24c305e24668eebefeab9ab3d4b",
+  "author": "Goulart",
+  "recipe": "dumbbell-front-raise",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w173": {
+  "source": "https://wger.de/media/exercise-video/584/b9e771b9-0a63-4157-9aa2-6c3ccbeccfc3.mp4",
+  "video": "https://wger.de/media/exercise-video/584/b9e771b9-0a63-4157-9aa2-6c3ccbeccfc3.mp4",
+  "sha256": "809089ee8518cfd7fe0be8fd635863ced9cd3ee295da390f6370514b2e61a838",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-preacher-curl",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w177": {
+  "source": "https://wger.de/media/exercise-video/615/dbc67ee7-f6a1-4805-acc4-3303365fa72d.mp4",
+  "video": "https://wger.de/media/exercise-video/615/dbc67ee7-f6a1-4805-acc4-3303365fa72d.mp4",
+  "sha256": "740e659eafe4df07a99dd6a2d89661e8861182c1faeba10dc77ed20f903eb855",
+  "author": "Goulart",
+  "recipe": "squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w178": {
+  "source": "https://wger.de/media/exercise-video/82/47041d26-85e6-427c-93c0-2c8991aa32c1.mp4",
+  "video": "https://wger.de/media/exercise-video/82/47041d26-85e6-427c-93c0-2c8991aa32c1.mp4",
+  "sha256": "a6f12c8da0a012583a1c9ae095de6981e93711a0efc357bf81c908fed27ca01b",
+  "author": "Goulart",
+  "recipe": "bent-over-rear-delt-fly",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w181": {
+  "source": "https://wger.de/media/exercise-video/507/7dbdf3ed-cd14-4a1a-8906-3f8bde7b87f1.mp4",
+  "video": "https://wger.de/media/exercise-video/507/7dbdf3ed-cd14-4a1a-8906-3f8bde7b87f1.mp4",
+  "sha256": "2186772a0db2107b3eb410d4be5b53dcfab90c20783f41a25f28d5b7878047f4",
+  "author": "Goulart",
+  "recipe": "romanian-deadlift",
+  "angle": "hip",
+  "license": "CC BY-SA 4.0"
+ },
+ "w182": {
+  "source": "https://wger.de/media/exercise-video/507/d665fe2c-ffc7-4479-af26-39a579593fa2.mp4",
+  "video": "https://wger.de/media/exercise-video/507/d665fe2c-ffc7-4479-af26-39a579593fa2.mp4",
+  "sha256": "c42f1412f3676e82ac3665a1fbf9a9cedf0ca89b9d683ef8f437e2be88ecce9b",
+  "author": "Goulart",
+  "recipe": "romanian-deadlift",
+  "angle": "hip",
+  "license": "CC BY-SA 4.0"
+ },
+ "w183": {
+  "source": "https://wger.de/media/exercise-video/349/c4f0a4e3-fac5-427e-952e-32f68f759730.mp4",
+  "video": "https://wger.de/media/exercise-video/349/c4f0a4e3-fac5-427e-952e-32f68f759730.mp4",
+  "sha256": "af74a4b2aee2d7e7456f6ba090a80fd5294796a3e0e3d01ff0eff0737d079b2f",
+  "author": "Goulart",
+  "recipe": "cable-lateral-raise",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w185": {
+  "source": "https://wger.de/media/exercise-video/82/8a184f93-3097-4bb7-8abf-6902a9e609ae.mp4",
+  "video": "https://wger.de/media/exercise-video/82/8a184f93-3097-4bb7-8abf-6902a9e609ae.mp4",
+  "sha256": "34945a2ecc771711e6799e7f11103c977fe5bfcdbc38dec2a48b6887489a70fd",
+  "author": "Goulart",
+  "recipe": "bent-over-rear-delt-fly",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w186": {
+  "source": "https://wger.de/media/exercise-video/82/9f73d70f-3a98-4217-8721-1497b033e224.mp4",
+  "video": "https://wger.de/media/exercise-video/82/9f73d70f-3a98-4217-8721-1497b033e224.mp4",
+  "sha256": "8067ed02a9889b8ddee1a3bece2d4ea756cabcd9c6ec56a66db8e379fb9cae2a",
+  "author": "Goulart",
+  "recipe": "bent-over-rear-delt-fly",
+  "angle": "arm",
+  "license": "CC BY-SA 4.0"
+ },
+ "w188": {
+  "source": "https://wger.de/media/exercise-video/543/73d2d156-0e3d-4a2b-8849-a3365863e83a.mp4",
+  "video": "https://wger.de/media/exercise-video/543/73d2d156-0e3d-4a2b-8849-a3365863e83a.mp4",
+  "sha256": "c4307bd1b32d226c4d72c977042ba30d6e1581000100194d1bf47a5b625a15ea",
+  "author": "Goulart",
+  "recipe": "machine-shoulder-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w189": {
+  "source": "https://wger.de/media/exercise-video/567/ef747529-03d3-4cf1-8054-681b6913df44.mp4",
+  "video": "https://wger.de/media/exercise-video/567/ef747529-03d3-4cf1-8054-681b6913df44.mp4",
+  "sha256": "848d5de5ead4452028a021919362a7484eaf7a717f2166b96325ba13e7dc7406",
+  "author": "Goulart",
+  "recipe": "dumbbell-shoulder-press",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w201": {
+  "source": "https://wger.de/media/exercise-video/257/01b07979-f498-45ec-b074-4b9bcac49f2d.mp4",
+  "video": "https://wger.de/media/exercise-video/257/01b07979-f498-45ec-b074-4b9bcac49f2d.mp4",
+  "sha256": "d9c88c3bfc94ffe5c7eb58505fc4e8613f94c61b43a4ef5566c8ada53c612bcf",
+  "author": "Goulart",
+  "recipe": "front-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w202": {
+  "source": "https://wger.de/media/exercise-video/257/82c06ee5-f231-49fc-9eee-77bbb68d8e58.mp4",
+  "video": "https://wger.de/media/exercise-video/257/82c06ee5-f231-49fc-9eee-77bbb68d8e58.mp4",
+  "sha256": "e8d2a1a37e4d587edb9a1beb5dea00e3d44ed11eb4fd780edab985fa85969bf1",
+  "author": "Goulart",
+  "recipe": "front-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w204": {
+  "source": "https://wger.de/media/exercise-video/257/54f5350c-967a-4c2c-ac61-6f36ad48493a.mp4",
+  "video": "https://wger.de/media/exercise-video/257/54f5350c-967a-4c2c-ac61-6f36ad48493a.mp4",
+  "sha256": "152118e5cb3c2aa2bb9cbcc9217c775ee6488a247d1eef7265e88d2d74acaa7e",
+  "author": "Goulart",
+  "recipe": "front-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w206": {
+  "source": "https://wger.de/media/exercise-video/46/2c48bf6f-e1ba-406c-9a5e-48707abcf4c5.mp4",
+  "video": "https://wger.de/media/exercise-video/46/2c48bf6f-e1ba-406c-9a5e-48707abcf4c5.mp4",
+  "sha256": "8cf3553ee8d10ce91c986f916ebacb6230a5cb9a24a1b6df601b4328f4010409",
+  "author": "Goulart",
+  "recipe": "mk-barbell-lunge",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w207": {
+  "source": "https://wger.de/media/exercise-video/205/8b5acf7e-0e22-46d8-b5a9-6f7b4b94cfc5.mp4",
+  "video": "https://wger.de/media/exercise-video/205/8b5acf7e-0e22-46d8-b5a9-6f7b4b94cfc5.mp4",
+  "sha256": "ac54ec40d3044e5135e61fee2b379fd059a9a0b13be82b091364021b05407ce0",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-alternating-forward-lunge",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w208": {
+  "source": "https://wger.de/media/exercise-video/205/93b5f6bd-bddc-4a47-9a7c-f1be45c52b1c.mp4",
+  "video": "https://wger.de/media/exercise-video/205/93b5f6bd-bddc-4a47-9a7c-f1be45c52b1c.mp4",
+  "sha256": "74d42062fc6be0a84d61fadc5e968b4de8489cce2dd0fcce8ca824b77e8d037c",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-alternating-forward-lunge",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w216": {
+  "source": "https://wger.de/media/exercise-video/375/1fcfdc66-ccf4-4561-aa19-d0713a0bb262.mp4",
+  "video": "https://wger.de/media/exercise-video/375/1fcfdc66-ccf4-4561-aa19-d0713a0bb262.mp4",
+  "sha256": "068c58cfd122f3a407444e3022eb8d79368ef3d30d325b12fdd3ee9d953bab11",
+  "author": "Goulart",
+  "recipe": "hack-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w217": {
+  "source": "https://wger.de/media/exercise-video/375/042c0c50-5186-439f-acd7-653880231508.mp4",
+  "video": "https://wger.de/media/exercise-video/375/042c0c50-5186-439f-acd7-653880231508.mp4",
+  "sha256": "8aa64442517f73c9b06e1f309fe2ae8634bfee842ecb5c44c67123f3f2b346cc",
+  "author": "Goulart",
+  "recipe": "hack-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w218": {
+  "source": "https://wger.de/media/exercise-video/341/cef007d0-38a1-4534-a7f9-bed5309e0c95.mp4",
+  "video": "https://wger.de/media/exercise-video/341/cef007d0-38a1-4534-a7f9-bed5309e0c95.mp4",
+  "sha256": "9f6a875f757c64729e4f5d9197b85f70ed41dfd5b1236378a075527e22148368",
+  "author": "Goulart",
+  "recipe": "smith-machine-squat",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w219": {
+  "source": "https://wger.de/media/exercise-video/374/4f1ab810-83fd-44c7-9587-71b569781102.mp4",
+  "video": "https://wger.de/media/exercise-video/374/4f1ab810-83fd-44c7-9587-71b569781102.mp4",
+  "sha256": "344baf30a8ababf870f2360f7408a00fd91f5dafdfad2aee3165567ab1daf6ad",
+  "author": "Goulart",
+  "recipe": "leg-press",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w220": {
+  "source": "https://wger.de/media/exercise-video/371/bbc36231-27d3-4038-97eb-29c8c28b4c42.mp4",
+  "video": "https://wger.de/media/exercise-video/371/bbc36231-27d3-4038-97eb-29c8c28b4c42.mp4",
+  "sha256": "bbadbe543fb34d6f93294ec076a8f9bf9c04665e43bf34463f3bd97950fb8ee0",
+  "author": "Goulart",
+  "recipe": "leg-press",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w221": {
+  "source": "https://wger.de/media/exercise-video/371/01bbfa4a-634b-483c-a111-9e5cd904832a.mp4",
+  "video": "https://wger.de/media/exercise-video/371/01bbfa4a-634b-483c-a111-9e5cd904832a.mp4",
+  "sha256": "8767c89ff8c083c50647f0601bf885d602baba75c18afb82ed28d0f777c8d7e3",
+  "author": "Goulart",
+  "recipe": "leg-press",
+  "angle": "knee",
+  "license": "CC BY-SA 4.0"
+ },
+ "w223": {
+  "source": "https://wger.de/media/exercise-video/275/380b6f5a-73ca-4a8f-afaa-1cca5740599c.mp4",
+  "video": "https://wger.de/media/exercise-video/275/380b6f5a-73ca-4a8f-afaa-1cca5740599c.mp4",
+  "sha256": "e5118cc9c2980e44c949a318a614433cec39730dcc5e822e0bafb0a0b1e0cc57",
+  "author": "Goulart",
+  "recipe": "mk-cable-rope-hammer-curl",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w228": {
+  "source": "https://wger.de/media/exercise-video/584/3008fe51-d759-4085-bcb3-bbb855423eed.mp4",
+  "video": "https://wger.de/media/exercise-video/584/3008fe51-d759-4085-bcb3-bbb855423eed.mp4",
+  "sha256": "562ccc52a0aa05b00fc5758c1e85d44fd9ded14d5329a308a47800bc8bb8e677",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-preacher-curl",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w229": {
+  "source": "https://wger.de/media/exercise-video/465/e514eea3-7d8a-4e97-a3c1-0557854cfe1c.mp4",
+  "video": "https://wger.de/media/exercise-video/465/e514eea3-7d8a-4e97-a3c1-0557854cfe1c.mp4",
+  "sha256": "eea71af6b628aecbdcddb7fe42e9618761bab7bfe85d03f0b2c315cef7545a39",
+  "author": "Goulart",
+  "recipe": "preacher-curl",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w231": {
+  "source": "https://wger.de/media/exercise-video/659/79051f8d-83b4-47e5-8397-234f6a7fde22.mp4",
+  "video": "https://wger.de/media/exercise-video/659/79051f8d-83b4-47e5-8397-234f6a7fde22.mp4",
+  "sha256": "33af96506e13e55ff7042bce7d644cd47d6f8bef5b8dc857f361e0f64918c45d",
+  "author": "Goulart",
+  "recipe": "bar-triceps-pushdown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w232": {
+  "source": "https://wger.de/media/exercise-video/659/bef6b219-61db-4770-b824-c77213b6f300.mp4",
+  "video": "https://wger.de/media/exercise-video/659/bef6b219-61db-4770-b824-c77213b6f300.mp4",
+  "sha256": "5021fbf0bf990015350e4693496fb3ff9deab5b76bde5b1dba41d19497fa6f9a",
+  "author": "Goulart",
+  "recipe": "bar-triceps-pushdown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w233": {
+  "source": "https://wger.de/media/exercise-video/211/51160514-031e-45ef-a526-385b7d76dfbd.mp4",
+  "video": "https://wger.de/media/exercise-video/211/51160514-031e-45ef-a526-385b7d76dfbd.mp4",
+  "sha256": "28361df834533fa1fac0bb416a9cb5d3273ef85ad87ae8c24d6790ebab2adea9",
+  "author": "Goulart",
+  "recipe": "overhead-dumbbell-triceps-extension",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w234": {
+  "source": "https://wger.de/media/exercise-video/803/1fddad2d-5db2-410c-bab4-e7de13de676b.mp4",
+  "video": "https://wger.de/media/exercise-video/803/1fddad2d-5db2-410c-bab4-e7de13de676b.mp4",
+  "sha256": "3eedc304cdd5d97fbc93df8cb8a90dc17aa765f08b821632136dabf12f9e07ad",
+  "author": "Goulart",
+  "recipe": "mk-cable-single-arm-rope-pushdown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w235": {
+  "source": "https://wger.de/media/exercise-video/803/73b90025-3e1e-4edf-bc40-95e94a5680c6.mp4",
+  "video": "https://wger.de/media/exercise-video/803/73b90025-3e1e-4edf-bc40-95e94a5680c6.mp4",
+  "sha256": "adf37d808fadae6302799aaab0eb36e95afedb2a85107396eb1512b7887a9831",
+  "author": "Goulart",
+  "recipe": "mk-cable-single-arm-rope-pushdown",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w236": {
+  "source": "https://wger.de/media/exercise-video/245/aa9632d2-91b1-4d6a-a07e-926a312a93c6.mp4",
+  "video": "https://wger.de/media/exercise-video/245/aa9632d2-91b1-4d6a-a07e-926a312a93c6.mp4",
+  "sha256": "f390b75a09fc26ae60ec1cc092f7e79bf203eaf591a5f40752b6f3c8fa563948",
+  "author": "Goulart",
+  "recipe": "lying-dumbbell-triceps-extension",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w237": {
+  "source": "https://wger.de/media/exercise-video/246/55465ec1-d5cd-4b69-9115-1594037c828c.mp4",
+  "video": "https://wger.de/media/exercise-video/246/55465ec1-d5cd-4b69-9115-1594037c828c.mp4",
+  "sha256": "81a00e643b82d792ede3890133530c26b980f38ed55d6c2c96c03e6f163ce0ef",
+  "author": "Goulart",
+  "recipe": "mk-ez-bar-skullcrusher",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w245": {
+  "source": "https://wger.de/media/exercise-video/294/77b99a16-da82-4236-8f1c-54d51e8b9d57.mp4",
+  "video": "https://wger.de/media/exercise-video/294/77b99a16-da82-4236-8f1c-54d51e8b9d57.mp4",
+  "sha256": "f42d7b5df82c3c3f7b6676a0fac66d4328a733668ef38541fbe4e7ddd6f6737c",
+  "author": "Goulart",
+  "recipe": "hip-thrust",
+  "angle": "hip",
+  "license": "CC BY-SA 4.0"
+ },
+ "w248": {
+  "source": "https://wger.de/media/exercise-video/655/da2fafdb-4925-4d70-87f4-55b9161e7423.mp4",
+  "video": "https://wger.de/media/exercise-video/655/da2fafdb-4925-4d70-87f4-55b9161e7423.mp4",
+  "sha256": "8e169342de5ffb426667f3e04f656af2cbe0858187e456c6b4167c3030fbbfbe",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-tricep-kickback",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ },
+ "w250": {
+  "source": "https://wger.de/media/exercise-video/655/349223a2-995e-48f4-bb96-d530c0f24022.mp4",
+  "video": "https://wger.de/media/exercise-video/655/349223a2-995e-48f4-bb96-d530c0f24022.mp4",
+  "sha256": "fbd8e3fb86eb0ea3f581cf29a46425ebfb5346ba803a1e96bcb8eb785a387413",
+  "author": "Goulart",
+  "recipe": "mk-dumbbell-tricep-kickback",
+  "angle": "elbow",
+  "license": "CC BY-SA 4.0"
+ }
+}

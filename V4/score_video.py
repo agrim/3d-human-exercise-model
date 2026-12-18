@@ -50,7 +50,7 @@ def measure(joints, kind):
     return angle(*(joints[k] for k in TRIPLETS[kind]))
 
 
-def compare(clip, track, kind, curves=None):
+def compare(clip, track, kind, curves=None, *, side_filter=None):
     t, p = track["t"], track["p"]
     if len(t) < 15:
         return {"reason": "short clip"}
@@ -58,6 +58,8 @@ def compare(clip, track, kind, curves=None):
     clock = np.array([f["time"] for f in rows]) / clip["duration"]
     choices = []
     for i, side in enumerate(("left", "right")):
+        if side_filter and side_filter != side:
+            continue
         if kind == "spread":
             keys = {
                 s + j: (s + j, INDICES[j] + n)

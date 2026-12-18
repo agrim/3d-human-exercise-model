@@ -23,7 +23,7 @@ class AuthoringTests(TestCase):
             self.assertEqual(row["excluded"], reject(row), name)
             self.assertEqual(row["fingerprint"] in MUSCLES, not row["excluded"], name)
             self.assertEqual(row["fingerprint"] in OPTICAL, bool(row["optical"]), name)
-        self.assertEqual(len(MUSCLES), 685)
+        self.assertEqual(len(MUSCLES), 716)
         for raw in MUSCLES.values():
             self.assertEqual(len(bytes.fromhex(raw)), 250)
         timing = json.loads((HERE / "timing.json").read_text())
@@ -36,6 +36,69 @@ class AuthoringTests(TestCase):
             self.assertEqual(row["trainingCycles"] + 1, videos[vid]["cycles"])
             self.assertGreaterEqual(row["trainingCycles"], 2)
             self.assertLess(np.pi * (2 * abs(coeff[0]) + max(map(abs, coeff[1:]))), 1.0)
+
+    def test_camera_profiles_are_individual_and_checked(self):
+        from eml.reference_timing import CORRECTIONS
+        from reference_data import review_data
+
+        rows, fits = review_data()
+        catalog = json.loads((HERE / "simulation.json").read_text())["exercises"]
+        data = json.loads((HERE / "camera_scores.json").read_text())["fits"]
+        self.assertEqual(len(data), len(CORRECTIONS))
+        self.assertFalse(CORRECTIONS.keys() & TIMING.keys())
+        for k, entry in data.items():
+            i, coeff = CORRECTIONS[catalog[k]["fingerprint"]]
+            self.assertEqual(fits[k], i)
+            self.assertEqual(rows[i]["recipe"], k)
+            self.assertFalse(rows[i]["rangeFlag"])
+            self.assertGreaterEqual(entry["trainingCycles"], 1)
+            self.assertLess(entry["finalAfter"], entry["finalBefore"])
+            self.assertLess(rows[i]["normalizedError"], rows[i]["before"])
+            self.assertLess(np.pi * (2 * abs(coeff[0]) + max(map(abs, coeff[1:]))), 1)
+        for row in rows.values():
+            if "before" in row:
+                self.assertLessEqual(row["normalizedError"] - row["before"], 0.005001)
+
+    def test_range_changes_match_corrected_poses_and_camera_sides(self):
+        from eml.alignment import POSES
+        from reference_data import review_data
+
+        rows, _ = review_data()
+        catalog = json.loads((HERE / "simulation.json").read_text())["exercises"]
+        ranges = json.loads((HERE / "ranges.json").read_text())
+        for k, entry in ranges.items():
+            row = rows[entry["reference"]]
+            self.assertEqual(POSES[k], catalog[k]["fingerprint"])
+            self.assertEqual(
+                (k, entry["side"], entry["angle"]),
+                (row["recipe"], row["side"], row["angle"]),
+            )
+            self.assertEqual(entry["after"], row["modelRange"])
+            self.assertEqual(entry["video"], row["videoRange"])
+            self.assertLess(
+                abs(entry["after"] - entry["video"]),
+                abs(entry["before"] - entry["video"]),
+            )
+
+    def test_buoyancy_and_drag_use_immersion_and_velocity(self):
+        import mujoco as mj
+
+        body = Body()
+        m, d = body.m, body.d
+        mj.mj_forward(m, d)
+        force = np.zeros(m.nv)
+        body.water(force, -10)
+        self.assertFalse(np.any(force))
+        body.water(force, 10)
+        self.assertAlmostEqual(
+            force[2], -9.81 * m.body_mass.sum() * 1000 / 985, places=6
+        )
+        d.qvel[0] = 0.5
+        mj.mj_forward(m, d)
+        moving = np.zeros(m.nv)
+        body.water(moving, 10)
+        self.assertGreater(moving[0], 0)
+        self.assertAlmostEqual(moving[2], force[2], places=6)
 
     def test_moment_projection_matches_coordinate_derivative(self):
         body = Body()

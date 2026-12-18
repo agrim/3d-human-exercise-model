@@ -114,10 +114,15 @@ class Body:
         q[self.dep] = a + x * (b + x * (c + x * (e + x * f)))
         self.P[self.dep - 1, self.src_col] = b + x * (2 * c + x * (3 * e + x * 4 * f))
 
-    def fit(self, frame, previous, rotation=0.0):
+    def fit(self, frame, previous, rotation=0.0, tilt=0.0):
         m, d = self.m, self.d
         p = frame["positions"]
         pelvis = C @ Rotation.from_quat(frame["rotations"]["pelvis"]).as_matrix() @ C.T
+        # EML sometimes bakes lumbar flexion into the root rotation. Register
+        # the pelvis separately and let the original trunk and limb vectors
+        # determine how much lumbar flexion the model has to recover.
+        if tilt:
+            pelvis = pelvis @ Rotation.from_euler("x", -tilt, degrees=True).as_matrix()
         d.qpos[:] = m.qpos0
         d.qpos[:3] = C @ p["pelvis"] + pelvis @ np.array([0.0, -0.06, 0.08])
         d.qpos[3:7] = Rotation.from_matrix(pelvis).as_quat(scalar_first=True)
@@ -179,6 +184,26 @@ class Body:
         error = np.degrees(np.arccos(np.clip((target * direction).sum(axis=1), -1, 1)))
         return d.qpos.copy(), error[[1, 2, 3, 4, 6, 7, 8, 9]]
 
+    def water(self, force, surface):
+        """Segment buoyancy and quadratic drag relative to still water."""
+        m, d = self.m, self.d
+        ids = np.flatnonzero(m.body_mass > 0)
+        mass = m.body_mass[ids]
+        # Equivalent spheres approximate volume and wetted cross section.
+        volume = mass / 985.0
+        radius = np.cbrt(3 * volume / (4 * np.pi))
+        h = np.clip(1 + (surface - d.xipos[ids, 2]) / radius, 0, 2)
+        fraction = h * h * (3 - h) / 4
+        velocity = np.zeros(6)
+        for i, b in enumerate(ids):
+            if fraction[i] <= 0:
+                continue
+            mj.mj_objectVelocity(m, d, mj.mjtObj.mjOBJ_BODY, b, velocity, 0)
+            v = velocity[3:]
+            drag = -0.5 * 1000 * 0.47 * np.pi * radius[i] ** 2 * np.linalg.norm(v) * v
+            drag[2] += volume[i] * 1000 * 9.81
+            mj.mj_applyFT(m, d, -fraction[i] * drag, np.zeros(3), d.xipos[b], b, force)
+
     def external(self, frame, gear, force, context):
         m, d = self.m, self.d
         # Assign weight to nearby hands. EML does not encode actual weights.
@@ -208,7 +233,8 @@ class Body:
         contacts = []
         pos = frame["positions"]
         if "swim" in name:
-            return  # No hydrodynamic model. Keep the base residual visible.
+            self.water(force, level)
+            return
         # Resolve elevated supports before falling back to the ground.
         if "pedal" in kinds:
             contacts.extend(["calcn_l", "calcn_r"])
@@ -390,8 +416,24 @@ def velocity(m, q, dt):
     return v
 
 
+def input_clip(path):
+    # The baseline contains the previous response. Regenerate only the
+    # catalog entries whose display setup has changed. Their new document
+    # hashes have no baked tracks, avoiding feedback from the current bake.
+    from eml import Program, load
+    from eml.alignment import POSES, aligned
+
+    if path.stem in POSES:
+        source = Program(load(path.parent.parent / "recipes" / path.name))
+        display = aligned(source)
+        if source is display:
+            raise ValueError(f"Changed alignment input {path.stem}")
+        return display.demonstration(16)
+    return json.loads(path.read_bytes())
+
+
 def process(path, body):
-    clip = json.loads(path.read_bytes())
+    clip = input_clip(path)
     frames = clip["frames"]
     period = clip["duration"]
     times = np.array([f["time"] for f in frames])
@@ -424,6 +466,10 @@ def process(path, body):
         and "support" in frames[0]["equipment"][item["id"]]["sockets"]
     ]
     context = clip["id"], kinds, level if 0 < level < 0.125 else 0.0, platforms
+    if "swim" in clip["id"]:
+        # Fixed waterline. The limbs leave and re-enter the water.
+        surface = np.median([f["positions"]["pelvis"][1] for f in frames]) + 0.125
+        context = clip["id"], kinds, surface, platforms
     poses, errors = [], []
     for f in frames:
         q, e = body.fit(f, poses[-1] if poses else None)
@@ -443,6 +489,23 @@ def process(path, body):
                     retry[i], residuals[i] = body.fit(frames[i], retry[i - step])
             if np.percentile(residuals, 95) < np.percentile(errors, 95):
                 poses, errors = retry, residuals
+    # For deep hip flexion fit a single pelvis registration for the take.
+    # Evaluate unchanged target vectors and limits, while fitting the trunk direction.
+    tilt = 0
+    if (
+        np.percentile(errors, 95) > 15
+        and np.percentile(np.array(errors)[:, [2, 6]], 95) > 15
+    ):
+        for angle in (12, 24, 36):
+            retry, residuals = [], []
+            for frame in frames:
+                q, e = body.fit(frame, retry[-1] if retry else None, tilt=angle)
+                retry.append(q)
+                residuals.append(e)
+            if np.percentile(residuals, 95) < np.percentile(errors, 95):
+                poses, errors, tilt = retry, residuals, angle
+            if np.percentile(errors, 95) < 12:
+                break
     # Uniform samples for physical derivatives, independent of the authored
     # phase boundaries. Differentiate quaternions on SO(3).
     n = max(16, round(period * 16))
@@ -497,6 +560,8 @@ def process(path, body):
         "rootForce": float(np.mean(root)),
         "peak": float(signals.max()),
     }
+    if tilt:
+        metrics["pelvisRegistrationDegrees"] = tilt
     return (
         signals,
         metrics,

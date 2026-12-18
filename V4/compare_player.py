@@ -7,28 +7,30 @@ import html
 import json
 from pathlib import Path
 
+from reference_data import review_data
+
 HERE = Path(__file__).parent
 EXAMPLES = [
-    "mk-high-knees-running",
-    "mk-treadmill-run",
-    "mk-jumping-jack",
-    "bodyweight-squat",
-    "lunge",
-    "overhead-press",
-    "dumbbell-shoulder-press",
-    "deadlift",
-    "push-up",
-    "bench-press",
-    "chin-up",
-    "lateral-lunge",
-    "mk-dumbbell-deadlift",
-    "mk-dumbbell-row-bilateral",
-    "barbell-curl",
-    "dumbbell-lateral-raise",
-    "mk-cycling-sprint",
-    "step-up",
-    "plank",
+    "mk-turkish-get-up",
     "squat",
+    "mk-barbell-bulgarian-split-squat",
+    "mk-prone-y-t-raises",
+    "mk-90-90-hip-switches",
+    "mk-freestyle-swim",
+    "mk-breaststroke-swim",
+    "mk-butterfly-swim",
+    "mk-toes-to-bar",
+    "mk-back-extension",
+    "mk-barbell-reverse-lunge",
+    "mk-suspension-lunge",
+    "mk-suspension-assisted-single-leg-squat",
+    "mk-band-lateral-raise",
+    "crunch",
+    "mk-kettlebell-windmill",
+    "mk-spiderman-stretch",
+    "concentration-curl",
+    "mk-single-leg-back-extension",
+    "mk-smith-machine-calf-raise",
 ]
 
 
@@ -48,8 +50,8 @@ def reduced(path):
 
 def build(old, new, out, include_all):
     score = json.loads((HERE / "simulation.json").read_text())
-    videos = json.loads((HERE / "video_comparison.json").read_text())["videos"]
-    fits = json.loads((HERE / "timing.json").read_text())
+    videos, fits = review_data()
+    ranges = json.loads((HERE / "ranges.json").read_text())
     by_key = {}
     for v in videos.values():
         key = v["recipe"]
@@ -81,7 +83,7 @@ def build(old, new, out, include_all):
     for key in cases:
         payload = [reduced(d / "clips" / (key + ".json")) for d in (old, new)]
         metrics = score["exercises"][key]
-        reference = videos[fits[key]["videoId"]] if key in fits else by_key.get(key)
+        reference = videos[fits[key]] if key in fits else by_key.get(key)
         capture = score["optical"].get(key)
         pace = (
             capture["train"][2] if capture else reference and reference["videoSeconds"]
@@ -93,6 +95,9 @@ def build(old, new, out, include_all):
             if metrics["videoTiming"] or key in fits
             else ""
         )
+        if key in ranges:
+            text = " + ".join(filter(None, [text, "Video range"]))
+            reference = reference or videos[ranges[key]["reference"]]
         state = "V4 fallback" if metrics["excluded"] else "Muscle simulation"
         rows.append(
             {

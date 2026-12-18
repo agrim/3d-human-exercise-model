@@ -40,8 +40,8 @@ canvas{height:43vh}b{font-size:11px;left:5px;top:5px}footer{gap:6px}footer label
 <aside><strong id="status">Opening the model…</strong><span id="timing"></span><a hidden id="reference" target="_blank" rel="noopener">Watch human demonstration</a></aside>
 <p>Drag to rotate both views. Choose Revised for a larger model. Red marks primary muscles and amber marks secondary muscles.</p>
 <details><summary>Methods, sources and model credits</summary>
-<p>Motion is prescribed by EML. The offline MyoSim calculation estimates activation under assumed loads. Clips that exceeded the fit or support limits keep V4’s previous response. Reference tempo changes playback speed only. Variants and ranges of motion can differ.</p>
-<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Follow the selected link to open the original footage.</p>
+<p>Motion is prescribed by EML. The offline MyoSim calculation estimates activation under assumed loads. All 716 clips passed the simulation limits. Selected exercises have additional video or optical corrections. Reference tempo changes playback speed only. Variants and ranges of motion can differ.</p>
+<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Public-domain recordings via DVIDS. Use of DoD imagery does not imply endorsement. Follow the selected link to open the source.</p>
 <pre>@@credits@@</pre></details>
 <script type="module">
 @@renderer@@
@@ -83,8 +83,8 @@ async function main(){
    active=item;progress=last=0;zoom=false;pace.checked=false;$('#focus').textContent='Close-up';
    $('label').hidden=!item.pace;$('#period').textContent=item.pace?item.pace.toFixed(2)+' s':'';
    $('#status').textContent=[item.state,item.source].filter(Boolean).join(' + ');
-   $('#timing').textContent='EML · '+clips[1].duration.toFixed(2)+' s'+(item.capture?' · Optical cadence':item.reference?' · '+item.reference.author+' via wger':'');
-   link.hidden=!item.reference;if(item.reference)link.href=item.reference.video;
+   $('#timing').textContent='EML · '+clips[1].duration.toFixed(2)+' s'+(item.capture?' · Optical cadence':item.reference?' · '+item.reference.author+' via '+item.reference.provider:'');
+   link.hidden=!item.reference;if(item.reference)link.href=item.reference.source;
    view(['mk-treadmill-run','mk-cycling-sprint','push-up','mk-high-knees-running'].includes(item.id)?75:32);
    move.disabled=play.disabled=false;
  };

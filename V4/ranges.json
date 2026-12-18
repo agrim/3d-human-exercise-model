@@ -1,0 +1,90 @@
+{
+  "crunch": {
+    "after": 30.2,
+    "angle": "hip",
+    "before": 20.4,
+    "reference": "d132",
+    "side": "right",
+    "video": 37.5
+  },
+  "hip-adduction": {
+    "after": 46.9,
+    "angle": "spread",
+    "before": 63.2,
+    "reference": "w247",
+    "side": "left",
+    "video": 20.5
+  },
+  "mk-band-lateral-raise": {
+    "after": 92.0,
+    "angle": "arm",
+    "before": 72.1,
+    "reference": "d284",
+    "side": "right",
+    "video": 121.8
+  },
+  "mk-barbell-bulgarian-split-squat": {
+    "after": 67.4,
+    "angle": "knee",
+    "before": 38.1,
+    "reference": "d4",
+    "side": "left",
+    "video": 92.5
+  },
+  "mk-barbell-split-squat": {
+    "after": 67.4,
+    "angle": "knee",
+    "before": 38.1,
+    "reference": "d9",
+    "side": "left",
+    "video": 90.4
+  },
+  "mk-dumbbell-bulgarian-split-squat": {
+    "after": 67.4,
+    "angle": "knee",
+    "before": 38.1,
+    "reference": "d10",
+    "side": "left",
+    "video": 72.2
+  },
+  "mk-kettlebell-windmill": {
+    "after": 43.1,
+    "angle": "hip",
+    "before": 34.8,
+    "reference": "d169",
+    "side": "right",
+    "video": 57.7
+  },
+  "mk-suspension-assisted-single-leg-squat": {
+    "after": 83.4,
+    "angle": "knee",
+    "before": 64.7,
+    "reference": "d25",
+    "side": "left",
+    "video": 107.9
+  },
+  "mk-suspension-biceps-curl": {
+    "after": 92.5,
+    "angle": "elbow",
+    "before": 118.3,
+    "reference": "d145",
+    "side": "right",
+    "video": 48.4
+  },
+  "mk-suspension-chest-press": {
+    "after": 62.6,
+    "angle": "elbow",
+    "before": 80.1,
+    "reference": "d297",
+    "side": "right",
+    "video": 46.1
+  },
+  "mk-suspension-lunge": {
+    "after": 67.4,
+    "angle": "knee",
+    "before": 38.1,
+    "reference": "d263",
+    "side": "left",
+    "video": 84.1
+  }
+}
