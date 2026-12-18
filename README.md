@@ -1,6 +1,6 @@
 # V4 exercise human for Simple Trainer
 
-Use the `v4` branches of this repository and EML together. The tested EML revision is `30c98d5eedcf630f85e4a39f22b1a4bcb73b2f71`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
+Use the `v4` branches of this repository and EML together. The tested EML revision is `02bc9fb845b4953c40e1d632a42c349aaf20110a`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
 
 [Open the detailed Blender master](V4/ExerciseHuman.blend) · [Geometry profiles and shape editing](V4/README.md)
 
@@ -8,10 +8,12 @@ The detailed body is the default in the local preview and iOS Exercise Studio. U
 
 ## V4 motion
 
+[Muscle simulation and real-person comparisons](V4/SIMULATION.md) cover the offline calculation for all 716 exercises, the 685 accepted muscle profiles, five optical movement matches and 32 additional camera timing fits. Use the [per-exercise report](V4/simulation.json) to identify fallbacks.
+
 - The spine turns with a reach, the clavicles share the lift with the upper arms and the neck helps steady the head. For a closer look, watch **Overhead Press** from the front, **Running Intervals** from the side and **Skater Bound** from behind. **Cycling Sprint** shows a continuous crank turn with both hands held on the bars.
-- EML’s `Program.demonstration` estimates weight transfer using the combined center of mass, its acceleration, and planted foot contacts. It also adjusts motion within the authored phases of six exercises using video-derived wrist and hip profiles. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.
+- EML’s `Program.demonstration` estimates weight transfer using the combined center of mass, its acceleration, and planted foot contacts. It also adjusts motion within the authored phases of 38 exercises using video-derived trajectories. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.
 - Metal and WebGL blend 11 editable Blender shape keys before skinning. When the chest rests against a pad, the lower ribs expand sideways. Breathing expands the upper abdomen and rib cage with a short delay between them. Damped springs respond to joint angle and estimated load, changing elbow, shoulder, hip and knee contours independently of exercise highlights. Equipment remains rigid. The Metal shadow pass uses the same surface as the visible body.
-- These cues approximate changes in shape. The model does not calculate internal diaphragm motion, muscle forces or ground reaction forces. Use `Program.compile` for the authored reference frames.
+- These cues approximate changes in shape. The offline solver estimates muscle recruitment and vertical support reactions. The renderer has no internal diaphragm geometry. Use `Program.compile` for the authored reference frames.
 
 ## Published studio
 

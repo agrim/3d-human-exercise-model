@@ -1,0 +1,90 @@
+"""Checks for the optional V4 authoring environment, with sibling EML on PYTHONPATH."""
+
+import json
+from pathlib import Path
+from unittest import TestCase
+
+import numpy as np
+from bake import encode, reject
+from eml.baked import MUSCLES, OPTICAL
+from eml.video_timing import TIMING
+from muscles import Body
+from score_video import GRID, compare
+
+HERE = Path(__file__).parent
+
+
+class AuthoringTests(TestCase):
+    def test_bake_and_calibrations_match_catalog(self):
+        catalog = json.loads((HERE / "simulation.json").read_text())["exercises"]
+        self.assertEqual(len(catalog), 716)
+        self.assertEqual(len({row["fingerprint"] for row in catalog.values()}), 716)
+        for name, row in catalog.items():
+            self.assertEqual(row["excluded"], reject(row), name)
+            self.assertEqual(row["fingerprint"] in MUSCLES, not row["excluded"], name)
+            self.assertEqual(row["fingerprint"] in OPTICAL, bool(row["optical"]), name)
+        self.assertEqual(len(MUSCLES), 685)
+        for raw in MUSCLES.values():
+            self.assertEqual(len(bytes.fromhex(raw)), 250)
+        timing = json.loads((HERE / "timing.json").read_text())
+        videos = json.loads((HERE / "video_comparison.json").read_text())["videos"]
+        self.assertEqual(len(timing), len(TIMING))
+        for name, row in timing.items():
+            vid, coeff = TIMING[catalog[name]["fingerprint"]]
+            self.assertEqual(row["videoId"], vid)
+            self.assertEqual(videos[vid]["recipe"], name)
+            self.assertEqual(row["trainingCycles"] + 1, videos[vid]["cycles"])
+            self.assertGreaterEqual(row["trainingCycles"], 2)
+            self.assertLess(np.pi * (2 * abs(coeff[0]) + max(map(abs, coeff[1:]))), 1.0)
+
+    def test_moment_projection_matches_coordinate_derivative(self):
+        body = Body()
+        q = body.d.qpos
+        q[body.free] = body.bounds.mean(axis=0)
+        body.couple()
+        initial = q.copy()
+        direction = np.linspace(-0.3, 0.4, len(body.free))
+        jacobian = body.P.copy()
+        q[body.free] += direction * 1e-6
+        body.couple()
+        np.testing.assert_allclose(
+            (q[7:] - initial[7:]) * 1e6, (jacobian @ direction)[6:], atol=1.0e-5
+        )
+
+    def test_invalid_signals_are_rejected(self):
+        for value in (np.nan, np.inf, -0.01, 1.01):
+            with self.assertRaises(ValueError):
+                encode(np.full((3, 10), value))
+
+    def test_obscured_tracking_and_time_alignment(self):
+        t = np.arange(401) / 50.0
+        angle = 1.1 + 0.8 * np.cos(np.pi * t)
+        p = np.zeros((len(t), 33, 4))
+        p[:, 11, 0] = 1
+        p[:, 15, 0] = np.cos(angle)
+        p[:, 15, 1] = np.sin(angle)
+        clip = {
+            "duration": 2.0,
+            "frames": [
+                {
+                    "time": float(x),
+                    "positions": {
+                        side + joint: p[i, j, :3]
+                        for side in ("left", "right")
+                        for j, joint in (
+                            (11, "UpperArm"),
+                            (13, "Forearm"),
+                            (15, "Hand"),
+                        )
+                    },
+                }
+                for i, x in enumerate(t[:101])
+            ],
+        }
+        track = {"t": t, "p": p}
+        self.assertIn("reason", compare(clip, track, "elbow"))
+        p[:, [11, 13, 15], 3] = 1
+        result = compare(clip, track, "elbow")
+        self.assertEqual(result["side"], "left")
+        self.assertLess(result["normalizedError"], 1 / len(GRID))
+        self.assertEqual(result["videoSeconds"], 2)

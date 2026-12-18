@@ -1,0 +1,194 @@
+{
+  "assisted-pull-up": {
+    "lastAfter": 0.155808,
+    "lastBefore": 0.226855,
+    "trainingCycles": 2,
+    "videoId": "243"
+  },
+  "bar-triceps-pushdown": {
+    "lastAfter": 0.151626,
+    "lastBefore": 0.167426,
+    "trainingCycles": 6,
+    "videoId": "175"
+  },
+  "barbell-curl": {
+    "lastAfter": 0.092354,
+    "lastBefore": 0.107962,
+    "trainingCycles": 5,
+    "videoId": "130"
+  },
+  "bench-press": {
+    "lastAfter": 0.0726,
+    "lastBefore": 0.113633,
+    "trainingCycles": 4,
+    "videoId": "199"
+  },
+  "cable-curl": {
+    "lastAfter": 0.13773,
+    "lastBefore": 0.167874,
+    "trainingCycles": 2,
+    "videoId": "174"
+  },
+  "deadlift": {
+    "lastAfter": 0.231517,
+    "lastBefore": 0.25175,
+    "trainingCycles": 2,
+    "videoId": "169"
+  },
+  "dumbbell-bench-press": {
+    "lastAfter": 0.154028,
+    "lastBefore": 0.15422,
+    "trainingCycles": 4,
+    "videoId": "196"
+  },
+  "dumbbell-curl": {
+    "lastAfter": 0.025207,
+    "lastBefore": 0.051935,
+    "trainingCycles": 2,
+    "videoId": "224"
+  },
+  "dumbbell-front-raise": {
+    "lastAfter": 0.041668,
+    "lastBefore": 0.08699,
+    "trainingCycles": 2,
+    "videoId": "121"
+  },
+  "dumbbell-lateral-raise": {
+    "lastAfter": 0.175672,
+    "lastBefore": 0.227557,
+    "trainingCycles": 8,
+    "videoId": "184"
+  },
+  "hack-squat": {
+    "lastAfter": 0.040157,
+    "lastBefore": 0.096847,
+    "trainingCycles": 2,
+    "videoId": "157"
+  },
+  "hammer-curl": {
+    "lastAfter": 0.037129,
+    "lastBefore": 0.051903,
+    "trainingCycles": 2,
+    "videoId": "227"
+  },
+  "hip-thrust": {
+    "lastAfter": 0.094144,
+    "lastBefore": 0.114556,
+    "trainingCycles": 5,
+    "videoId": "246"
+  },
+  "incline-dumbbell-press": {
+    "lastAfter": 0.118461,
+    "lastBefore": 0.119201,
+    "trainingCycles": 7,
+    "videoId": "200"
+  },
+  "lat-pulldown": {
+    "lastAfter": 0.284182,
+    "lastBefore": 0.303159,
+    "trainingCycles": 3,
+    "videoId": "104"
+  },
+  "lying-leg-curl": {
+    "lastAfter": 0.089188,
+    "lastBefore": 0.09469,
+    "trainingCycles": 4,
+    "videoId": "212"
+  },
+  "machine-chest-press": {
+    "lastAfter": 0.056758,
+    "lastBefore": 0.063552,
+    "trainingCycles": 7,
+    "videoId": "87"
+  },
+  "machine-shoulder-press": {
+    "lastAfter": 0.070981,
+    "lastBefore": 0.089478,
+    "trainingCycles": 4,
+    "videoId": "116"
+  },
+  "mk-barbell-upright-row": {
+    "lastAfter": 0.226327,
+    "lastBefore": 0.285613,
+    "trainingCycles": 3,
+    "videoId": "128"
+  },
+  "mk-cable-front-raise": {
+    "lastAfter": 0.074617,
+    "lastBefore": 0.135886,
+    "trainingCycles": 2,
+    "videoId": "122"
+  },
+  "mk-cable-incline-bench-press": {
+    "lastAfter": 0.083301,
+    "lastBefore": 0.141962,
+    "trainingCycles": 4,
+    "videoId": "160"
+  },
+  "mk-cable-low-to-high-fly": {
+    "lastAfter": 0.07967,
+    "lastBefore": 0.10371,
+    "trainingCycles": 6,
+    "videoId": "90"
+  },
+  "mk-cable-tricep-kickback": {
+    "lastAfter": 0.052316,
+    "lastBefore": 0.10454,
+    "trainingCycles": 6,
+    "videoId": "144"
+  },
+  "mk-dumbbell-tricep-kickback": {
+    "lastAfter": 0.062954,
+    "lastBefore": 0.121302,
+    "trainingCycles": 2,
+    "videoId": "249"
+  },
+  "mk-ez-bar-skullcrusher": {
+    "lastAfter": 0.092844,
+    "lastBefore": 0.150084,
+    "trainingCycles": 3,
+    "videoId": "238"
+  },
+  "mk-incline-machine-chest-press": {
+    "lastAfter": 0.058982,
+    "lastBefore": 0.073903,
+    "trainingCycles": 4,
+    "videoId": "162"
+  },
+  "mk-meadows-row": {
+    "lastAfter": 0.019173,
+    "lastBefore": 0.022015,
+    "trainingCycles": 4,
+    "videoId": "91"
+  },
+  "mk-parralel-bar-dips": {
+    "lastAfter": 0.044012,
+    "lastBefore": 0.06818,
+    "trainingCycles": 2,
+    "videoId": "64"
+  },
+  "preacher-curl": {
+    "lastAfter": 0.127546,
+    "lastBefore": 0.159585,
+    "trainingCycles": 3,
+    "videoId": "230"
+  },
+  "pull-up": {
+    "lastAfter": 0.155808,
+    "lastBefore": 0.226855,
+    "trainingCycles": 2,
+    "videoId": "244"
+  },
+  "row": {
+    "lastAfter": 0.205563,
+    "lastBefore": 0.272411,
+    "trainingCycles": 7,
+    "videoId": "93"
+  },
+  "seated-leg-curl": {
+    "lastAfter": 0.050627,
+    "lastBefore": 0.045427,
+    "trainingCycles": 4,
+    "videoId": "213"
+  }
+}

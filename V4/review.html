@@ -14,18 +14,28 @@ footer{margin-top:16px}input{flex:1;accent-color:#10634d}p{color:#506960;font-si
 @media(max-width:680px){main{grid-template-columns:1fr;gap:0}canvas,video{height:28vh}h1{margin:0}}
 </style>
 <header><h1>V4 movement review</h1><select aria-label="Exercise" disabled></select></header>
-<nav><button id="load" disabled>Load MoveKit preview</button><button id="start" disabled>Mark start</button><button id="end" disabled>Mark end</button><button id="clear" disabled>Clear marks</button></nav>
+<nav><a id="switch" href="/human">Human videos</a><button id="load" disabled>Load MoveKit preview</button><button id="start" disabled>Mark start</button><button id="end" disabled>Mark end</button><button id="clear" disabled>Clear marks</button></nav>
 <main>
 <section><h2>Simple Trainer · EML</h2><canvas aria-label="Rotatable anatomy model"></canvas></section>
 <section><h2>MoveKit · Evaluation only</h2><video controls muted loop playsinline preload="none"></video></section>
 </main>
 <footer><button id="play" disabled>Play</button><input type="range" min="0" max="1" step=".0001" value="0" aria-label="Rep progress" disabled><output></output></footer>
 <p role="status">Loading the local model…</p>
-<p>Drag the model to rotate. Scrub the MoveKit video and mark two successive starts of the same movement to compare one rep at the same speed.</p>
+<p id="detail"></p>
+<p>Drag the model to rotate. Scrub the video and mark two successive starts of the same movement to compare one rep at the same speed.</p>
 <p>Exercise data by <a href="https://movekit.com">MoveKit</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Exercise IDs matched to EML. <a href="https://github.com/movekit-dev/exercise-database/blob/main/NOTICE">Preview terms</a> · <a href="ATTRIBUTION.md">Anatomy credits</a></p>
 <script type="module">
 import {Atlas} from './mesh.js';
 const $=query=>document.querySelector(query);
+const human=location.pathname==='/human';
+if(human){
+  $('h1').textContent='Human movement review';
+  $('#switch').href='/review';
+  $('#switch').textContent='MoveKit previews';
+  $('#load').textContent='Load wger video';
+  $('section+section h2').textContent='Human demonstration';
+  $('p:last-of-type').innerHTML='Reference footage from <a href="https://wger.de">wger</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Joint estimates from single-camera video · <a href="ATTRIBUTION.md">Anatomy credits</a>';
+}
 const list=$('select'), video=$('video'), seek=$('input'), play=$('#play'), status=$('[role=status]');
 const read=async(path,bytes=false)=>{
   const response=await fetch(path);
@@ -33,16 +43,16 @@ const read=async(path,bytes=false)=>{
   return bytes?response.arrayBuffer():response.json();
 };
 async function setup(){
-  const [catalog,...assets]=await Promise.all([read('matches'),read('model.json'),read('vertices.bin',true),read('indices.bin',true),read('equipment.json')]);
+  const [catalog,...assets]=await Promise.all([read(human?'human-matches':'matches'),read('model.json'),read('vertices.bin',true),read('indices.bin',true),read('equipment.json')]);
   const atlas=new Atlas($('canvas'),...assets);
   for(const [key,item] of Object.entries(catalog).sort((a,b)=>a[1].title.localeCompare(b[1].title)))
     list.add(new Option(item.title+' · '+key,key));
-  let first=null,last=null,raf=0,origin=0;
+  let first=null,last=null,raf=0,origin=0,offset=0;
   function pause(){
     cancelAnimationFrame(raf);raf=0;play.textContent='Play';video.pause();
   }
   function draw(u){
-    seek.value=u;atlas.time=u*atlas.clip.duration;atlas.draw();
+    seek.value=u;atlas.time=(offset?(u+offset)%1:u)*atlas.clip.duration;atlas.draw();
     $('output').textContent=atlas.time.toFixed(2)+' s';
   }
   function tick(now){
@@ -54,7 +64,7 @@ async function setup(){
     raf=requestAnimationFrame(tick);
   }
   function clear(){
-    pause();first=last=null;
+    pause();first=last=null;offset=0;
     $('#end').disabled=$('#clear').disabled=true;
   }
   list.onchange=async()=>{
@@ -64,13 +74,28 @@ async function setup(){
     const clip=await read('clips/'+encodeURIComponent(catalog[list.value].recipe)+'.json');
     atlas.setClip(clip);draw(0);
     list.disabled=play.disabled=seek.disabled=$('#load').disabled=false;
-    status.textContent='Local model ready. Loading a preview contacts MoveKit.';
+    const row=catalog[list.value];
+    status.textContent=human?'Load the public video from wger to compare.':'Local model ready. Loading a preview contacts MoveKit.';
+    if(human){
+      const summary=row.cycles?
+         row.cycles+' tracked cycles · '+row.angle+' · '+row.videoSeconds+' s median vs '+row.modelSeconds+' s authored · '+row.videoRange+'° vs '+row.modelRange+'°'+(row.rangeFlag?' · Check range and camera angle':''):
+         'Manual comparison · '+row.reason;
+      $('#detail').textContent=row.author+' via wger · '+summary+'. Variations in equipment, technique or view may affect the comparison.';
+    }
   };
   $('#load').onclick=()=>{
     clear();video.src=catalog[list.value].url;video.load();
     status.textContent='Loading preview…';
   };
-  video.onloadeddata=()=>{$('#start').disabled=false;status.textContent='Preview ready. Mark the start of a rep.'};
+  video.onloadeddata=()=>{
+    const row=catalog[list.value];
+    $('#start').disabled=false;
+    if(human && row.cycles && !row.rangeFlag && row.firstSecond+row.firstDuration<=video.duration){
+      first=row.firstSecond;last=first+row.firstDuration;offset=row.phase;
+      video.currentTime=first;draw(0);$('#clear').disabled=false;
+      status.textContent='Linked to a tracked rep. Play or scrub the comparison. Mark a new start to realign.';
+    }else status.textContent='Preview ready. Mark the start of a rep.';
+  };
   video.onerror=()=>{if(video.hasAttribute('src'))status.textContent='Preview unavailable. The local model still works.'};
   $('#start').onclick=()=>{
     clear();first=video.currentTime;$('#end').disabled=$('#clear').disabled=false;
@@ -94,7 +119,7 @@ async function setup(){
     play.textContent='Pause';raf=requestAnimationFrame(tick);
   };
   new ResizeObserver(()=>{if(atlas.clip)atlas.draw()}).observe($('canvas'));
-  list.value='122';await list.onchange();
+  list.value=human?'119':'122';await list.onchange();
 }
 setup().catch(error=>{status.textContent=error.message});
 </script></html>

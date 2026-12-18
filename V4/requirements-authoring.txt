@@ -1,0 +1,8 @@
+# Python 3.12. Offline tools only.
+numpy==2.5.5
+scipy==1.18.1
+mujoco==4.2.0
+myo-sim==0.2.3
+mediapipe==1.4.0
+opencv-python-headless==5.1.0.95
+jsonschema==4.26.0

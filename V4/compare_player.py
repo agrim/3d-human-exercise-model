@@ -1,0 +1,126 @@
+"""Build an offline comparison of two muscle-enabled V4 model sites."""
+
+import argparse
+import base64
+import gzip
+import html
+import json
+from pathlib import Path
+
+HERE = Path(__file__).parent
+EXAMPLES = [
+    "mk-high-knees-running",
+    "mk-treadmill-run",
+    "mk-jumping-jack",
+    "bodyweight-squat",
+    "lunge",
+    "overhead-press",
+    "dumbbell-shoulder-press",
+    "deadlift",
+    "push-up",
+    "bench-press",
+    "chin-up",
+    "lateral-lunge",
+    "mk-dumbbell-deadlift",
+    "mk-dumbbell-row-bilateral",
+    "barbell-curl",
+    "dumbbell-lateral-raise",
+    "mk-cycling-sprint",
+    "step-up",
+    "plank",
+    "squat",
+]
+
+
+def pack(data):
+    if not isinstance(data, bytes):
+        data = json.dumps(data, separators=(",", ":"), allow_nan=False).encode()
+    return base64.b64encode(gzip.compress(data, compresslevel=5, mtime=0)).decode()
+
+
+def reduced(path):
+    clip = json.loads(path.read_text())
+    for f in clip["frames"]:
+        for key in ["landmarks", "diagnostics", "root"]:
+            f.pop(key, None)
+    return clip
+
+
+def build(old, new, out, include_all):
+    score = json.loads((HERE / "simulation.json").read_text())
+    videos = json.loads((HERE / "video_comparison.json").read_text())["videos"]
+    fits = json.loads((HERE / "timing.json").read_text())
+    by_key = {}
+    for v in videos.values():
+        key = v["recipe"]
+        if v.get("rangeFlag") is False and v["cycles"] > by_key.get(key, {}).get(
+            "cycles", 0
+        ):
+            by_key[key] = v
+    template = (HERE / "comparison.html").read_text()
+    for filename in ("vertices.bin", "indices.bin", "model.json", "equipment.json"):
+        if (old / filename).read_bytes() != (new / filename).read_bytes():
+            raise ValueError("Expected the same geometry and equipment in both builds")
+        template = template.replace(
+            "@@" + filename + "@@", pack((new / filename).read_bytes())
+        )
+    template = template.replace(
+        "@@renderer@@",
+        (new / "mesh.js").read_text().replace("export class Atlas", "class Atlas"),
+    )
+    template = template.replace(
+        "@@credits@@",
+        html.escape(
+            (new / "ATTRIBUTION.md").read_text() + "\n" + (new / "LICENSE").read_text()
+        ),
+    )
+    cases = list(EXAMPLES)
+    if include_all:
+        cases.extend(sorted(set(score["exercises"]) - set(cases)))
+    rows = []
+    for key in cases:
+        payload = [reduced(d / "clips" / (key + ".json")) for d in (old, new)]
+        metrics = score["exercises"][key]
+        reference = videos[fits[key]["videoId"]] if key in fits else by_key.get(key)
+        capture = score["optical"].get(key)
+        pace = (
+            capture["train"][2] if capture else reference and reference["videoSeconds"]
+        )
+        text = (
+            "Optical motion capture"
+            if capture
+            else "Video timing"
+            if metrics["videoTiming"] or key in fits
+            else ""
+        )
+        state = "V4 fallback" if metrics["excluded"] else "Muscle simulation"
+        rows.append(
+            {
+                "id": key,
+                "title": payload[1]["title"],
+                "data": pack(payload),
+                "source": text,
+                "state": state,
+                "reference": reference,
+                "pace": pace,
+                "capture": bool(capture),
+            }
+        )
+    out.write_text(
+        template.replace(
+            "@@cases@@",
+            json.dumps(rows, ensure_ascii=True, separators=(",", ":")).replace(
+                "</", "<\\/"
+            ),
+        )
+    )
+    print(len(rows), "comparisons", out.stat().st_size, "bytes")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("old", "new", "out"):
+        parser.add_argument(name, type=Path)
+    parser.add_argument("--all", action="store_true")
+    args = parser.parse_args()
+    build(args.old, args.new, args.out, args.all)

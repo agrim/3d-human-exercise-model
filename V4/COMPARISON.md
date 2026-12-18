@@ -1,5 +1,7 @@
 # V4 movement comparison
 
+For the subsequent full-body inverse dynamics build and comparisons with optical markers and 91 online videos, see [Simulation and calibration](SIMULATION.md).
+
 The comparison uses the EML and Simple Trainer IDs in the table. MoveKit supplies independent watermarked animation previews for development review. Real-person measurements come from Simple Trainer's archived Apple Vision observations of [MM-Fit RGB](https://doi.org/10.5281/zenodo.7672767). No movie or performer imagery goes into the player.
 
 ## Whole-body motion revision

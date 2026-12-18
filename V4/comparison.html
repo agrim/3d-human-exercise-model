@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>V4 · Movement comparison</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1180px;margin:auto;padding:clamp(12px,2.7vw,38px);background:#f4f7f5;color:#19332d;font:15px/1.45 system-ui}
+header,nav,footer,aside{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header{margin-bottom:15px}header div{margin-right:auto}strong,a{color:#146448}
+h1{margin:0;font-size:clamp(22px,3vw,32px);letter-spacing:-.04em}
+button,select{background:white;color:inherit;border:1px solid #becfc6;border-radius:9px;padding:9px 12px;font:inherit;max-width:100%;cursor:pointer}
+button:hover,select:hover{background:#edf4ef}#play{background:#126448;border:0;color:white;min-width:80px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1px;border:1px solid #ccd9d1;border-radius:16px;overflow:hidden;background:#ccd9d1;margin:14px 0}
+section{position:relative;background:linear-gradient(white,#e8f0ed);min-width:0}
+b{position:absolute;left:10px;top:10px;border-radius:6px;padding:5px 9px;background:#e8edeb;color:#445e56;pointer-events:none}
+section+section b{color:#075440;background:#d2f2e2}
+main[data-view="1"] section:first-child,main[data-view="0"] section:last-child{display:none}
+main:not([data-view="both"]){grid-template-columns:1fr}
+canvas{display:block;width:100%;height:clamp(300px,55vh,660px);touch-action:none;cursor:grab}
+input{accent-color:#126448}#seek{flex:1;min-width:40px}
+output{font-variant-numeric:tabular-nums}
+p,summary,aside{color:#53655f;font-size:14px}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+aside{margin-top:16px}#pace{margin-inline-start:0}small{font-size:14px}
+@media(max-width:680px){
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}header div{grid-column:span 2}
+nav{gap:4px}button,select{font-size:13px;padding:9px 6px}nav button{flex:auto}
+canvas{height:43vh}b{font-size:11px;left:5px;top:5px}footer{gap:6px}footer label{flex-basis:100%}#seek{width:50px}
+}
+</style>
+<header><div><strong>Simple Trainer · V4</strong><h1>Movement comparison</h1></div>
+<select id="move" aria-label="Exercise" disabled></select>
+<select id="view" aria-label="Layout"><option value="both">Compare</option><option value="1">Revised</option><option value="0">Previous</option></select></header>
+<nav><button data-angle="32">Three-quarter</button><button data-angle="0">Front</button><button data-angle="90">Side</button><button data-angle="180">Back</button><button id="focus">Close-up</button></nav>
+<main data-view="both"><section><b>Previous V4</b><canvas></canvas></section><section><b>Revised V4</b><canvas></canvas></section></main>
+<footer><button id="play" disabled>Play</button><input type="range" id="seek" min="0" max="1" step="0.0001" value="0" aria-label="Rep progress"><output></output>
+<select id="rate" aria-label="Speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select>
+<label hidden><input type="checkbox" id="pace">Reference tempo · <span id="period"></span></label></footer>
+<aside><strong id="status">Opening the model…</strong><span id="timing"></span><a hidden id="reference" target="_blank" rel="noopener">Watch human demonstration</a></aside>
+<p>Drag to rotate both views. Choose Revised for a larger model. Red marks primary muscles and amber marks secondary muscles.</p>
+<details><summary>Methods, sources and model credits</summary>
+<p>Motion is prescribed by EML. The offline MyoSim calculation estimates activation under assumed loads. Clips that exceeded the fit or support limits keep V4’s previous response. Reference tempo changes playback speed only. Variants and ranges of motion can differ.</p>
+<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Follow the selected link to open the original footage.</p>
+<pre>@@credits@@</pre></details>
+<script type="module">
+@@renderer@@
+const cases=@@cases@@;
+const $=q=>document.querySelector(q);
+function unpack(value){
+ const bytes=Uint8Array.from(atob(value),c=>c.charCodeAt(0));
+ return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip')));
+}
+async function main(){
+ const [model,v,i,kit]=await Promise.all([unpack('@@model.json@@').json(),unpack('@@vertices.bin@@').arrayBuffer(),unpack('@@indices.bin@@').arrayBuffer(),unpack('@@equipment.json@@').json()]);
+ const players=Array.from(document.querySelectorAll('canvas'),canvas=>new Atlas(canvas,model,v,i,kit));
+ const move=$('#move'),play=$('#play'),seek=$('#seek'),pace=$('#pace'),link=$('#reference');
+ move.replaceChildren(...cases.map((r,k)=>new Option(r.title,k)));
+ let active,progress=0,running=!matchMedia('(prefers-reduced-motion: reduce)').matches,last=0,zoom=false;
+ function period(){return pace.checked?active.pace:players[1].clip.duration}
+ function draw(){
+   if(!active)return;
+   for(const p of players){p.time=progress*p.clip.duration;if(p.canvas.clientWidth)p.draw()}
+   seek.value=progress;$('output').textContent=(progress*period()).toFixed(2)+' s';
+ }
+ function toggle(on){running=on;last=0;play.textContent=on?'Pause':'Play'}
+ function view(angle){
+   if(!active)return;
+   for(const p of players){
+     p.yaw=angle;p.pitch=6;p.zoom=zoom?1.68:.96;p.bounds.center=p.original.slice();
+     if(zoom)p.bounds.center[1]=p.clip.frames[0].positions.chest[1]+.045;
+   }
+   draw();
+ }
+ move.onchange=async()=>{
+   move.disabled=true;
+   const item=cases[+move.value];
+   const clips=await unpack(item.data).json();
+   players.forEach((p,k)=>{p.setClip(clips[k]);p.original=p.bounds.center.slice()});
+   const center=players[0].original.map((x,j)=>(x+players[1].original[j])/2);
+   const corners=players.flatMap(p=>p.bounds.corners.map(c=>c.map((x,j)=>x+p.original[j]-center[j])));
+   for(const p of players){p.original=center;p.bounds.corners=corners}
+   active=item;progress=last=0;zoom=false;pace.checked=false;$('#focus').textContent='Close-up';
+   $('label').hidden=!item.pace;$('#period').textContent=item.pace?item.pace.toFixed(2)+' s':'';
+   $('#status').textContent=[item.state,item.source].filter(Boolean).join(' + ');
+   $('#timing').textContent='EML · '+clips[1].duration.toFixed(2)+' s'+(item.capture?' · Optical cadence':item.reference?' · '+item.reference.author+' via wger':'');
+   link.hidden=!item.reference;if(item.reference)link.href=item.reference.video;
+   view(['mk-treadmill-run','mk-cycling-sprint','push-up','mk-high-knees-running'].includes(item.id)?75:32);
+   move.disabled=play.disabled=false;
+ };
+ $('#view').onchange=()=>{$('main').dataset.view=$('#view').value;draw()};
+ document.querySelectorAll('[data-angle]').forEach(b=>b.onclick=()=>view(+b.dataset.angle));
+ $('#focus').onclick=()=>{zoom=!zoom;$('#focus').textContent=zoom?'Full body':'Close-up';view(players[1].yaw)};
+ players.forEach((p,k)=>{for(const event of ['pointermove','wheel'])p.canvas.addEventListener(event,()=>{
+   for(const name of ['yaw','pitch','zoom'])players[1-k][name]=p[name];
+   if(players[1-k].canvas.clientWidth)players[1-k].draw();
+ })});
+ play.onclick=()=>toggle(!running);pace.onchange=draw;
+ seek.oninput=()=>{toggle(false);progress=+seek.value;draw()};
+ await move.onchange();toggle(running);
+ function tick(now){
+   if(running&&!document.hidden){progress=(progress+Math.min(100,now-(last||now))*+$('#rate').value/1000/period())%1;draw()}
+   last=now;requestAnimationFrame(tick);
+ }
+ requestAnimationFrame(tick);
+}
+main().catch(e=>{$('#status').textContent='Use a WebGL 2 browser. '+e.message;throw e});
+</script></html>

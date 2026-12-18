@@ -26,6 +26,8 @@ The authoring pass relaxes displacements over adjacent surface vertices and coup
 
 ## Motion and breathing
 
+[Simulation and calibration](SIMULATION.md) describes how the current EML branch adds load-dependent shape changes and bracing to the base controls below. It also explains the optical motion corrections, camera timing and recipe-specific fallbacks.
+
 The sibling EML checkout supplies the coordination and contact solvers. They run when a clip is compiled. The Metal and WebGL players interpolate the solved poses. The motion pass uses the existing bind pivots, so it also works with compact geometry.
 
 The spine, clavicles and neck respond to limb motion in the torso's own coordinate frame. Timing offsets let free arms and hands follow through. An overhead press can change the plane of the elbow bend while the hands follow the bar. Supported poses keep smaller movements. If pose or speed diagnostics appear, the solver reduces secondary movement for the whole repetition.
