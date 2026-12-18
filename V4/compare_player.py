@@ -7,30 +7,30 @@ import html
 import json
 from pathlib import Path
 
-from reference_data import review_data
+from reference_data import loop_data, review_data, watch_data
 
 HERE = Path(__file__).parent
 EXAMPLES = [
-    "mk-turkish-get-up",
-    "squat",
-    "mk-barbell-bulgarian-split-squat",
-    "mk-prone-y-t-raises",
-    "mk-90-90-hip-switches",
-    "mk-freestyle-swim",
-    "mk-breaststroke-swim",
-    "mk-butterfly-swim",
-    "mk-toes-to-bar",
-    "mk-back-extension",
-    "mk-barbell-reverse-lunge",
-    "mk-suspension-lunge",
-    "mk-suspension-assisted-single-leg-squat",
-    "mk-band-lateral-raise",
-    "crunch",
-    "mk-kettlebell-windmill",
-    "mk-spiderman-stretch",
-    "concentration-curl",
-    "mk-single-leg-back-extension",
-    "mk-smith-machine-calf-raise",
+    "overhead-press",
+    "push-up",
+    "band-pull-apart",
+    "ab-wheel-rollout",
+    "cable-chest-fly",
+    "mk-hanging-leg-raise",
+    "mk-barbell-hack-squat",
+    "mk-dumbbell-deadlift",
+    "chin-up",
+    "dead-bug",
+    "mk-machine-hip-thrust",
+    "mk-step-up",
+    "mk-kettlebell-single-arm-row",
+    "mk-zercher-squat",
+    "mk-smith-machine-front-squat",
+    "single-leg-romanian-deadlift",
+    "mk-decline-push-up",
+    "incline-bench-press",
+    "sumo-deadlift",
+    "mk-zottman-curl",
 ]
 
 
@@ -52,6 +52,8 @@ def build(old, new, out, include_all):
     score = json.loads((HERE / "simulation.json").read_text())
     videos, fits = review_data()
     ranges = json.loads((HERE / "ranges.json").read_text())
+    watched = watch_data()
+    loops = {r["recipe"]: r for r in loop_data().values()}
     by_key = {}
     for v in videos.values():
         key = v["recipe"]
@@ -98,6 +100,11 @@ def build(old, new, out, include_all):
         if key in ranges:
             text = " + ".join(filter(None, [text, "Video range"]))
             reference = reference or videos[ranges[key]["reference"]]
+        loop = loops.get(key, {})
+        if "after" in loop:
+            text = "Filmed timing"
+        if not reference:
+            reference = next((r for r in videos.values() if r["recipe"] == key), None)
         state = "V4 fallback" if metrics["excluded"] else "Muscle simulation"
         rows.append(
             {
@@ -107,6 +114,8 @@ def build(old, new, out, include_all):
                 "source": text,
                 "state": state,
                 "reference": reference,
+                "watch": watched.get(key),
+                "loop": loop.get("source"),
                 "pace": pace,
                 "capture": bool(capture),
             }

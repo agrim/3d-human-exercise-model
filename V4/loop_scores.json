@@ -1,0 +1,1468 @@
+{
+ "s100": {
+  "reason": "Review only",
+  "recipe": "mk-banded-clamshell"
+ },
+ "s103": {
+  "reason": "Review only",
+  "recipe": "mk-barbell-clean-and-jerk"
+ },
+ "s104": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "close-grip-bench-press"
+ },
+ "s108": {
+  "reason": "Review only",
+  "recipe": "mk-diamond-push-ups"
+ },
+ "s11": {
+  "after": 0.135259,
+  "before": 0.183887,
+  "checkAfter": 0.140954,
+  "checkBefore": 0.189293,
+  "modelRange": 95.2,
+  "otherViews": {},
+  "recipe": "assisted-dip",
+  "side": "right",
+  "videoRange": 57.7,
+  "visible": 0.8671
+ },
+ "s110": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "concentration-curl"
+ },
+ "s112": {
+  "reason": "Review only",
+  "recipe": "mk-copenhagen-plank"
+ },
+ "s116": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-cossack-squat"
+ },
+ "s117": {
+  "after": 0.052199,
+  "before": 0.086688,
+  "checkAfter": 0.058543,
+  "checkBefore": 0.094105,
+  "modelRange": 78.2,
+  "otherViews": {},
+  "recipe": "mk-cross-body-cable-tricep-extension",
+  "side": "left",
+  "videoRange": 47.7,
+  "visible": 0.9863
+ },
+ "s119": {
+  "reason": "Review only",
+  "recipe": "mk-cuban-press"
+ },
+ "s121": {
+  "after": 0.104316,
+  "before": 0.109529,
+  "checkAfter": 0.108477,
+  "checkBefore": 0.113784,
+  "modelRange": 66.9,
+  "otherViews": {},
+  "recipe": "dead-bug",
+  "side": "right",
+  "videoRange": 89.0,
+  "visible": 0.9942
+ },
+ "s122": {
+  "before": 0.077121,
+  "checkBefore": 0.077078,
+  "modelRange": 66.9,
+  "reason": "No consistent training improvement",
+  "recipe": "mk-dead-bug-weighted",
+  "side": "left",
+  "videoRange": 84.6,
+  "visible": 0.9691
+ },
+ "s128": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "decline-bench-press"
+ },
+ "s129": {
+  "after": 0.036886,
+  "before": 0.081027,
+  "checkAfter": 0.034356,
+  "checkBefore": 0.078929,
+  "modelRange": 101.4,
+  "otherViews": {},
+  "recipe": "mk-decline-push-up",
+  "side": "left",
+  "videoRange": 89.3,
+  "visible": 0.9483
+ },
+ "s130": {
+  "after": 0.159875,
+  "before": 0.179395,
+  "checkAfter": 0.158112,
+  "checkBefore": 0.177925,
+  "modelRange": 81.8,
+  "otherViews": {},
+  "recipe": "mk-deficit-deadlift",
+  "side": "right",
+  "videoRange": 79.3,
+  "visible": 0.9645
+ },
+ "s132": {
+  "reason": "Review only",
+  "recipe": "mk-devil-press"
+ },
+ "s135": {
+  "after": 0.037626,
+  "before": 0.043664,
+  "checkAfter": 0.033731,
+  "checkBefore": 0.039558,
+  "modelRange": 133.2,
+  "otherViews": {},
+  "recipe": "mk-barbell-drag-curl",
+  "side": "right",
+  "videoRange": 93.8,
+  "visible": 0.986
+ },
+ "s136": {
+  "before": 0.181981,
+  "checkBefore": 0.187975,
+  "modelRange": 30.9,
+  "reason": "No consistent training improvement",
+  "recipe": "mk-bench-dragon-flag",
+  "side": "left",
+  "videoRange": 30.4,
+  "visible": 0.9385
+ },
+ "s137": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "dumbbell-chest-fly"
+ },
+ "s14": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-back-extension"
+ },
+ "s140": {
+  "after": 0.035098,
+  "before": 0.085494,
+  "checkAfter": 0.030336,
+  "checkBefore": 0.084122,
+  "modelRange": 80.3,
+  "otherViews": {},
+  "recipe": "mk-dumbbell-deadlift",
+  "side": "left",
+  "videoRange": 93.0,
+  "visible": 0.9639
+ },
+ "s141": {
+  "after": 0.15914,
+  "before": 0.173505,
+  "checkAfter": 0.159458,
+  "checkBefore": 0.173604,
+  "modelRange": 106.2,
+  "otherViews": {},
+  "recipe": "mk-dumbbell-decline-bench-press",
+  "side": "right",
+  "videoRange": 72.5,
+  "visible": 0.9387
+ },
+ "s142": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "dumbbell-floor-press"
+ },
+ "s149": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-dumbbell-alternating-forward-lunge"
+ },
+ "s152": {
+  "after": 0.088085,
+  "before": 0.109638,
+  "checkAfter": 0.079354,
+  "checkBefore": 0.100771,
+  "modelRange": 65.9,
+  "otherViews": {
+   "w99": {
+    "reason": "no complete visible repetition"
+   }
+  },
+  "recipe": "mk-dumbbell-pullover",
+  "side": "left",
+  "videoRange": 82.6,
+  "visible": NaN
+ },
+ "s154": {
+  "before": 0.100379,
+  "checkBefore": 0.102687,
+  "modelRange": 77.4,
+  "reason": "Playback or alternate view check",
+  "recipe": "dumbbell-romanian-deadlift",
+  "side": "left",
+  "videoRange": 103.2,
+  "visible": 0.949
+ },
+ "s155": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-dumbbell-row-unilateral"
+ },
+ "s157": {
+  "reason": "Review only",
+  "recipe": "dumbbell-shrug"
+ },
+ "s158": {
+  "reason": "Review only",
+  "recipe": "mk-dumbbell-side-bend"
+ },
+ "s161": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-dumbbell-walking-lunges"
+ },
+ "s162": {
+  "reason": "Review only",
+  "recipe": "mk-dumbbell-wrist-curl"
+ },
+ "s163": {
+  "reason": "Review only",
+  "recipe": "mk-dumbbell-wrist-extension"
+ },
+ "s168": {
+  "after": 0.121367,
+  "before": 0.135261,
+  "checkAfter": 0.104348,
+  "checkBefore": 0.117936,
+  "modelRange": 68.1,
+  "otherViews": {
+   "w251": {
+    "cycles": 3,
+    "firstDuration": 1.5,
+    "firstSecond": 0.75,
+    "modelRange": 68.1,
+    "normalizedError": 0.2326,
+    "phase": 0.328125,
+    "side": "right",
+    "videoRange": 28.5,
+    "videoSeconds": 2.25
+   },
+   "w252": {
+    "reason": "insufficient tracking or excursion"
+   }
+  },
+  "recipe": "face-pull",
+  "side": "left",
+  "videoRange": 47.7,
+  "visible": 0.9873
+ },
+ "s173": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-fire-hydrants"
+ },
+ "s178": {
+  "after": 0.118286,
+  "before": 0.159458,
+  "checkAfter": 0.124666,
+  "checkBefore": 0.16703,
+  "modelRange": 20.7,
+  "otherViews": {},
+  "recipe": "mk-frog-pump",
+  "side": "left",
+  "videoRange": 29.8,
+  "visible": 0.998
+ },
+ "s18": {
+  "reason": "Review only",
+  "recipe": "mk-band-external-rotation"
+ },
+ "s183": {
+  "after": 0.142312,
+  "before": 0.1743,
+  "checkAfter": 0.138831,
+  "checkBefore": 0.171888,
+  "modelRange": 32.0,
+  "otherViews": {},
+  "recipe": "glute-bridge",
+  "side": "left",
+  "videoRange": 49.1,
+  "visible": 0.9834
+ },
+ "s198": {
+  "reason": "Review only",
+  "recipe": "mk-hang-clean"
+ },
+ "s199": {
+  "reason": "Review only",
+  "recipe": "mk-hang-power-clean"
+ },
+ "s20": {
+  "after": 0.080937,
+  "before": 0.124219,
+  "checkAfter": 0.075756,
+  "checkBefore": 0.119324,
+  "modelRange": 127.4,
+  "otherViews": {},
+  "recipe": "band-pull-apart",
+  "side": "right",
+  "videoRange": 111.7,
+  "visible": 0.9902
+ },
+ "s201": {
+  "reason": "Review only",
+  "recipe": "mk-hang-snatch"
+ },
+ "s202": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "hanging-knee-raise"
+ },
+ "s203": {
+  "after": 0.057794,
+  "before": 0.066033,
+  "checkAfter": 0.057718,
+  "checkBefore": 0.062036,
+  "modelRange": 87.9,
+  "otherViews": {},
+  "recipe": "mk-hanging-leg-raise",
+  "side": "left",
+  "videoRange": 90.2,
+  "visible": 0.9569
+ },
+ "s216": {
+  "after": 0.023626,
+  "before": 0.071808,
+  "checkAfter": 0.02211,
+  "checkBefore": 0.069883,
+  "modelRange": 58.9,
+  "otherViews": {},
+  "recipe": "mk-machine-hip-thrust",
+  "side": "left",
+  "videoRange": 58.2,
+  "visible": 0.9688
+ },
+ "s22": {
+  "reason": "Review only",
+  "recipe": "mk-band-high-face-pull"
+ },
+ "s226": {
+  "after": 0.162074,
+  "before": 0.215539,
+  "checkAfter": 0.152893,
+  "checkBefore": 0.20698,
+  "modelRange": 90.7,
+  "otherViews": {
+   "w193": {
+    "cycles": 3,
+    "firstDuration": 4.414,
+    "firstSecond": 5.35,
+    "modelRange": 90.8,
+    "normalizedError": 0.2071,
+    "phase": 0.109375,
+    "side": "left",
+    "videoRange": 72.1,
+    "videoSeconds": 3.48
+   }
+  },
+  "recipe": "incline-bench-press",
+  "side": "right",
+  "videoRange": 83.6,
+  "visible": 0.9908
+ },
+ "s228": {
+  "after": 0.114664,
+  "before": 0.132807,
+  "checkAfter": 0.102853,
+  "checkBefore": 0.122985,
+  "modelRange": 108.6,
+  "otherViews": {},
+  "recipe": "incline-dumbbell-curl",
+  "side": "left",
+  "videoRange": 95.5,
+  "visible": 0.9859
+ },
+ "s229": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "incline-push-up"
+ },
+ "s232": {
+  "before": 0.439411,
+  "checkBefore": 0.404645,
+  "modelRange": 136.1,
+  "reason": "No consistent training improvement",
+  "recipe": "inverted-row",
+  "side": "left",
+  "videoRange": 82.7,
+  "visible": 0.9488
+ },
+ "s237": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-jump-squats"
+ },
+ "s240": {
+  "reason": "Review only",
+  "recipe": "kettlebell-clean"
+ },
+ "s243": {
+  "after": 0.099435,
+  "before": 0.129076,
+  "checkAfter": 0.097895,
+  "checkBefore": 0.126246,
+  "modelRange": 121.6,
+  "otherViews": {},
+  "recipe": "mk-kettlebell-curl",
+  "side": "right",
+  "videoRange": 81.5,
+  "visible": 0.9658
+ },
+ "s244": {
+  "after": 0.081978,
+  "before": 0.095037,
+  "checkAfter": 0.07477,
+  "checkBefore": 0.087962,
+  "modelRange": 73.8,
+  "otherViews": {},
+  "recipe": "mk-kettlebell-floor-press",
+  "side": "right",
+  "videoRange": 65.4,
+  "visible": 0.9364
+ },
+ "s246": {
+  "reason": "Review only",
+  "recipe": "mk-kettlebell-halo"
+ },
+ "s248": {
+  "reason": "Review only",
+  "recipe": "kettlebell-overhead-press"
+ },
+ "s251": {
+  "after": 0.120023,
+  "before": 0.138939,
+  "checkAfter": 0.123268,
+  "checkBefore": 0.142324,
+  "modelRange": 103.8,
+  "otherViews": {},
+  "recipe": "mk-kettlebell-single-arm-row",
+  "side": "left",
+  "videoRange": 81.7,
+  "visible": 0.9368
+ },
+ "s254": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-kettlebell-thruster"
+ },
+ "s257": {
+  "after": 0.116214,
+  "before": 0.138677,
+  "checkAfter": 0.120336,
+  "checkBefore": 0.143699,
+  "modelRange": 50.5,
+  "otherViews": {},
+  "recipe": "ab-wheel-rollout",
+  "side": "right",
+  "videoRange": 68.7,
+  "visible": 0.8345
+ },
+ "s260": {
+  "after": 0.043854,
+  "before": 0.067605,
+  "checkAfter": 0.033611,
+  "checkBefore": 0.051397,
+  "modelRange": 52.8,
+  "otherViews": {},
+  "recipe": "knee-push-up",
+  "side": "left",
+  "videoRange": 74.6,
+  "visible": 0.9743
+ },
+ "s263": {
+  "reason": "Review only",
+  "recipe": "mk-l-sit-hold-parallel-bars"
+ },
+ "s265": {
+  "reason": "Review only",
+  "recipe": "mk-landmine-press"
+ },
+ "s269": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "neutral-grip-lat-pulldown"
+ },
+ "s27": {
+  "reason": "Review only",
+  "recipe": "dead-hang"
+ },
+ "s270": {
+  "reason": "Review only",
+  "recipe": "mk-wide-grip-lat-pulldown"
+ },
+ "s272": {
+  "reason": "Review only",
+  "recipe": "mk-skater-bound"
+ },
+ "s274": {
+  "reason": "Review only",
+  "recipe": "mk-banded-monster-walk"
+ },
+ "s276": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-stability-ball-leg-curl"
+ },
+ "s278": {
+  "before": 0.045175,
+  "checkBefore": 0.065996,
+  "modelRange": 68.0,
+  "reason": "No consistent training improvement",
+  "recipe": "leg-extension",
+  "side": "left",
+  "videoRange": 83.4,
+  "visible": 0.8903
+ },
+ "s28": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-muscle-up"
+ },
+ "s290": {
+  "reason": "Review only",
+  "recipe": "mk-neck-curl"
+ },
+ "s291": {
+  "reason": "Review only",
+  "recipe": "mk-neck-extension"
+ },
+ "s298": {
+  "before": 0.118509,
+  "checkBefore": 0.111159,
+  "modelRange": 36.8,
+  "reason": "Playback or alternate view check",
+  "recipe": "mk-machine-crunch",
+  "side": "right",
+  "videoRange": 31.9,
+  "visible": 0.9306
+ },
+ "s299": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-glute-kickback-machine"
+ },
+ "s30": {
+  "after": 0.086269,
+  "before": 0.125773,
+  "checkAfter": 0.077934,
+  "checkBefore": 0.118263,
+  "modelRange": 60.4,
+  "otherViews": {},
+  "recipe": "mk-barbell-front-raise",
+  "side": "right",
+  "videoRange": 75.6,
+  "visible": 0.9938
+ },
+ "s303": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-machine-front-military-press"
+ },
+ "s304": {
+  "reason": "Review only",
+  "recipe": "mk-medicine-ball-throw"
+ },
+ "s31": {
+  "after": 0.075217,
+  "before": 0.12355,
+  "checkAfter": 0.064075,
+  "checkBefore": 0.113451,
+  "modelRange": 79.4,
+  "otherViews": {},
+  "recipe": "mk-barbell-hack-squat",
+  "side": "right",
+  "videoRange": 84.3,
+  "visible": 0.9835
+ },
+ "s310": {
+  "reason": "Review only",
+  "recipe": "mk-nordic-hamstring-curl"
+ },
+ "s315": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-single-arm-landmine-press"
+ },
+ "s317": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-cable-seated-single-arm-row"
+ },
+ "s319": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-single-arm-lat-pulldown"
+ },
+ "s320": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "single-leg-glute-bridge"
+ },
+ "s321": {
+  "before": 0.093479,
+  "checkBefore": 0.08359,
+  "modelRange": 58.9,
+  "reason": "No consistent training improvement",
+  "recipe": "mk-single-leg-hip-thrust",
+  "side": "left",
+  "videoRange": 43.3,
+  "visible": 0.9982
+ },
+ "s326": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-cable-overhead-tricep-press"
+ },
+ "s328": {
+  "after": 0.08111,
+  "before": 0.095718,
+  "checkAfter": 0.066624,
+  "checkBefore": 0.081136,
+  "modelRange": 115.8,
+  "otherViews": {
+   "d137": {
+    "cycles": 4,
+    "firstDuration": 1.735,
+    "firstSecond": 8.01,
+    "modelRange": 115.8,
+    "normalizedError": 0.2142,
+    "phase": 0.96875,
+    "side": "left",
+    "videoRange": 70.4,
+    "videoSeconds": 4.5
+   },
+   "d319": {
+    "cycles": 3,
+    "firstDuration": 3.6,
+    "firstSecond": 2.73,
+    "modelRange": 115.8,
+    "normalizedError": 0.1307,
+    "phase": 0.5,
+    "side": "left",
+    "videoRange": 89.2,
+    "videoSeconds": 4.47
+   },
+   "w117": {
+    "cycles": 3,
+    "firstDuration": 1.417,
+    "firstSecond": 2.42,
+    "modelRange": 115.6,
+    "normalizedError": 0.0929,
+    "phase": 0.546875,
+    "side": "right",
+    "videoRange": 41.7,
+    "videoSeconds": 1.33
+   },
+   "w118": {
+    "cycles": 3,
+    "firstDuration": 1.417,
+    "firstSecond": 1.58,
+    "modelRange": 115.8,
+    "normalizedError": 0.0939,
+    "phase": 0.46875,
+    "side": "left",
+    "videoRange": 71.7,
+    "videoSeconds": 1.42
+   },
+   "w119": {
+    "cycles": 2,
+    "firstDuration": 2.5,
+    "firstSecond": 3.83,
+    "modelRange": 115.6,
+    "normalizedError": 0.2057,
+    "phase": 0.46875,
+    "side": "right",
+    "videoRange": 82.3,
+    "videoSeconds": 2.33
+   },
+   "w120": {
+    "cycles": 6,
+    "firstDuration": 1.5,
+    "firstSecond": 1.08,
+    "modelRange": 115.6,
+    "normalizedError": 0.1393,
+    "phase": 0.484375,
+    "side": "right",
+    "videoRange": 45.2,
+    "videoSeconds": 1.42
+   }
+  },
+  "recipe": "overhead-press",
+  "side": "left",
+  "videoRange": 74.6,
+  "visible": 0.9922
+ },
+ "s329": {
+  "after": 0.042425,
+  "before": 0.084937,
+  "checkAfter": 0.045375,
+  "checkBefore": 0.08763,
+  "modelRange": 79.6,
+  "otherViews": {},
+  "recipe": "pallof-press",
+  "side": "left",
+  "videoRange": 67.6,
+  "visible": 0.9632
+ },
+ "s33": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-barbell-forward-lunges"
+ },
+ "s331": {
+  "after": 0.08629,
+  "before": 0.131547,
+  "checkAfter": 0.088851,
+  "checkBefore": 0.134108,
+  "modelRange": 79.4,
+  "otherViews": {},
+  "recipe": "pause-squat",
+  "side": "right",
+  "videoRange": 119.1,
+  "visible": 0.9853
+ },
+ "s332": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "pec-deck"
+ },
+ "s333": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-pendlay-row"
+ },
+ "s334": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-pendulum-squat-v-squat"
+ },
+ "s337": {
+  "before": 0.306427,
+  "checkBefore": 0.310741,
+  "modelRange": 64.7,
+  "reason": "No consistent training improvement",
+  "recipe": "mk-pistol-squat",
+  "side": "left",
+  "videoRange": 78.3,
+  "visible": 0.8359
+ },
+ "s338": {
+  "reason": "Review only",
+  "recipe": "plank"
+ },
+ "s342": {
+  "after": 0.040588,
+  "before": 0.069788,
+  "checkAfter": 0.034101,
+  "checkBefore": 0.06486,
+  "modelRange": 65.7,
+  "otherViews": {},
+  "recipe": "mk-plate-front-raise",
+  "side": "left",
+  "videoRange": 87.5,
+  "visible": 0.9907
+ },
+ "s343": {
+  "reason": "Review only",
+  "recipe": "mk-plate-pinch"
+ },
+ "s349": {
+  "reason": "Review only",
+  "recipe": "mk-power-clean"
+ },
+ "s351": {
+  "reason": "Review only",
+  "recipe": "mk-barbell-power-snatch"
+ },
+ "s358": {
+  "before": 0.328584,
+  "checkBefore": 0.360321,
+  "modelRange": 117.2,
+  "reason": "No consistent training improvement",
+  "recipe": "mk-neutral-grip-pull-up",
+  "side": "left",
+  "videoRange": 76.7,
+  "visible": 0.9554
+ },
+ "s36": {
+  "after": 0.220216,
+  "before": 0.254496,
+  "checkAfter": 0.226812,
+  "checkBefore": 0.261085,
+  "modelRange": 118.0,
+  "otherViews": {},
+  "recipe": "mk-barbell-rear-delt-row",
+  "side": "right",
+  "videoRange": 83.9,
+  "visible": 0.9724
+ },
+ "s360": {
+  "after": 0.099571,
+  "before": 0.145455,
+  "checkAfter": 0.090865,
+  "checkBefore": 0.138478,
+  "modelRange": 101.3,
+  "otherViews": {
+   "d129": {
+    "cycles": 3,
+    "firstDuration": 6.807,
+    "firstSecond": 1.67,
+    "modelRange": 101.3,
+    "normalizedError": 0.1436,
+    "phase": 0.8125,
+    "side": "left",
+    "videoRange": 90.7,
+    "videoSeconds": 5.81
+   },
+   "d282": {
+    "cycles": 1,
+    "firstDuration": 2.936,
+    "firstSecond": 33.57,
+    "modelRange": 101.3,
+    "normalizedError": 0.1339,
+    "phase": 0.890625,
+    "side": "right",
+    "videoRange": 90.7,
+    "videoSeconds": 2.94
+   }
+  },
+  "recipe": "push-up",
+  "side": "left",
+  "videoRange": 74.9,
+  "visible": 0.9748
+ },
+ "s365": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-barbell-rack-pull"
+ },
+ "s370": {
+  "after": 0.087729,
+  "before": 0.11086,
+  "checkAfter": 0.079088,
+  "checkBefore": 0.105409,
+  "modelRange": 96.1,
+  "otherViews": {},
+  "recipe": "mk-band-curl",
+  "side": "right",
+  "videoRange": 109.3,
+  "visible": 0.9843
+ },
+ "s372": {
+  "after": 0.085995,
+  "before": 0.101113,
+  "checkAfter": 0.074528,
+  "checkBefore": 0.089392,
+  "modelRange": 117.5,
+  "otherViews": {},
+  "recipe": "mk-reverse-grip-barbell-curl",
+  "side": "left",
+  "videoRange": 92.0,
+  "visible": 0.9942
+ },
+ "s374": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-bodyweight-alternating-reverse-lunges"
+ },
+ "s375": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-cable-crossover-rear-delt-fly"
+ },
+ "s378": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-dumbbell-laying-reverse-fly"
+ },
+ "s379": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-dumbbell-reverse-lunge"
+ },
+ "s380": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-reverse-hyperextension"
+ },
+ "s381": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "reverse-pec-deck"
+ },
+ "s387": {
+  "after": 0.067048,
+  "before": 0.077091,
+  "checkAfter": 0.062569,
+  "checkBefore": 0.073187,
+  "modelRange": 81.5,
+  "otherViews": {
+   "d239": {
+    "cycles": 3,
+    "firstDuration": 5.472,
+    "firstSecond": 22.29,
+    "modelRange": 81.5,
+    "normalizedError": 0.0598,
+    "phase": 0.59375,
+    "side": "right",
+    "videoRange": 74.9,
+    "videoSeconds": 4.74
+   },
+   "d8": {
+    "cycles": 3,
+    "firstDuration": 5.539,
+    "firstSecond": 22.36,
+    "modelRange": 81.5,
+    "normalizedError": 0.0665,
+    "phase": 0.609375,
+    "side": "right",
+    "videoRange": 74.5,
+    "videoSeconds": 4.6
+   },
+   "w180": {
+    "cycles": 2,
+    "firstDuration": 4.333,
+    "firstSecond": 1.75,
+    "modelRange": 81.5,
+    "normalizedError": 0.0526,
+    "phase": 0.578125,
+    "side": "left",
+    "videoRange": 99.8,
+    "videoSeconds": 4.79
+   },
+   "w181": {
+    "cycles": 3,
+    "firstDuration": 4.222,
+    "firstSecond": 2.79,
+    "modelRange": 81.5,
+    "normalizedError": 0.034,
+    "phase": 0.59375,
+    "side": "left",
+    "videoRange": 104.9,
+    "videoSeconds": 4.22
+   },
+   "w182": {
+    "cycles": 1,
+    "firstDuration": 6.667,
+    "firstSecond": 5.75,
+    "modelRange": 81.5,
+    "normalizedError": 0.0768,
+    "phase": 0.59375,
+    "side": "right",
+    "videoRange": 114.6,
+    "videoSeconds": 6.67
+   }
+  },
+  "recipe": "romanian-deadlift",
+  "side": "right",
+  "videoRange": 106.1,
+  "visible": 0.9686
+ },
+ "s39": {
+  "reason": "Review only",
+  "recipe": "mk-barbell-shrug"
+ },
+ "s392": {
+  "reason": "Review only",
+  "recipe": "mk-scapular-pull-up"
+ },
+ "s393": {
+  "after": 0.050307,
+  "before": 0.091906,
+  "checkAfter": 0.051525,
+  "checkBefore": 0.093765,
+  "modelRange": 71.4,
+  "otherViews": {},
+  "recipe": "mk-seal-row",
+  "side": "left",
+  "videoRange": 83.9,
+  "visible": 0.9529
+ },
+ "s394": {
+  "after": 0.053745,
+  "before": 0.07988,
+  "checkAfter": 0.040635,
+  "checkBefore": 0.066069,
+  "modelRange": 99.1,
+  "otherViews": {},
+  "recipe": "mk-seated-barbell-military-press",
+  "side": "left",
+  "videoRange": 73.3,
+  "visible": 0.9947
+ },
+ "s396": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "seated-calf-raise"
+ },
+ "s398": {
+  "after": 0.185297,
+  "before": 0.205868,
+  "checkAfter": 0.183255,
+  "checkBefore": 0.203783,
+  "modelRange": 95.7,
+  "otherViews": {},
+  "recipe": "mk-kettlebell-seated-overhead-press",
+  "side": "right",
+  "videoRange": 65.0,
+  "visible": 0.9965
+ },
+ "s400": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "machine-row"
+ },
+ "s401": {
+  "after": 0.066349,
+  "before": 0.078301,
+  "checkAfter": 0.066769,
+  "checkBefore": 0.08033,
+  "modelRange": 99.1,
+  "otherViews": {},
+  "recipe": "mk-smith-machine-seated-overhead-press",
+  "side": "left",
+  "videoRange": 81.0,
+  "visible": 0.8739
+ },
+ "s408": {
+  "reason": "Review only",
+  "recipe": "lateral-lunge"
+ },
+ "s412": {
+  "after": 0.038592,
+  "before": 0.102135,
+  "checkAfter": 0.039027,
+  "checkBefore": 0.098806,
+  "modelRange": 73.6,
+  "otherViews": {},
+  "recipe": "single-leg-romanian-deadlift",
+  "side": "left",
+  "videoRange": 87.3,
+  "visible": 0.9592
+ },
+ "s413": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-sit-up"
+ },
+ "s414": {
+  "reason": "Review only",
+  "recipe": "mk-sled-push"
+ },
+ "s415": {
+  "after": 0.127634,
+  "before": 0.168694,
+  "checkAfter": 0.099424,
+  "checkBefore": 0.144777,
+  "modelRange": 93.4,
+  "otherViews": {},
+  "recipe": "mk-smith-machine-bench-press",
+  "side": "right",
+  "videoRange": 73.5,
+  "visible": 0.9948
+ },
+ "s416": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-smith-machine-bulgarian-split-squat"
+ },
+ "s418": {
+  "after": 0.069623,
+  "before": 0.139956,
+  "checkAfter": 0.070544,
+  "checkBefore": 0.141867,
+  "modelRange": 80.5,
+  "otherViews": {},
+  "recipe": "mk-smith-machine-front-squat",
+  "side": "left",
+  "videoRange": 109.8,
+  "visible": 0.9513
+ },
+ "s420": {
+  "after": 0.076752,
+  "before": 0.123027,
+  "checkAfter": 0.048871,
+  "checkBefore": 0.093493,
+  "modelRange": 90.7,
+  "otherViews": {},
+  "recipe": "mk-smith-machine-incline-bench-press",
+  "side": "right",
+  "videoRange": 68.6,
+  "visible": 0.9978
+ },
+ "s429": {
+  "reason": "Review only",
+  "recipe": "mk-barbell-snatch"
+ },
+ "s43": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-barbell-walking-lunge"
+ },
+ "s431": {
+  "after": 0.169831,
+  "before": 0.191856,
+  "checkAfter": 0.157656,
+  "checkBefore": 0.177696,
+  "modelRange": 81.8,
+  "otherViews": {},
+  "recipe": "mk-snatch-grip-deadlift",
+  "side": "right",
+  "videoRange": 88.5,
+  "visible": 0.9754
+ },
+ "s432": {
+  "after": 0.079925,
+  "before": 0.132002,
+  "checkAfter": 0.082176,
+  "checkBefore": 0.135492,
+  "modelRange": 99.2,
+  "otherViews": {},
+  "recipe": "mk-spider-curl",
+  "side": "left",
+  "videoRange": 130.3,
+  "visible": 0.9058
+ },
+ "s433": {
+  "reason": "Review only",
+  "recipe": "mk-split-jerk"
+ },
+ "s434": {
+  "before": 0.077455,
+  "checkBefore": 0.07786,
+  "modelRange": 79.4,
+  "reason": "Playback or alternate view check",
+  "recipe": "squat",
+  "side": "left",
+  "videoRange": 109.3,
+  "visible": 0.9783
+ },
+ "s44": {
+  "reason": "Review only",
+  "recipe": "mk-barbell-wrist-curl"
+ },
+ "s441": {
+  "after": 0.093594,
+  "before": 0.109809,
+  "checkAfter": 0.099251,
+  "checkBefore": 0.116457,
+  "modelRange": 156.9,
+  "otherViews": {
+   "w88": {
+    "reason": "insufficient tracking or excursion"
+   },
+   "w89": {
+    "reason": "insufficient tracking or excursion"
+   }
+  },
+  "recipe": "cable-chest-fly",
+  "side": "right",
+  "videoRange": 147.1,
+  "visible": 0.9762
+ },
+ "s443": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "standing-calf-raise"
+ },
+ "s446": {
+  "reason": "Review only",
+  "recipe": "mk-band-hip-abduction"
+ },
+ "s451": {
+  "after": 0.105741,
+  "before": 0.135696,
+  "checkAfter": 0.107394,
+  "checkBefore": 0.135989,
+  "modelRange": 86.5,
+  "otherViews": {},
+  "recipe": "mk-step-up",
+  "side": "left",
+  "videoRange": 54.9,
+  "visible": 0.9787
+ },
+ "s452": {
+  "after": 0.054909,
+  "before": 0.085133,
+  "checkAfter": 0.048531,
+  "checkBefore": 0.079138,
+  "modelRange": 81.5,
+  "otherViews": {},
+  "recipe": "mk-barbell-stiff-leg-deadlifts",
+  "side": "right",
+  "videoRange": 113.6,
+  "visible": 0.9592
+ },
+ "s453": {
+  "after": 0.026896,
+  "before": 0.037883,
+  "checkAfter": 0.026642,
+  "checkBefore": 0.037882,
+  "modelRange": 118.6,
+  "otherViews": {
+   "w107": {
+    "cycles": 2,
+    "firstDuration": 4.333,
+    "firstSecond": 1.33,
+    "modelRange": 118.6,
+    "normalizedError": 0.0488,
+    "phase": 0.515625,
+    "side": "left",
+    "videoRange": 111.3,
+    "videoSeconds": 4.25
+   },
+   "w108": {
+    "cycles": 2,
+    "firstDuration": 3.583,
+    "firstSecond": 1.08,
+    "modelRange": 118.6,
+    "normalizedError": 0.0513,
+    "phase": 0.46875,
+    "side": "left",
+    "videoRange": 97.4,
+    "videoSeconds": 3.63
+   },
+   "w109": {
+    "cycles": 9,
+    "firstDuration": 1.918,
+    "firstSecond": 3.09,
+    "modelRange": 118.6,
+    "normalizedError": 0.0448,
+    "phase": 0.015625,
+    "side": "left",
+    "videoRange": 56.4,
+    "videoSeconds": 2.08
+   }
+  },
+  "recipe": "straight-arm-pulldown",
+  "side": "left",
+  "videoRange": 98.3,
+  "visible": 0.9966
+ },
+ "s454": {
+  "after": 0.159034,
+  "before": 0.176517,
+  "checkAfter": 0.156593,
+  "checkBefore": 0.173926,
+  "modelRange": 71.3,
+  "otherViews": {
+   "w110": {
+    "reason": "no complete visible repetition"
+   }
+  },
+  "recipe": "sumo-deadlift",
+  "side": "right",
+  "videoRange": 81.1,
+  "visible": 0.9949
+ },
+ "s456": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-supermans"
+ },
+ "s46": {
+  "reason": "Review only",
+  "recipe": "studio-barbell-reverse-wrist-curl"
+ },
+ "s460": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-tate-press"
+ },
+ "s462": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-tibialis-raise"
+ },
+ "s47": {
+  "after": 0.095857,
+  "before": 0.13811,
+  "checkAfter": 0.087606,
+  "checkBefore": 0.126645,
+  "modelRange": 96.1,
+  "otherViews": {},
+  "recipe": "mk-bayesian-curl",
+  "side": "left",
+  "videoRange": 80.2,
+  "visible": 0.9829
+ },
+ "s474": {
+  "before": 0.039207,
+  "checkBefore": 0.039547,
+  "modelRange": 78.7,
+  "reason": "Playback or alternate view check",
+  "recipe": "rope-triceps-pushdown",
+  "side": "left",
+  "videoRange": 72.5,
+  "visible": 0.9596
+ },
+ "s477": {
+  "reason": "Review only",
+  "recipe": "mk-kettlebell-turkish-get-up"
+ },
+ "s48": {
+  "after": 0.036022,
+  "before": 0.06157,
+  "checkAfter": 0.036829,
+  "checkBefore": 0.053857,
+  "modelRange": 92.5,
+  "otherViews": {},
+  "recipe": "mk-behind-the-neck-press",
+  "side": "right",
+  "videoRange": 74.2,
+  "visible": 0.9882
+ },
+ "s488": {
+  "reason": "Review only",
+  "recipe": "mk-wrist-roller"
+ },
+ "s489": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-z-press"
+ },
+ "s49": {
+  "after": 0.039923,
+  "before": 0.108673,
+  "checkAfter": 0.036889,
+  "checkBefore": 0.107597,
+  "modelRange": 79.4,
+  "otherViews": {},
+  "recipe": "mk-belt-squat",
+  "side": "right",
+  "videoRange": 105.4,
+  "visible": 0.9857
+ },
+ "s490": {
+  "after": 0.086519,
+  "before": 0.158686,
+  "checkAfter": 0.081017,
+  "checkBefore": 0.152639,
+  "modelRange": 80.5,
+  "otherViews": {},
+  "recipe": "mk-zercher-squat",
+  "side": "left",
+  "videoRange": 110.6,
+  "visible": 0.9965
+ },
+ "s492": {
+  "after": 0.065581,
+  "before": 0.079652,
+  "checkAfter": 0.066716,
+  "checkBefore": 0.081993,
+  "modelRange": 121.3,
+  "otherViews": {},
+  "recipe": "mk-zottman-curl",
+  "side": "left",
+  "videoRange": 81.0,
+  "visible": 0.9896
+ },
+ "s50": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-bench-dips"
+ },
+ "s59": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-bicycle-crunches"
+ },
+ "s68": {
+  "reason": "Review only",
+  "recipe": "mk-box-jump"
+ },
+ "s69": {
+  "after": 0.123333,
+  "before": 0.177396,
+  "checkAfter": 0.128466,
+  "checkBefore": 0.182529,
+  "modelRange": 79.4,
+  "otherViews": {},
+  "recipe": "mk-barbell-box-squats",
+  "side": "right",
+  "videoRange": 89.1,
+  "visible": 0.9926
+ },
+ "s71": {
+  "reason": "Review only",
+  "recipe": "bulgarian-split-squat"
+ },
+ "s72": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-cable-chest-press"
+ },
+ "s75": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "cable-crunch"
+ },
+ "s77": {
+  "before": 0.090262,
+  "checkBefore": 0.079325,
+  "modelRange": 96.1,
+  "reason": "Playback or alternate view check",
+  "recipe": "mk-cable-rope-hammer-curl",
+  "side": "left",
+  "videoRange": 74.3,
+  "visible": 0.9384
+ },
+ "s78": {
+  "reason": "Review only",
+  "recipe": "mk-cable-external-rotation"
+ },
+ "s80": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-cable-kickback"
+ },
+ "s81": {
+  "after": 0.066394,
+  "before": 0.087303,
+  "checkAfter": 0.065516,
+  "checkBefore": 0.086359,
+  "modelRange": 79.0,
+  "otherViews": {
+   "w183": {
+    "reason": "insufficient tracking or excursion"
+   }
+  },
+  "recipe": "cable-lateral-raise",
+  "side": "left",
+  "videoRange": 111.0,
+  "visible": 0.9888
+ },
+ "s82": {
+  "after": 0.129949,
+  "before": 0.176075,
+  "checkAfter": 0.130936,
+  "checkBefore": 0.179068,
+  "modelRange": 31.0,
+  "otherViews": {},
+  "recipe": "mk-cable-hip-abduction",
+  "side": "right",
+  "videoRange": 38.2,
+  "visible": 0.8812
+ },
+ "s84": {
+  "reason": "Review only",
+  "recipe": "mk-cable-wood-chopper"
+ },
+ "s85": {
+  "reason": "Review only",
+  "recipe": "mk-cable-standing-low-to-high-wood-chopper"
+ },
+ "s86": {
+  "after": 0.031077,
+  "before": 0.037311,
+  "checkAfter": 0.030787,
+  "checkBefore": 0.035807,
+  "modelRange": 74.5,
+  "otherViews": {},
+  "recipe": "cable-pull-through",
+  "side": "right",
+  "videoRange": 87.7,
+  "visible": 0.9737
+ },
+ "s88": {
+  "after": 0.104314,
+  "before": 0.144746,
+  "checkAfter": 0.104162,
+  "checkBefore": 0.147366,
+  "modelRange": 78.1,
+  "otherViews": {},
+  "recipe": "mk-wide-grip-seated-cable-row",
+  "side": "left",
+  "videoRange": 55.6,
+  "visible": 0.8927
+ },
+ "s92": {
+  "reason": "Visibility, range or loop mismatch",
+  "recipe": "mk-captains-chair-knee-raise"
+ },
+ "s97": {
+  "after": 0.066494,
+  "before": 0.079624,
+  "checkAfter": 0.063881,
+  "checkBefore": 0.077162,
+  "modelRange": 103.7,
+  "otherViews": {},
+  "recipe": "chest-supported-dumbbell-row",
+  "side": "right",
+  "videoRange": 78.7,
+  "visible": 0.9717
+ },
+ "s99": {
+  "after": 0.176392,
+  "before": 0.246584,
+  "checkAfter": 0.162758,
+  "checkBefore": 0.232886,
+  "modelRange": 116.7,
+  "otherViews": {},
+  "recipe": "chin-up",
+  "side": "left",
+  "videoRange": 104.5,
+  "visible": 0.8712
+ }
+}

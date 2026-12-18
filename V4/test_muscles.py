@@ -59,6 +59,44 @@ class AuthoringTests(TestCase):
             if "before" in row:
                 self.assertLessEqual(row["normalizedError"] - row["before"], 0.005001)
 
+    def test_filmed_loop_profiles_and_video_coverage(self):
+        from eml.loop_timing import LOOPS
+        from reference_data import loop_data, review_data, watch_data
+
+        catalog = json.loads((HERE / "simulation.json").read_text())["exercises"]
+        original, timing = review_data(include_loops=False)
+        ranges = json.loads((HERE / "ranges.json").read_text())
+        missing = {
+            k
+            for k, r in catalog.items()
+            if not (r["optical"] or r["videoTiming"] or k in timing or k in ranges)
+        }
+        links = watch_data()
+        self.assertEqual(missing, links.keys())
+        self.assertEqual(len({v["id"] for v in links.values()}), 626)
+        matched = set()
+        for i, row in loop_data().items():
+            key = row["recipe"]
+            self.assertIn(key, missing)
+            if "after" not in row:
+                self.assertTrue(row["reason"])
+                continue
+            tag = catalog[key]["fingerprint"]
+            self.assertFalse(row.get("variant"))
+            self.assertEqual(i, LOOPS[tag][0])
+            self.assertLess(row["after"], row["before"])
+            self.assertLess(row["checkAfter"], row["checkBefore"])
+            for j, prior in original.items():
+                if prior["recipe"] != key or prior.get("rangeFlag") is not False:
+                    continue
+                self.assertLessEqual(
+                    row["otherViews"][j]["normalizedError"],
+                    prior["normalizedError"] + 0.005,
+                )
+            matched.add(tag)
+        self.assertEqual(matched, LOOPS.keys())
+        self.assertEqual(len(matched), 60)
+
     def test_range_changes_match_corrected_poses_and_camera_sides(self):
         from eml.alignment import POSES
         from reference_data import review_data

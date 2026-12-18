@@ -1,6 +1,7 @@
 """Reference metadata for the local review pages. No network or solver imports."""
 
 import json
+import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -17,7 +18,7 @@ def recordings():
     return records
 
 
-def review_data():
+def review_data(*, include_loops=True):
     scores = json.loads((HERE / "camera_scores.json").read_text())
     records = recordings()
     fits = {k: v["reference"] for k, v in scores["fits"].items()}
@@ -36,4 +37,36 @@ def review_data():
         row.update(scores["videos"][i])
         row["provider"] = "DVIDS" if i.startswith("d") else "wger"
         row["fitted"] = fits.get(row["recipe"]) == i
+    if include_loops:
+        # These views were measured again after fitting an independent filmed loop.
+        for row in loop_data().values():
+            for i, measurement in row.get("otherViews", {}).items():
+                if records[i]["recipe"] != row["recipe"]:
+                    raise ValueError(f"Different exercise for {i}")
+                records[i].update(measurement)
     return records, fits
+
+
+def loop_data():
+    sources = json.loads((HERE / "loops.json").read_text())
+    results = json.loads((HERE / "loop_scores.json").read_text())
+    if sources.keys() != results.keys():
+        raise ValueError("Loop inventory differs from the measured clips")
+    for i, row in sources.items():
+        if row["recipe"] != results[i]["recipe"] or not row["source"].startswith(
+            "https://www.strengthlog.com/"
+        ):
+            raise ValueError(f"Check loop source {i}")
+        row.update(results[i])
+    return sources
+
+
+def watch_data():
+    """Links are for visual review only and never provide playback coefficients."""
+    data = json.loads((HERE / "watch.json").read_text())
+    for row in data.values():
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", row["id"]):
+            raise ValueError("Invalid YouTube video ID")
+        row["source"] = "https://www.youtube.com/watch?v=" + row["id"]
+        row["provider"] = "YouTube"
+    return data

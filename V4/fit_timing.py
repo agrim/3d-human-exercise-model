@@ -26,6 +26,11 @@ def fit(template, waves, ends):
     deviation = np.median([np.mean(abs(t - train)) for t in waves[:-1]])
     if deviation > 0.125:
         return None
+    return fit_wave(template, train, ends)
+
+
+def fit_wave(template, train, ends):
+    """Fit a phase clock to a normalized, complete cycle."""
     idx = np.searchsorted(ends, GRID, side="right")
     start = np.r_[0.0, ends[:-1]][idx]
     width = ends[idx] - start

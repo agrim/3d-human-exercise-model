@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Exercise video index · Simple Trainer</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f5;color:#19332d;font:16px/1.45 system-ui}
+main{max-width:1060px;margin:auto;padding:32px 24px}
+h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.04em;line-height:1.12;margin:10px 0 14px}
+p,small,output{color:#52665f}p{max-width:78ch;margin:10px 0}
+strong,a{color:#126147}a{font-weight:550;text-underline-offset:3px}
+nav,article{display:grid;align-items:center;gap:16px}
+nav{grid-template-columns:minmax(0,1fr) auto auto;position:sticky;top:0;padding:18px 0;background:#f4f7f5}
+input,select{font:inherit;background:white;border-radius:8px;border:1px solid #aac1b7;padding:11px;color:inherit;min-width:0}
+article{grid-template-columns:30% 1fr 19%;padding:17px 18px;background:white;border-bottom:1px solid #dce5de}
+article:first-child{border-radius:12px 12px 0 0}
+article small{display:block;margin-top:4px}article a{overflow-wrap:anywhere}
+article div:last-child{text-align:right}
+article div:last-child a{display:block;font-size:14px;padding:3px}
+span{font-size:14px;color:#52665f}
+.cal{color:#126147;font-weight:600}
+@media(max-width:720px){main{padding:18px 14px}nav{grid-template-columns:1fr auto;gap:8px}input{grid-column:1/-1}article{grid-template-columns:1fr;gap:8px}article div:last-child{display:flex;gap:12px;text-align:left}}
+</style>
+<main>
+<strong>Simple Trainer · V4</strong>
+<h1>Exercise video index</h1>
+<p>Each of these 626 exercises has a YouTube reference selected from its title and channel. Check the variation and equipment before comparing form. The 60 timing changes come from separate filmed loops on StrengthLog.</p>
+<nav><input type="search" aria-label="Search exercises and channels" placeholder="Search exercises, IDs or channels">
+<select aria-label="Filter references"><option value="all">All exercises</option><option value="fitted">New timing</option><option value="review">Awaiting calibration</option><option value="variant">Related variations</option><option value="loops">With filmed loop</option></select>
+<output aria-live="polite"></output></nav>
+<section></section>
+</main>
+<script>
+const data=@@rows@@, query=document.querySelector('input'), filter=document.querySelector('select');
+function element(parent,tag,text,href){
+ const el=document.createElement(tag); el.textContent=text;
+ if(href){el.href=href;el.target='_blank';el.rel='noopener noreferrer'}
+ parent.append(el);return el
+}
+function draw(){
+ const table=document.querySelector('section'), list=document.createDocumentFragment();
+ const words=query.value.toLowerCase().split(/[\s-]+/);
+ let count=0;
+ for(const r of data){
+   if(!words.every(word=>[r.name,r.id,r.code,r.title,r.author].join(' ').toLowerCase().includes(word)))continue;
+   if(!({all:true,review:!r.fitted,fitted:r.fitted,variant:r.variant,loops:r.loop})[filter.value])continue;
+   count++;
+   const tr=element(list,'article',''), who=element(tr,'div','');
+   element(who,'b',r.name);
+   const state=element(who,'small',(r.code?'#'+r.code+' · ':'')+(r.fitted?'New timing':'Awaiting calibration'));
+   if(r.fitted)state.className='cal';
+   const src=element(tr,'div','');
+   element(src,'a',r.title,r.source);
+   element(src,'small',r.author+(r.variant?' · Related variation':' · Video candidate'));
+   const refs=element(tr,'div','');
+   element(refs,'a','Compare in 3D','V4-Filmed-Catalog.html#'+r.id);
+   if(r.loop)element(refs,'a','StrengthLog loop',r.loop);
+ }
+ document.querySelector('output').textContent=count+' of '+data.length;
+ table.replaceChildren(list);
+ if(!count)element(table,'p','No matches. Try a shorter name or a different filter.');
+}
+query.oninput=filter.onchange=draw;draw();
+</script>
+</html>

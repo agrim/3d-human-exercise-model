@@ -37,11 +37,11 @@ canvas{height:43vh}b{font-size:11px;left:5px;top:5px}footer{gap:6px}footer label
 <footer><button id="play" disabled>Play</button><input type="range" id="seek" min="0" max="1" step="0.0001" value="0" aria-label="Rep progress"><output></output>
 <select id="rate" aria-label="Speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select>
 <label hidden><input type="checkbox" id="pace">Reference tempo · <span id="period"></span></label></footer>
-<aside><strong id="status">Opening the model…</strong><span id="timing"></span><a hidden id="reference" target="_blank" rel="noopener">Watch human demonstration</a></aside>
+<aside><strong id="status">Opening the model…</strong><span id="timing"></span><a hidden id="reference" target="_blank" rel="noopener">Camera reference</a><a hidden id="loop" target="_blank" rel="noopener">StrengthLog loop</a><a hidden id="watch" target="_blank" rel="noopener">Video reference</a></aside>
 <p>Drag to rotate both views. Choose Revised for a larger model. Red marks primary muscles and amber marks secondary muscles.</p>
 <details><summary>Methods, sources and model credits</summary>
 <p>Motion is prescribed by EML. The offline MyoSim calculation estimates activation under assumed loads. All 716 clips passed the simulation limits. Selected exercises have additional video or optical corrections. Reference tempo changes playback speed only. Variants and ranges of motion can differ.</p>
-<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Public-domain recordings via DVIDS. Use of DoD imagery does not imply endorsement. Follow the selected link to open the source.</p>
+<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Public-domain recordings via DVIDS. Use of DoD imagery does not imply endorsement. Some phase timings are fitted to filmed loops from StrengthLog. YouTube links are review candidates only. Verify the equipment and movement before using them.</p>
 <pre>@@credits@@</pre></details>
 <script type="module">
 @@renderer@@
@@ -85,6 +85,15 @@ async function main(){
    $('#status').textContent=[item.state,item.source].filter(Boolean).join(' + ');
    $('#timing').textContent='EML · '+clips[1].duration.toFixed(2)+' s'+(item.capture?' · Optical cadence':item.reference?' · '+item.reference.author+' via '+item.reference.provider:'');
    link.hidden=!item.reference;if(item.reference)link.href=item.reference.source;
+   const watch=$('#watch'), loop=$('#loop');
+   loop.hidden=!item.loop;
+   if(item.loop)loop.href=item.loop;
+   watch.hidden=!item.watch;
+   if(item.watch){
+     watch.href=item.watch.source;
+     watch.title=item.watch.title+' · '+item.watch.author;
+     watch.textContent=item.watch.variant?'Related video ↗':'Video candidate ↗';
+   }
    view(['mk-treadmill-run','mk-cycling-sprint','push-up','mk-high-knees-running'].includes(item.id)?75:32);
    move.disabled=play.disabled=false;
  };
@@ -97,6 +106,8 @@ async function main(){
  })});
  play.onclick=()=>toggle(!running);pace.onchange=draw;
  seek.oninput=()=>{toggle(false);progress=+seek.value;draw()};
+ function navigate(){const k=cases.findIndex(r=>r.id===location.hash.slice(1));if(k>=0)move.value=String(k)}
+ navigate();window.addEventListener("hashchange",()=>{navigate();move.onchange()});
  await move.onchange();toggle(running);
  function tick(now){
    if(running&&!document.hidden){progress=(progress+Math.min(100,now-(last||now))*+$('#rate').value/1000/period())%1;draw()}

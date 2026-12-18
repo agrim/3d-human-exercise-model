@@ -8,11 +8,28 @@ from pathlib import Path
 
 import numpy as np
 from calibrate import measure
-from reference_data import HERE, review_data
+from fit_timing import mismatch
+from fitloops import wave
+from reference_data import HERE, loop_data, review_data, watch_data
 
 
-def audit(previous, stage, folder, output):
+def audit(previous, stage, folder, output, index=None):
     records, timing = review_data()
+    watched = watch_data()
+    loops = {}
+    for i, row in loop_data().items():
+        k = row["recipe"]
+        if k in loops:
+            raise ValueError(f"Duplicate loop for {k}")
+        loops[k] = row
+        if "after" not in row:
+            continue
+        clip = json.loads((stage / "clips" / (k + ".json")).read_text())
+        with np.load(folder / "skeletons" / (i + ".npz")) as data:
+            for parity, metric in ((None, "after"), (1, "checkAfter")):
+                curves = wave(clip, data, row["angle"], row["side"], parity)
+                if not curves or round(float(mismatch(*curves[:2])), 6) != row[metric]:
+                    raise ValueError(f"Check playback for {k} against {i}")
     ranges = json.loads((HERE / "ranges.json").read_text())
     catalog = json.loads((HERE / "simulation.json").read_text())["exercises"]
     by_recipe = defaultdict(list)
@@ -46,12 +63,26 @@ def audit(previous, stage, folder, output):
                 raise ValueError(f"Check range for {k} against {i}")
 
     rows = []
+    videos = []
     calibrated = set()
     for item in json.loads((stage / "catalog.json").read_text()):
         k = item["id"]
         if k not in catalog:
             continue
         sim = catalog[k]
+        loop = loops.get(k, {})
+        watch = watched.get(k, {})
+        if watch:
+            videos.append(
+                {
+                    **watch,
+                    "id": k,
+                    "name": item["title"],
+                    "code": ", ".join(x["id"] for x in item["movekit"]),
+                    "loop": loop.get("source"),
+                    "fitted": "after" in loop,
+                }
+            )
         refs = sorted(by_recipe[k])
         sources = [
             label
@@ -60,6 +91,7 @@ def audit(previous, stage, folder, output):
                 ("MM-Fit", sim["videoTiming"]),
                 ("Camera timing", k in timing),
                 ("Camera range", k in ranges),
+                ("Filmed loop timing", "after" in loop),
             )
             if present
         ]
@@ -89,6 +121,14 @@ def audit(previous, stage, folder, output):
                 sim["rootForce"],
                 round(sim["rmsReserve"] / sim["rmsDemand"], 4),
                 " ".join(records[i]["source"] for i in refs),
+                loop.get("source", ""),
+                loop.get("reason", "Timing fitted" if loop else ""),
+                loop.get("before", ""),
+                loop.get("after", ""),
+                watch.get("source", ""),
+                ("Related variation" if watch.get("variant") else "Candidate")
+                if watch
+                else "",
             ]
         )
     if {row[1] for row in rows} != catalog.keys() or len(rows) != len(catalog):
@@ -116,15 +156,37 @@ def audit(previous, stage, folder, output):
                 "Base residual (N)",
                 "Reserve / demand",
                 "Sources (wger CC BY-SA 4.0 and DVIDS public domain)",
+                "StrengthLog demonstration",
+                "Loop assessment",
+                "Loop error before",
+                "Loop error after",
+                "YouTube review link",
+                "Video match (metadata only)",
             ]
         )
         writer.writerows(rows)
-    print(len(rows), "recipes,", len(records), "videos,", len(calibrated), "calibrated")
+    if index:
+        page = (HERE / "video_index.html").read_text()
+        payload = json.dumps(videos, ensure_ascii=True).replace("<", "\\u003c")
+        index.write_text(page.replace("@@rows@@", payload), encoding="utf-8")
+    print(
+        len(rows),
+        "recipes,",
+        len(records),
+        "camera clips,",
+        len(loops),
+        "loops,",
+        len(videos),
+        "links,",
+        len(calibrated),
+        "calibrated",
+    )
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("previous", "stage", "folder", "output"):
         parser.add_argument(key, type=Path)
+    parser.add_argument("--index", type=Path, help="Write an offline video directory")
     args = parser.parse_args()
-    audit(args.previous, args.stage, args.folder, args.output)
+    audit(args.previous, args.stage, args.folder, args.output, args.index)

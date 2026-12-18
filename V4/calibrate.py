@@ -8,6 +8,7 @@ from unittest.mock import patch
 import numpy as np
 from eml import Program, load
 from eml.ground import preview_fps
+from eml.loop_timing import LOOPS
 from eml.reference_timing import CORRECTIONS
 from eml.retime import fingerprint
 from eml.video_timing import TIMING
@@ -42,6 +43,7 @@ def measure(clip, track, row, curves=None):
     return compare(clip, track, row["angle"], curves, side_filter=side)
 
 
+@patch.dict(LOOPS, {}, clear=True)
 def evaluate(stage, folder, output):
     metrics = json.loads((HERE / "simulation.json").read_text())["exercises"]
     by_key = {}

@@ -1,8 +1,23 @@
 # V4 muscle simulation and calibration
 
-All **716** catalog exercises now pass the same three simulation checks. **90** have exercise-specific motion corrections derived from video or optical markers. **626** still have no individual capture correction. The synchronized comparison uses the prior V4 build (model `ed2abf9`, EML `02bc9fb`) on the left and the revised model on the right. Both use the same 51-pivot body. EML includes numeric playback profiles so the phone needs neither footage nor a physics engine.
+All **716** catalog exercises pass the three simulation checks. **150** have individual motion corrections derived from video or optical markers. **566** still lack individual calibration. The comparison shows model `17ac6f9` with EML `70df3e3` on the left and the revised build with EML `f465998` on the right. Both use the same 51-pivot body. EML includes numeric profiles so the phone needs neither footage nor a physics engine.
 
-## Video calibration
+## Additional real-world references
+
+We searched the 626 recipes that previously lacked individual corrections. [The video index](watch.json) lists a distinct YouTube video ID for each one. Source discovery used the [Kinetic Place exercise index](https://github.com/kinetic-place/exercises-db) and exercise-specific searches, including alternative equipment names such as TRX for suspension training. Each selected ID returned a video title and channel through YouTube oEmbed at review time. Availability can change. These are metadata matches. We flagged 100 as related variations or broader demonstrations. Other mismatches may remain. No YouTube frames, pose estimates or timing coefficients from these links are used in the app.
+
+Separately, we tracked 172 filmed exercise loops from the [StrengthLog directory](https://www.strengthlog.com/exercise-directory/). The [source manifest](loops.json) includes links and SHA-256 hashes. Neither the recordings nor skeleton caches are shipped. [The report](loop_scores.json) includes every result. The 60 accepted timing changes preserve EML phase boundaries and total duration. The other 112 include 48 references for visual review only, 52 with insufficient visibility or inconsistent range or cycle, seven without a consistent training improvement and five that failed a playback or alternate-view check.
+
+[The fitter](fitloops.py) measures a selected angle such as elbow flexion or the angle between both upper arms. It compares a single loop to the existing rig and requires visible landmarks, enough excursion, compatible ranges and similar starting and ending positions. It fits timing on alternating frames, then recompiles through EML and requires a lower error on both the intervening frames and the full loop. The two sets come from the same recording and share tracking context. These are development measurements, with no independent repeat implied.
+
+| Normalized angle error across the 60 selected exercises | Before | After |
+| --- | ---: | ---: |
+| Full loop | 12.29% | 9.07% |
+| Intervening frames | 11.92% | 8.70% |
+
+Of 14 comparable secondary camera views, 11 improved. These include all four comparable [standing press](https://www.strengthlog.com/overhead-press/) views. Romanian deadlift w181 and w182 worsened by 0.25 and 0.42 percentage points. Straight-arm pulldown w107 worsened by 0.42 points. These are within the 0.5-point selection tolerance. The earlier camera report preserves prior values. The reviewer and CSV audit apply updated measurements from `otherViews` when loading it. These checks measure relative timing on one angle. They cannot establish three-dimensional accuracy, natural balance or respiration.
+
+## Previous camera calibration
 
 [179 additional references](references.json) include 107 public-domain DVIDS demonstrations and 72 wger videos by Goulart. With the [original 91](video_comparison.json), the [camera report](camera_scores.json) covers 270 recordings mapped to 149 recipes. These are potential matches. Equipment, stance, limb visibility and range vary. Video IDs beginning with `d` identify DVIDS records in this inventory. A `w` prefix identifies a wger video ID. The use of DoD visual information does not imply or constitute DoD endorsement. The wger source clips, derived measurements and timing coefficients are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The inventories include attribution, URLs and SHA-256 hashes. No footage is bundled.
 
@@ -61,9 +76,9 @@ The values below are mean absolute differences in degrees for seven centered tru
 
 See [local review](COMPARISON.md#local-review) for site builds and required database paths. With the review server running, use `/human` for DVIDS and wger or `/review` for MoveKit. Select a recording and load it explicitly. If the range or tracking check failed, mark two successive starts yourself. Playback and scrubbing then follow the same repetition. The server binds to loopback.
 
-For authoring, use Python 3.12 with [the pinned packages](requirements-authoring.txt) and sibling EML on PYTHONPATH. Run from the model root with absolute paths. Use the pre-simulation website (EML `30c98d5`) as OLD, the first simulation build (EML `02bc9fb`) as PREVIOUS, and the current website as NEW. Use a fresh scratch directory for WORK. The old clips must predate these profiles to avoid feeding the corrections back into the fit. The committed profiles let you build NEW without any source footage.
+For authoring, use Python 3.12 with [the pinned packages](requirements-authoring.txt) and sibling EML on PYTHONPATH. Run from the model root with absolute paths. Use the pre-simulation website (EML `30c98d5`) as OLD, the first simulation build (EML `02bc9fb`) as PREVIOUS, the build before filmed timing (EML `70df3e3`) as BASE, and the current website as NEW. Use a fresh scratch directory for WORK. The old clips must predate these profiles to avoid feeding the corrections back into the fit. The committed profiles let you build NEW without any source footage.
 
-Place the [marker archive](https://doi.org/10.5281/zenodo.18399031) at `$WORK/optical.zip` and [Pose Landmarker Full](https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task) at `$WORK/pose.task`. The optional fetch flag downloads missing wger and DVIDS clips and checks their SHA-256 values. Omit it for a local cache.
+Place the [marker archive](https://doi.org/10.5281/zenodo.18399031) at `$WORK/optical.zip` and [Pose Landmarker Full](https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task) at `$WORK/pose.task`. The optional fetch flag downloads missing wger and DVIDS clips and checks their SHA-256 values. Omit it for a local cache. For the additional loops, place the hash-matched StrengthLog GIFs in `$WORK/gif` under the IDs in `loops.json` (for example `s328.gif`). Omit `--extract` if the tracked skeletons are cached. The audit and measurement commands are optional. For offline viewing from built sites, run the final comparison command alone.
 
 ```sh
 export PYTHONPATH="$PWD/../eml:$PWD/V4"
@@ -79,9 +94,10 @@ python V4/fit_timing.py "$WORK" "$OLD" "$WORK/video_timing.py"
 python V4/fit_timing.py "$WORK" "$OLD" "$WORK/last-reps.json" --compare "$NEW"
 python V4/video_tracks.py "$WORK" --fetch --extended
 python V4/calibrate.py "$NEW" "$WORK" "$WORK"
-python V4/audit.py "$PREVIOUS" "$NEW" "$WORK" "$WORK/catalog.csv"
+python V4/fitloops.py "$BASE" "$WORK" "$WORK" --extract
+python V4/audit.py "$PREVIOUS" "$NEW" "$WORK" "$WORK/catalog.csv" --index "$WORK/V4-Videos.html"
 python V4/check_surface.py --stage "$NEW"
-python V4/compare_player.py "$PREVIOUS" "$NEW" "$WORK/preview.html" --all
+python V4/compare_player.py "$BASE" "$NEW" "$WORK/V4-Filmed-Catalog.html" --all
 ```
 
-Compare the generated modules against `eml/baked.py`, `eml/video_timing.py` and `eml/reference_timing.py` in EML. Review any changes before updating the corresponding reports and rebuilding NEW. The full comparison embeds both clips for all 716 exercises. Omit `--all` for 20 examples. Both files run locally in a WebGL 2 browser.
+Compare the generated modules against `eml/baked.py`, `eml/video_timing.py`, `eml/reference_timing.py` and `eml/loop_timing.py` in EML. Review any changes before updating the corresponding reports and rebuilding NEW. The full comparison embeds both clips for all 716 exercises. Keep the full file beside the video index for direct 3D links. Omit `--all` and choose a different filename for 20 examples. Both files run locally in a WebGL 2 browser.

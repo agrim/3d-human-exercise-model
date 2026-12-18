@@ -1,0 +1,1048 @@
+{
+ "s100": {
+  "angle": "spread",
+  "recipe": "mk-banded-clamshell",
+  "sha256": "542969c9783210d2362c1baad292c2b0ee21588c3dfd4f4406ea3d7e99770791",
+  "source": "https://www.strengthlog.com/clamshells/",
+  "variant": true
+ },
+ "s103": {
+  "angle": null,
+  "recipe": "mk-barbell-clean-and-jerk",
+  "sha256": "67683c19056ed619a9ddbdbb78d4257d0a0f3e69215ac861f8b0ea6c667ff632",
+  "source": "https://www.strengthlog.com/clean-and-jerk/"
+ },
+ "s104": {
+  "angle": "elbow",
+  "recipe": "close-grip-bench-press",
+  "sha256": "2bd22e665e6a6ee24f8d7683895b98d4afdc44de0ae315c89394db17eb1b042d",
+  "source": "https://www.strengthlog.com/close-grip-bench-press/"
+ },
+ "s108": {
+  "angle": "elbow",
+  "recipe": "mk-diamond-push-ups",
+  "sha256": "13ffeacb81632828b168ff2d4cb6cd1ebcdb6100b103d8323b5b02c67cb569a2",
+  "source": "https://www.strengthlog.com/close-grip-push-up/",
+  "variant": true
+ },
+ "s11": {
+  "angle": "elbow",
+  "recipe": "assisted-dip",
+  "sha256": "8e97a20adb55cd4ff3d5d3b195be24fcfe9a6f8a84300dc3fc6dd370033bee4b",
+  "source": "https://www.strengthlog.com/assisted-dips/"
+ },
+ "s110": {
+  "angle": "elbow",
+  "recipe": "concentration-curl",
+  "sha256": "7bc87e82fd0c931ea1adc068f704fb8f0d39c67227dedd61e570c326798953ec",
+  "source": "https://www.strengthlog.com/concentration-curl/"
+ },
+ "s112": {
+  "angle": null,
+  "recipe": "mk-copenhagen-plank",
+  "sha256": "03890f8a141fa8cfb82c5ce6ca25ed2b3822e3103f884fcd23fd697334810446",
+  "source": "https://www.strengthlog.com/copenhagen-plank/"
+ },
+ "s116": {
+  "angle": "knee",
+  "recipe": "mk-cossack-squat",
+  "sha256": "016335662f4e922f541b71925ed27151ae92e02982d4bdec03db6a5c123cf6b8",
+  "source": "https://www.strengthlog.com/cossack-squat/"
+ },
+ "s117": {
+  "angle": "elbow",
+  "recipe": "mk-cross-body-cable-tricep-extension",
+  "sha256": "ce2caa99886da4462c427fa78c96eadd4b17185df71f70be85a3da469e8b0f1a",
+  "source": "https://www.strengthlog.com/crossbody-cable-triceps-extension/"
+ },
+ "s119": {
+  "angle": null,
+  "recipe": "mk-cuban-press",
+  "sha256": "ad9421b3143fa6835b684f53c4fb743bcf26127aa6e06c97120799cbb6981b7a",
+  "source": "https://www.strengthlog.com/cuban-press/"
+ },
+ "s121": {
+  "angle": "hip",
+  "recipe": "dead-bug",
+  "sha256": "b6522be5f47b2d894d30b744c77107e49a4f1372f5d688182fc02dbbd2f097c3",
+  "source": "https://www.strengthlog.com/dead-bugs/"
+ },
+ "s122": {
+  "angle": "hip",
+  "recipe": "mk-dead-bug-weighted",
+  "sha256": "c6cac08be4b6d3c3c60ba471c488a924ec177415b608ec9dc8f5a9842ad4229d",
+  "source": "https://www.strengthlog.com/dead-bugs-with-dumbbells/"
+ },
+ "s128": {
+  "angle": "elbow",
+  "recipe": "decline-bench-press",
+  "sha256": "35a1d4ffca528a9c894034587d2fe1274bb1df7880c5f6c59c6f092f7caab6e8",
+  "source": "https://www.strengthlog.com/decline-bench-press/"
+ },
+ "s129": {
+  "angle": "elbow",
+  "recipe": "mk-decline-push-up",
+  "sha256": "add623cdb51fb0987fe3c57c474ada460c0f1bd983ec20d863096a8f794ccdcc",
+  "source": "https://www.strengthlog.com/decline-push-up/"
+ },
+ "s130": {
+  "angle": "knee",
+  "recipe": "mk-deficit-deadlift",
+  "sha256": "8aa280da9a2bf2474622e512f1c7d151ffdf5b5256c364040ac6c74b24998868",
+  "source": "https://www.strengthlog.com/deficit-deadlift/"
+ },
+ "s132": {
+  "angle": null,
+  "recipe": "mk-devil-press",
+  "sha256": "790659202caaeba21fbac3453a191758c965f398ee678fef2e3d3b6e3743c4ad",
+  "source": "https://www.strengthlog.com/devils-press/"
+ },
+ "s135": {
+  "angle": "elbow",
+  "recipe": "mk-barbell-drag-curl",
+  "sha256": "ab2c1ca3c6c4cf694506c695244f3d095dbd5d819348a69bc6f088084b64b6ac",
+  "source": "https://www.strengthlog.com/drag-curl/"
+ },
+ "s136": {
+  "angle": "hip",
+  "recipe": "mk-bench-dragon-flag",
+  "sha256": "1e14c23dd8b960378662690de319e990e0763cd7c2bd8b0787b88101ae70bfe4",
+  "source": "https://www.strengthlog.com/dragon-flag/"
+ },
+ "s137": {
+  "angle": "arm",
+  "recipe": "dumbbell-chest-fly",
+  "sha256": "3c0389efb0ad5c962814ce5332a785149aee71b0f5c4e27868f68802ec83383a",
+  "source": "https://www.strengthlog.com/dumbbell-chest-fly/"
+ },
+ "s14": {
+  "angle": "hip",
+  "recipe": "mk-back-extension",
+  "sha256": "04039839ff0fccc3340dc46000914166899366afc4b40a384aa2ba49e2a38bcc",
+  "source": "https://www.strengthlog.com/back-extension/"
+ },
+ "s140": {
+  "angle": "knee",
+  "recipe": "mk-dumbbell-deadlift",
+  "sha256": "4213d2d6b4ad7cfa7e0b42cb4dc2486f842bb59bd7f9ef5ee724f02d2033b472",
+  "source": "https://www.strengthlog.com/dumbbell-deadlift/"
+ },
+ "s141": {
+  "angle": "elbow",
+  "recipe": "mk-dumbbell-decline-bench-press",
+  "sha256": "50f9d2863ebcc5655f6d65e21885e52a4763133d33c00397c99f718c1e6afd69",
+  "source": "https://www.strengthlog.com/dumbbell-decline-chest-press/"
+ },
+ "s142": {
+  "angle": "elbow",
+  "recipe": "dumbbell-floor-press",
+  "sha256": "1eb2f679b3c574e7ee3178f9dcf250c50ee3fd5c933e12bcff7c112489e42141",
+  "source": "https://www.strengthlog.com/dumbbell-floor-press/"
+ },
+ "s149": {
+  "angle": "knee",
+  "recipe": "mk-dumbbell-alternating-forward-lunge",
+  "sha256": "a1b8c41e4f41382594a50f0f1cb26074894e305cbfc1bb649d3ddf9c30a4664d",
+  "source": "https://www.strengthlog.com/dumbbell-lunge/"
+ },
+ "s152": {
+  "angle": "arm",
+  "recipe": "mk-dumbbell-pullover",
+  "sha256": "2321a76ad79aa91159aa7cc22b3eaf2737ea55e9dec6045814ba2ffc6e453e1f",
+  "source": "https://www.strengthlog.com/dumbbell-pullover/"
+ },
+ "s154": {
+  "angle": "hip",
+  "recipe": "dumbbell-romanian-deadlift",
+  "sha256": "116a5960cfe8e5451459beb7457d84f8dd1d249912d99e98118f3acf1a2c8583",
+  "source": "https://www.strengthlog.com/dumbbell-romanian-deadlift/"
+ },
+ "s155": {
+  "angle": "elbow",
+  "recipe": "mk-dumbbell-row-unilateral",
+  "sha256": "d0cc15e01efe4e36c3e10d8074f0fd411a1f9f8942c95c47530e0bea92d7daa8",
+  "source": "https://www.strengthlog.com/dumbbell-row/"
+ },
+ "s157": {
+  "angle": null,
+  "recipe": "dumbbell-shrug",
+  "sha256": "fda8a461464760465c95713fcd4a0bfcc4f320d649296749b312de79be036d0c",
+  "source": "https://www.strengthlog.com/dumbbell-shrug/"
+ },
+ "s158": {
+  "angle": null,
+  "recipe": "mk-dumbbell-side-bend",
+  "sha256": "7a76dd5f4a5ea62c5dc4a5379ef2539ed29303afbd756c899f026cd839c986ff",
+  "source": "https://www.strengthlog.com/dumbbell-side-bend/"
+ },
+ "s161": {
+  "angle": "knee",
+  "recipe": "mk-dumbbell-walking-lunges",
+  "sha256": "95e364d2f1d0cb71ac4d635c4f2950a5aabc0aa4492434891bae2c5096b83d42",
+  "source": "https://www.strengthlog.com/dumbbell-walking-lunge/"
+ },
+ "s162": {
+  "angle": null,
+  "recipe": "mk-dumbbell-wrist-curl",
+  "sha256": "70bd75b920dffdfa5b83ef1d9aa9a74344838d893b8d40dbd8ebfd526a6685ef",
+  "source": "https://www.strengthlog.com/dumbbell-wrist-curl/"
+ },
+ "s163": {
+  "angle": null,
+  "recipe": "mk-dumbbell-wrist-extension",
+  "sha256": "682342ecafc3cfce603c3e8984953d1212ae29b373f1ff6aaa869000b9b689a6",
+  "source": "https://www.strengthlog.com/dumbbell-wrist-extension/"
+ },
+ "s168": {
+  "angle": "elbow",
+  "recipe": "face-pull",
+  "sha256": "c58308de76a540b20df8fb577273df7230214c77ace87e8f7eb4f77ba0af6d21",
+  "source": "https://www.strengthlog.com/face-pull/"
+ },
+ "s173": {
+  "angle": "spread",
+  "recipe": "mk-fire-hydrants",
+  "sha256": "0bd250052b427365c8d20d20a966c02b65be18a309c14db8f2ac2069f951acdc",
+  "source": "https://www.strengthlog.com/fire-hydrants/"
+ },
+ "s178": {
+  "angle": "hip",
+  "recipe": "mk-frog-pump",
+  "sha256": "545d7f88af52270b5642eb3dc8af980a39d09befd9537ebeba3ab861564dd876",
+  "source": "https://www.strengthlog.com/frog-pumps/"
+ },
+ "s18": {
+  "angle": null,
+  "recipe": "mk-band-external-rotation",
+  "sha256": "6dec030866fc612308e20cbc2df295e9b103e7b5a6a7d3ca39bb655882c70153",
+  "source": "https://www.strengthlog.com/band-external-shoulder-rotation/"
+ },
+ "s183": {
+  "angle": "hip",
+  "recipe": "glute-bridge",
+  "sha256": "a713e20f676137660599baeec103f72134c56469a388fb7e135dee19f31eea7f",
+  "source": "https://www.strengthlog.com/glute-bridge/"
+ },
+ "s198": {
+  "angle": "knee",
+  "recipe": "mk-hang-clean",
+  "sha256": "fda32ea60ef9cf25d877eaa35a4870a33ac0ecf72cf4f5827a0d964a7582ce08",
+  "source": "https://www.strengthlog.com/hang-clean/"
+ },
+ "s199": {
+  "angle": "knee",
+  "recipe": "mk-hang-power-clean",
+  "sha256": "5103cc92ea2a44867f748a80d24f42d6dfca80845c16b9c9ddec6d68219572a8",
+  "source": "https://www.strengthlog.com/hang-power-clean/"
+ },
+ "s20": {
+  "angle": "armSpread",
+  "recipe": "band-pull-apart",
+  "sha256": "5e47d4c829031ec4b5dfef7cad859f351400abdc7544ebb24fbbdab854690249",
+  "source": "https://www.strengthlog.com/band-pull-apart/"
+ },
+ "s201": {
+  "angle": "knee",
+  "recipe": "mk-hang-snatch",
+  "sha256": "d633ac3b56d9d1910527619d3d4fcbff9e4b5a96f94f8b4859046551e7012779",
+  "source": "https://www.strengthlog.com/hang-snatch/"
+ },
+ "s202": {
+  "angle": "hip",
+  "recipe": "hanging-knee-raise",
+  "sha256": "e79132fafe940776d753d59ff5295fa9576392bee25e203561f3b297a63040ef",
+  "source": "https://www.strengthlog.com/hanging-knee-raise/"
+ },
+ "s203": {
+  "angle": "hip",
+  "recipe": "mk-hanging-leg-raise",
+  "sha256": "87e98809574021eec57c8c7534b661cbe96a5f6260289c3ca9365f6853a19fcb",
+  "source": "https://www.strengthlog.com/hanging-leg-raise/"
+ },
+ "s216": {
+  "angle": "hip",
+  "recipe": "mk-machine-hip-thrust",
+  "sha256": "8039ec742d47cbe1f6f6e2b582858e304815220ae4c3c00b546aa74e66125b8b",
+  "source": "https://www.strengthlog.com/hip-thrust-machine/"
+ },
+ "s22": {
+  "angle": "elbow",
+  "recipe": "mk-band-high-face-pull",
+  "sha256": "02407cab0e86b2123f72f465c7cab87e4782d4f84648614c36428af0d872635c",
+  "source": "https://www.strengthlog.com/banded-face-pull/",
+  "variant": true
+ },
+ "s226": {
+  "angle": "elbow",
+  "recipe": "incline-bench-press",
+  "sha256": "99a86053901e039ad58f057d88dd4d7167d6889734ad147340ce4ba9686e642c",
+  "source": "https://www.strengthlog.com/incline-bench-press/"
+ },
+ "s228": {
+  "angle": "elbow",
+  "recipe": "incline-dumbbell-curl",
+  "sha256": "16b2a9483d3192991789062ab3776680fd29ad71965cb322e7460a68aaee8a1d",
+  "source": "https://www.strengthlog.com/incline-dumbbell-curl/"
+ },
+ "s229": {
+  "angle": "elbow",
+  "recipe": "incline-push-up",
+  "sha256": "345cf71d5ee8b5787200bb3295e49a7ca2b1ea7bb9f35d7376dea02d56c888fc",
+  "source": "https://www.strengthlog.com/incline-push-up/"
+ },
+ "s232": {
+  "angle": "elbow",
+  "recipe": "inverted-row",
+  "sha256": "bbf1969aefa3569182e99075e768629609b85041fc3684eac85b33e430ea0aaa",
+  "source": "https://www.strengthlog.com/inverted-row/"
+ },
+ "s237": {
+  "angle": "knee",
+  "recipe": "mk-jump-squats",
+  "sha256": "1c7a75ee4cb298ecdf3a439d8cea720c2a2a1c40a973c12c4650013aaaba342d",
+  "source": "https://www.strengthlog.com/jump-squat/"
+ },
+ "s240": {
+  "angle": null,
+  "recipe": "kettlebell-clean",
+  "sha256": "1a8e50715dd4a2ff7e664cb45c381f5fd2584fcea0a970e3dab1ed8cbab130b1",
+  "source": "https://www.strengthlog.com/kettlebell-clean/"
+ },
+ "s243": {
+  "angle": "elbow",
+  "recipe": "mk-kettlebell-curl",
+  "sha256": "6b187df7e692af0be4a3e101f5ec8fa8af5c2334f396d039b973e240ddc783c5",
+  "source": "https://www.strengthlog.com/kettlebell-curl/"
+ },
+ "s244": {
+  "angle": "elbow",
+  "recipe": "mk-kettlebell-floor-press",
+  "sha256": "116d4de83d27aece75a609f7eb996153c42ffd48bf05c15651da55bf65e9f23f",
+  "source": "https://www.strengthlog.com/kettlebell-floor-press/"
+ },
+ "s246": {
+  "angle": null,
+  "recipe": "mk-kettlebell-halo",
+  "sha256": "1f64fb1b41cd8221299937e973bcdfdd1f1acb660109f1a982c39ffff41bee4e",
+  "source": "https://www.strengthlog.com/kettlebell-halo/"
+ },
+ "s248": {
+  "angle": "elbow",
+  "recipe": "kettlebell-overhead-press",
+  "sha256": "053e399b93924dde1f178982e07eec95a1e47e7a14c43c284ac301c2546f3f68",
+  "source": "https://www.strengthlog.com/kettlebell-press/",
+  "variant": true
+ },
+ "s251": {
+  "angle": "elbow",
+  "recipe": "mk-kettlebell-single-arm-row",
+  "sha256": "05f2797b0d821d39226c19cd1a00a57e53e6a9d03259a7205a0dc61441281316",
+  "source": "https://www.strengthlog.com/kettlebell-row/"
+ },
+ "s254": {
+  "angle": "elbow",
+  "recipe": "mk-kettlebell-thruster",
+  "sha256": "da4ab7c959916380a8b015203d5c95fb8eef7b4e112fd6cad11c7f4b4c72f943",
+  "source": "https://www.strengthlog.com/kettlebell-thrusters/"
+ },
+ "s257": {
+  "angle": "arm",
+  "recipe": "ab-wheel-rollout",
+  "sha256": "9b77125f6c9a6e22bebde34d06a7daa7b795dbfdc329fa6af037fd1c604a8a7f",
+  "source": "https://www.strengthlog.com/kneeling-ab-wheel-roll-out/"
+ },
+ "s260": {
+  "angle": "elbow",
+  "recipe": "knee-push-up",
+  "sha256": "8a97dc69747ef4b5b552085ff9b044079c14b0ceaccf6b35465ef5ca083d509b",
+  "source": "https://www.strengthlog.com/kneeling-push-up/"
+ },
+ "s263": {
+  "angle": null,
+  "recipe": "mk-l-sit-hold-parallel-bars",
+  "sha256": "0533ff40f1cbed0e8fc17d92b04a5bf74c3e03cc9787c6261d021578799c7f0d",
+  "source": "https://www.strengthlog.com/l-sit/"
+ },
+ "s265": {
+  "angle": "elbow",
+  "recipe": "mk-landmine-press",
+  "sha256": "14c6c584c06dc4b0d92a2507d79a531773fb88f28d54483c41a070e5aa1fc569",
+  "source": "https://www.strengthlog.com/landmine-press/",
+  "variant": true
+ },
+ "s269": {
+  "angle": "elbow",
+  "recipe": "neutral-grip-lat-pulldown",
+  "sha256": "d91208945282af812f5ee3b5630b79a831f4994dfa81afa6b0774c309857188f",
+  "source": "https://www.strengthlog.com/lat-pulldown-with-neutral-grip/"
+ },
+ "s27": {
+  "angle": null,
+  "recipe": "dead-hang",
+  "sha256": "91ebf8b4e3471fcd4b1d2ff7c4a6c10d99262b27737d416f9f70ea5bf3e05e6d",
+  "source": "https://www.strengthlog.com/bar-hang/"
+ },
+ "s270": {
+  "angle": "elbow",
+  "recipe": "mk-wide-grip-lat-pulldown",
+  "sha256": "85143deabef5ce828095ef30d78b765fbf4cdc700ee50d0370b223326ce9cf49",
+  "source": "https://www.strengthlog.com/lat-pulldown-with-pronated-grip/",
+  "variant": true
+ },
+ "s272": {
+  "angle": "knee",
+  "recipe": "mk-skater-bound",
+  "sha256": "0e960031cd75c2835e8291c0f0612800c4395b160a4cf5c3e514494d05a3ab61",
+  "source": "https://www.strengthlog.com/lateral-bound/"
+ },
+ "s274": {
+  "angle": null,
+  "recipe": "mk-banded-monster-walk",
+  "sha256": "33bb0794450835ab350e20c18976f7f5b87fb6ab80820276184710580e0772eb",
+  "source": "https://www.strengthlog.com/lateral-walk-with-band/",
+  "variant": true
+ },
+ "s276": {
+  "angle": "knee",
+  "recipe": "mk-stability-ball-leg-curl",
+  "sha256": "8d9dc0e702dee6f69f5e5b60d0811a51919927e015d05e230eabcb4c45039ccf",
+  "source": "https://www.strengthlog.com/leg-curl-on-ball/"
+ },
+ "s278": {
+  "angle": "knee",
+  "recipe": "leg-extension",
+  "sha256": "2f9988eef9cbd2da3fac6d9c04214aecf3cfc1148057987b12ff5398110dae55",
+  "source": "https://www.strengthlog.com/leg-extension/"
+ },
+ "s28": {
+  "angle": "elbow",
+  "recipe": "mk-muscle-up",
+  "sha256": "1770d0da226b2d9b4bdc1f8b1b019fa9fcb4000c6b5df0237a6e08205b63e34a",
+  "source": "https://www.strengthlog.com/bar-muscle-up/"
+ },
+ "s290": {
+  "angle": null,
+  "recipe": "mk-neck-curl",
+  "sha256": "3db1b68aab81a6f1c7ac80f2fff0bdc2e813877780c6ae7105f8018c1398d213",
+  "source": "https://www.strengthlog.com/lying-neck-curl/"
+ },
+ "s291": {
+  "angle": null,
+  "recipe": "mk-neck-extension",
+  "sha256": "717f8e93fc001323d7dffd59114b6a689f647984b41f683aaf44a30849c02fd7",
+  "source": "https://www.strengthlog.com/lying-neck-extension/"
+ },
+ "s298": {
+  "angle": "hip",
+  "recipe": "mk-machine-crunch",
+  "sha256": "426e435bc06d1458aee71cec12d119332bcb80d40a67283d475883b00706ba49",
+  "source": "https://www.strengthlog.com/machine-crunch/"
+ },
+ "s299": {
+  "angle": "hip",
+  "recipe": "mk-glute-kickback-machine",
+  "sha256": "ddfb1b2a3f134d826359f54add292e65f034b9d42d3bb3af5ff73e00d7f2e742",
+  "source": "https://www.strengthlog.com/machine-glute-kickbacks/"
+ },
+ "s30": {
+  "angle": "arm",
+  "recipe": "mk-barbell-front-raise",
+  "sha256": "a9e7499e3cf0c8ba2d518f5b8e3b716ad2d96619bd001ecebe89072648046ba5",
+  "source": "https://www.strengthlog.com/barbell-front-raise/"
+ },
+ "s303": {
+  "angle": "elbow",
+  "recipe": "mk-machine-front-military-press",
+  "sha256": "8e65a6a400d8d6910da9453b1173033cfea9ea973cb054e670e8f87badeb9b5d",
+  "source": "https://www.strengthlog.com/machine-shoulder-press/"
+ },
+ "s304": {
+  "angle": null,
+  "recipe": "mk-medicine-ball-throw",
+  "sha256": "b2268948dcfd633e0cf95ea3fed0d0dc5fa4f568e9f23b17e2597e6ca57c0e66",
+  "source": "https://www.strengthlog.com/medicine-ball-chest-pass/",
+  "variant": true
+ },
+ "s31": {
+  "angle": "knee",
+  "recipe": "mk-barbell-hack-squat",
+  "sha256": "fd9ce17e6dde12df81c93b7f996779fe43b3032f921bb8737a8e7fb5b22f3354",
+  "source": "https://www.strengthlog.com/barbell-hack-squat/"
+ },
+ "s310": {
+  "angle": "hip",
+  "recipe": "mk-nordic-hamstring-curl",
+  "sha256": "9b8d5cb7874cf0af866a49b9e4f08c19b380955eaf8bc066bc2ba0351fd9380d",
+  "source": "https://www.strengthlog.com/nordic-hamstring-eccentric/",
+  "variant": true
+ },
+ "s315": {
+  "angle": "elbow",
+  "recipe": "mk-single-arm-landmine-press",
+  "sha256": "a689dbf0641067a895bbd7c49315b4b2bf22740bc0a7f1fe0952530715fa4c5d",
+  "source": "https://www.strengthlog.com/one-arm-landmine-press/"
+ },
+ "s317": {
+  "angle": "elbow",
+  "recipe": "mk-cable-seated-single-arm-row",
+  "sha256": "1aeb58364a2e5f4d4bfd4e937b9f0768235f9373ce172332d64d5f5f6703f8c8",
+  "source": "https://www.strengthlog.com/one-handed-cable-row/"
+ },
+ "s319": {
+  "angle": "elbow",
+  "recipe": "mk-single-arm-lat-pulldown",
+  "sha256": "3db133bbf249fb51ee84efa59e5ab49dd1a21cdaa356078db451b7f5a1968db8",
+  "source": "https://www.strengthlog.com/one-handed-lat-pulldown/"
+ },
+ "s320": {
+  "angle": "hip",
+  "recipe": "single-leg-glute-bridge",
+  "sha256": "22a31ba906d85bdedbe3cdaaedf9b692a0c3141c845373afbb7dc761793f9af9",
+  "source": "https://www.strengthlog.com/one-legged-glute-bridge/"
+ },
+ "s321": {
+  "angle": "hip",
+  "recipe": "mk-single-leg-hip-thrust",
+  "sha256": "8c66182bee3f0dd337daed649807fbc841412fa55899941b2eb3f760dff616c9",
+  "source": "https://www.strengthlog.com/one-legged-hip-thrust/"
+ },
+ "s326": {
+  "angle": "elbow",
+  "recipe": "mk-cable-overhead-tricep-press",
+  "sha256": "ded53d9ab1d68a5d915ec2a5f2a3896db1b47de8ef5b1f9422c45464b00b45ad",
+  "source": "https://www.strengthlog.com/overhead-cable-triceps-extension/"
+ },
+ "s328": {
+  "angle": "elbow",
+  "recipe": "overhead-press",
+  "sha256": "f0a657939a5815e1aea952cf3302ff4f06a8d093d42dc175e797176742faf711",
+  "source": "https://www.strengthlog.com/overhead-press/"
+ },
+ "s329": {
+  "angle": "elbow",
+  "recipe": "pallof-press",
+  "sha256": "cf2cac9900b35310babbe5f32ca7a0490f6c02d29e19048370c6e8bbee1ad772",
+  "source": "https://www.strengthlog.com/pallof-press/"
+ },
+ "s33": {
+  "angle": "knee",
+  "recipe": "mk-barbell-forward-lunges",
+  "sha256": "533822b15cc0e53fde84be84edfd4cb7531dd321d23c1b1929a826a3604fe124",
+  "source": "https://www.strengthlog.com/barbell-lunge/"
+ },
+ "s331": {
+  "angle": "knee",
+  "recipe": "pause-squat",
+  "sha256": "11b08b245a6da5ff4df4c8de849628d2fee9227de9ec04ae272d4920a5ccbb35",
+  "source": "https://www.strengthlog.com/pause-squat/"
+ },
+ "s332": {
+  "angle": "armSpread",
+  "recipe": "pec-deck",
+  "sha256": "31d5fb2ea810f101948668056bc54c5c0770278b331a0c2f3b0f45dd21eb5849",
+  "source": "https://www.strengthlog.com/pec-deck/"
+ },
+ "s333": {
+  "angle": "elbow",
+  "recipe": "mk-pendlay-row",
+  "sha256": "642b437a4dee5e0c2904a1f223279f909d7fc1a5aaaa617cb3bcebcb36a0157e",
+  "source": "https://www.strengthlog.com/pendlay-row/"
+ },
+ "s334": {
+  "angle": "knee",
+  "recipe": "mk-pendulum-squat-v-squat",
+  "sha256": "b4c64f1ab50a3e31c1b24e88431fe9200350fb781157cea28dc6ab9314d053cb",
+  "source": "https://www.strengthlog.com/pendulum-squat/"
+ },
+ "s337": {
+  "angle": "knee",
+  "recipe": "mk-pistol-squat",
+  "sha256": "008941dab2d63076dcef6dcab64939d233e22d2549148839fafb8de25dbb06bb",
+  "source": "https://www.strengthlog.com/pistol-squat/"
+ },
+ "s338": {
+  "angle": null,
+  "recipe": "plank",
+  "sha256": "a3f7c4970d016cf9c1067e7206594aa542c1135dcce3433a739a5e0078e24b56",
+  "source": "https://www.strengthlog.com/plank/",
+  "variant": true
+ },
+ "s342": {
+  "angle": "arm",
+  "recipe": "mk-plate-front-raise",
+  "sha256": "d0923b582d474cf446393c9598ddb12fd72689bfa318386958316a171f6e96e6",
+  "source": "https://www.strengthlog.com/plate-front-raise/"
+ },
+ "s343": {
+  "angle": null,
+  "recipe": "mk-plate-pinch",
+  "sha256": "9f252f4cbabf55be88bfa0bc766b4452f192d17c5f8b76d87712593e80dcc267",
+  "source": "https://www.strengthlog.com/plate-pinch/"
+ },
+ "s349": {
+  "angle": "knee",
+  "recipe": "mk-power-clean",
+  "sha256": "5ae0f7909715f2ad256edc8ae59f93403e76a90c7b25edae23bf02f58be153bd",
+  "source": "https://www.strengthlog.com/power-clean/"
+ },
+ "s351": {
+  "angle": null,
+  "recipe": "mk-barbell-power-snatch",
+  "sha256": "688c55b5a9071e4ecf9ae0bc003d6c4d09136f791b4aabe9c2d50e8e1cd28fdc",
+  "source": "https://www.strengthlog.com/power-snatch/"
+ },
+ "s358": {
+  "angle": "elbow",
+  "recipe": "mk-neutral-grip-pull-up",
+  "sha256": "1b120b572ffc9751bea1e98658037dbf0305c7a8f9f2990033c3643f092f4442",
+  "source": "https://www.strengthlog.com/pull-ups-with-a-neutral-grip/"
+ },
+ "s36": {
+  "angle": "elbow",
+  "recipe": "mk-barbell-rear-delt-row",
+  "sha256": "4696129adf08884f291e28269f411b62f3771ad461e7f7b4e8e968eea659fdb2",
+  "source": "https://www.strengthlog.com/barbell-rear-delt-row/"
+ },
+ "s360": {
+  "angle": "elbow",
+  "recipe": "push-up",
+  "sha256": "5bab935517374e61f444a146f7f65a80cc89937b6f20167a79fe804d562924c3",
+  "source": "https://www.strengthlog.com/push-up/"
+ },
+ "s365": {
+  "angle": "hip",
+  "recipe": "mk-barbell-rack-pull",
+  "sha256": "539bba158388b53dcbe52769f5e9b084ecc0dd10e6d94b7142c8b84014c42b0b",
+  "source": "https://www.strengthlog.com/rack-pull/"
+ },
+ "s370": {
+  "angle": "elbow",
+  "recipe": "mk-band-curl",
+  "sha256": "213a4ffd734ade9a58a47d474d5774da63e28a833fc91e7f20e04b008e1d5c56",
+  "source": "https://www.strengthlog.com/resistance-band-curl/"
+ },
+ "s372": {
+  "angle": "elbow",
+  "recipe": "mk-reverse-grip-barbell-curl",
+  "sha256": "0790afe46f9a30bdcca33b53330e57fa6f6b2c94a18056b765069434feabca49",
+  "source": "https://www.strengthlog.com/reverse-barbell-curl/"
+ },
+ "s374": {
+  "angle": "knee",
+  "recipe": "mk-bodyweight-alternating-reverse-lunges",
+  "sha256": "63187cff008d1399051454b007aeafe56b1960f2a71c850eb00266d6949d826d",
+  "source": "https://www.strengthlog.com/reverse-body-weight-lunges/"
+ },
+ "s375": {
+  "angle": "armSpread",
+  "recipe": "mk-cable-crossover-rear-delt-fly",
+  "sha256": "bbcb79c3b469ff6ba6050182956b50f79b0d703579df225c8f0ccb096640f75d",
+  "source": "https://www.strengthlog.com/reverse-cable-fly/"
+ },
+ "s378": {
+  "angle": "armSpread",
+  "recipe": "mk-dumbbell-laying-reverse-fly",
+  "sha256": "fcac4af930fa95d176572a3bb91a45aa07dbc68670978eb8daaa0a9cc3381759",
+  "source": "https://www.strengthlog.com/reverse-dumbbell-flyes-on-incline-bench/"
+ },
+ "s379": {
+  "angle": "knee",
+  "recipe": "mk-dumbbell-reverse-lunge",
+  "sha256": "f7f5b74f893c62e0343b275cf24c570f781e8d7e7e9b6661589ead43f761ace8",
+  "source": "https://www.strengthlog.com/reverse-dumbbell-lunge/"
+ },
+ "s380": {
+  "angle": "hip",
+  "recipe": "mk-reverse-hyperextension",
+  "sha256": "0dacace11507c040b9ebbdc9129f78ffd4c2ed9daab3dbe7420744fe8cc7f023",
+  "source": "https://www.strengthlog.com/reverse-hyperextension/"
+ },
+ "s381": {
+  "angle": "armSpread",
+  "recipe": "reverse-pec-deck",
+  "sha256": "d0c87b06b82b8b3365d46fbc9e22a38cece9bda701ebb4709182a31f071b50f6",
+  "source": "https://www.strengthlog.com/reverse-machine-fly/"
+ },
+ "s387": {
+  "angle": "hip",
+  "recipe": "romanian-deadlift",
+  "sha256": "60a144ae4d1edc7be9e8730d10ad3b7bbd13c05fe84b2eec581b6962ba428c27",
+  "source": "https://www.strengthlog.com/romanian-deadlift/"
+ },
+ "s39": {
+  "angle": null,
+  "recipe": "mk-barbell-shrug",
+  "sha256": "dcf5cc73c83106034cc0e8271d02a2b499c085efc3901445f7d90af01b81b1ed",
+  "source": "https://www.strengthlog.com/barbell-shrug/"
+ },
+ "s392": {
+  "angle": null,
+  "recipe": "mk-scapular-pull-up",
+  "sha256": "b24a6ce832ef9bdab45eb3d50afa65e4aebadaf3980b3ea561d530f5bdafe047",
+  "source": "https://www.strengthlog.com/scap-pull-up/"
+ },
+ "s393": {
+  "angle": "elbow",
+  "recipe": "mk-seal-row",
+  "sha256": "ad07c01865f29ce23c97cee2d40450974e81473dd6773318132316270fc9dea8",
+  "source": "https://www.strengthlog.com/seal-row/"
+ },
+ "s394": {
+  "angle": "elbow",
+  "recipe": "mk-seated-barbell-military-press",
+  "sha256": "d276301eb7c8460244b820cf511b24dab51f1ba37b4eb35abd4ed1c0b59f22b6",
+  "source": "https://www.strengthlog.com/seated-barbell-overhead-press/"
+ },
+ "s396": {
+  "angle": "ankle",
+  "recipe": "seated-calf-raise",
+  "sha256": "e6d16860e4ced754a7608a358a36fba4932b79e91fcde6baf13737d12efa7ef2",
+  "source": "https://www.strengthlog.com/seated-calf-raise/"
+ },
+ "s398": {
+  "angle": "elbow",
+  "recipe": "mk-kettlebell-seated-overhead-press",
+  "sha256": "8b5322fa606b13a0869e93d033b89c15bcb0a020b7840312a7888257cef40c46",
+  "source": "https://www.strengthlog.com/seated-kettlebell-press/"
+ },
+ "s400": {
+  "angle": "elbow",
+  "recipe": "machine-row",
+  "sha256": "60f5686fdd3175ba3d71b32232bfb2bf18c76d6d4bba93f076fe1bda3b60bdeb",
+  "source": "https://www.strengthlog.com/seated-machine-row/"
+ },
+ "s401": {
+  "angle": "elbow",
+  "recipe": "mk-smith-machine-seated-overhead-press",
+  "sha256": "067d1cc8849b1793d234f974f4b9e817a1f9912817f677e16a107eaca24460e3",
+  "source": "https://www.strengthlog.com/seated-smith-machine-shoulder-press/"
+ },
+ "s408": {
+  "angle": "knee",
+  "recipe": "lateral-lunge",
+  "sha256": "08f6d0712ad7432160e7bfeac891af5295c7722d9b59d5e4e54efa8054150c65",
+  "source": "https://www.strengthlog.com/side-lunges-bodyweight/",
+  "variant": true
+ },
+ "s412": {
+  "angle": "hip",
+  "recipe": "single-leg-romanian-deadlift",
+  "sha256": "b3d357a8dd1dd78e0b738a3eadb6bfa6a93fdded1e74d70fb84ea2bd875d5745",
+  "source": "https://www.strengthlog.com/single-leg-romanian-deadlift/"
+ },
+ "s413": {
+  "angle": "hip",
+  "recipe": "mk-sit-up",
+  "sha256": "829c2dc5bd270488b818a346837344c2b7dc65e685bf31876afc2058d14a189e",
+  "source": "https://www.strengthlog.com/sit-up/"
+ },
+ "s414": {
+  "angle": null,
+  "recipe": "mk-sled-push",
+  "sha256": "39819ecd9b7a74c25bfd1ea3e3cb7b342b24d58b893aee7ca11a8633306baf20",
+  "source": "https://www.strengthlog.com/sled-push/"
+ },
+ "s415": {
+  "angle": "elbow",
+  "recipe": "mk-smith-machine-bench-press",
+  "sha256": "b56f902d274f190509d7763ad852b87f14f73adaca8166137160f4d3a9f5e356",
+  "source": "https://www.strengthlog.com/smith-machine-bench-press/"
+ },
+ "s416": {
+  "angle": "knee",
+  "recipe": "mk-smith-machine-bulgarian-split-squat",
+  "sha256": "afba153b32b33fdb67b8bfa7125ee6978b23187f2b0e81e54d26449266a184f6",
+  "source": "https://www.strengthlog.com/smith-machine-bulgarian-split-squat/"
+ },
+ "s418": {
+  "angle": "knee",
+  "recipe": "mk-smith-machine-front-squat",
+  "sha256": "a705a9cf04acf77fa8f8f3fd6ee5c0e38c398938c63198c1799cfd3061dc6d55",
+  "source": "https://www.strengthlog.com/smith-machine-front-squat/"
+ },
+ "s420": {
+  "angle": "elbow",
+  "recipe": "mk-smith-machine-incline-bench-press",
+  "sha256": "8bcdcff6ed1057e43e59280ec94699cc8299d39da4f372013cc6206c40723d23",
+  "source": "https://www.strengthlog.com/smith-machine-incline-bench-press/"
+ },
+ "s429": {
+  "angle": "knee",
+  "recipe": "mk-barbell-snatch",
+  "sha256": "a1873b1537078c84a66e5d13c5a06e0402dc74c9adef3530f9ecf6530af10396",
+  "source": "https://www.strengthlog.com/snatch/"
+ },
+ "s43": {
+  "angle": "knee",
+  "recipe": "mk-barbell-walking-lunge",
+  "sha256": "43584ae3eafbcd600fe058b210327386eefea5a8456a4015e434e5195995f4e2",
+  "source": "https://www.strengthlog.com/barbell-walking-lunges/"
+ },
+ "s431": {
+  "angle": "knee",
+  "recipe": "mk-snatch-grip-deadlift",
+  "sha256": "52643618acbf56b45695af9049849a62242a2f6211bd00aff23ffe2b073689c6",
+  "source": "https://www.strengthlog.com/snatch-grip-deadlift/"
+ },
+ "s432": {
+  "angle": "elbow",
+  "recipe": "mk-spider-curl",
+  "sha256": "ffde1307ae591ec4c3653f366b8f942942f6c7a7b220b1dc0ad265bf3080488f",
+  "source": "https://www.strengthlog.com/spider-curl/"
+ },
+ "s433": {
+  "angle": "knee",
+  "recipe": "mk-split-jerk",
+  "sha256": "a022564dfc77308218748fbb14f8c05a7e121b7fe254db1ed0b1ed527093ba9b",
+  "source": "https://www.strengthlog.com/split-jerk/"
+ },
+ "s434": {
+  "angle": "knee",
+  "recipe": "squat",
+  "sha256": "5aec04b70bd602f30a4a6082eb78994cbe4e6b47a30d056603971aff339d224b",
+  "source": "https://www.strengthlog.com/squat/"
+ },
+ "s44": {
+  "angle": null,
+  "recipe": "mk-barbell-wrist-curl",
+  "sha256": "d9c4afbb74feee6ae160fee552e1635013f8390b1ad341513eab1d95590cc6dd",
+  "source": "https://www.strengthlog.com/barbell-wrist-curl/"
+ },
+ "s441": {
+  "angle": "armSpread",
+  "recipe": "cable-chest-fly",
+  "sha256": "5fe1f18b1c25d7788ea6f9c488ac020bb2588cc4c519e579f694f48bb9eff2d3",
+  "source": "https://www.strengthlog.com/standing-cable-chest-fly/"
+ },
+ "s443": {
+  "angle": "ankle",
+  "recipe": "standing-calf-raise",
+  "sha256": "7598759a2e5dc3ccde2b29c0dd6cce0d03185bd207f856feb3e9704f686c4c42",
+  "source": "https://www.strengthlog.com/standing-calf-raise/"
+ },
+ "s446": {
+  "angle": "spread",
+  "recipe": "mk-band-hip-abduction",
+  "sha256": "3ee41d84d7b2653dda982393c41ce5d90f4d182bf006117693cca1ce9daf029b",
+  "source": "https://www.strengthlog.com/standing-hip-abduction-against-band/",
+  "variant": true
+ },
+ "s451": {
+  "angle": "knee",
+  "recipe": "mk-step-up",
+  "sha256": "6a25ecf8c26a6e06f7d0b9c3e0e0684eaa8b9df1d5f2c9001b6938662fa3e95c",
+  "source": "https://www.strengthlog.com/step-up/"
+ },
+ "s452": {
+  "angle": "hip",
+  "recipe": "mk-barbell-stiff-leg-deadlifts",
+  "sha256": "347502dd19e3f7374040cab67a7d414ecfc968369a0419cbc4b873f319aa2e5d",
+  "source": "https://www.strengthlog.com/stiff-legged-deadlift/"
+ },
+ "s453": {
+  "angle": "arm",
+  "recipe": "straight-arm-pulldown",
+  "sha256": "ec19e6d0c9ae955bf9410e1070f4c0f108a839bd9a70f5151c8afe086c11652c",
+  "source": "https://www.strengthlog.com/straight-arm-lat-pulldown/"
+ },
+ "s454": {
+  "angle": "knee",
+  "recipe": "sumo-deadlift",
+  "sha256": "6ed0ca62dca33e62b21b5c410bf0b053d7489178bbbe2bf4e17dce54b767df23",
+  "source": "https://www.strengthlog.com/sumo-deadlift/"
+ },
+ "s456": {
+  "angle": "hip",
+  "recipe": "mk-supermans",
+  "sha256": "19e3e052c5859b14895b0b3af99591bb82a30b1fac1018e441d69bb973290a7a",
+  "source": "https://www.strengthlog.com/superman-raise/"
+ },
+ "s46": {
+  "angle": null,
+  "recipe": "studio-barbell-reverse-wrist-curl",
+  "sha256": "236a07cb5ac307905c36108a5fd3c120beb85182da2b65723b293d9bb6009813",
+  "source": "https://www.strengthlog.com/barbell-wrist-extension/"
+ },
+ "s460": {
+  "angle": "elbow",
+  "recipe": "mk-tate-press",
+  "sha256": "efddc5eef1775401abbd58c9d3a12d7dafe59de564826d44bad881581d02fcfb",
+  "source": "https://www.strengthlog.com/tate-press/"
+ },
+ "s462": {
+  "angle": "ankle",
+  "recipe": "mk-tibialis-raise",
+  "sha256": "14cec738775b9dcf0d4e99626e6486f456d243771ba228f8df7e6f2b977a8225",
+  "source": "https://www.strengthlog.com/tibialis-raise/"
+ },
+ "s47": {
+  "angle": "elbow",
+  "recipe": "mk-bayesian-curl",
+  "sha256": "b7bfaa636f6ac9ad59964d2ac6585716f6107960908e51cae350b5c6b400619e",
+  "source": "https://www.strengthlog.com/bayesian-curl/"
+ },
+ "s474": {
+  "angle": "elbow",
+  "recipe": "rope-triceps-pushdown",
+  "sha256": "546c814d8ec745c2af8ebe9e47a79c80ae2998a3ae1d3dec1f10e869e73bce90",
+  "source": "https://www.strengthlog.com/tricep-pushdown-with-rope/"
+ },
+ "s477": {
+  "angle": null,
+  "recipe": "mk-kettlebell-turkish-get-up",
+  "sha256": "6b98451234a90b08659d3e6b75a060b8b232e504e0acecc76e187b134e037163",
+  "source": "https://www.strengthlog.com/turkish-get-up/",
+  "variant": true
+ },
+ "s48": {
+  "angle": "elbow",
+  "recipe": "mk-behind-the-neck-press",
+  "sha256": "d99450436e4830224c6c3844b0161d96fc566d6fb61a2630009eb846a62050ca",
+  "source": "https://www.strengthlog.com/behind-the-neck-press/"
+ },
+ "s488": {
+  "angle": null,
+  "recipe": "mk-wrist-roller",
+  "sha256": "4b4de0fa4279bcd356b6a3a9bd570df0cfd1be7a33441a6ca946c324773b6f2e",
+  "source": "https://www.strengthlog.com/wrist-roller/"
+ },
+ "s489": {
+  "angle": "elbow",
+  "recipe": "mk-z-press",
+  "sha256": "febe0a86b2eb009c1eb00cd6de94ed4406cebf1ea7d20605c4296a75a646dacf",
+  "source": "https://www.strengthlog.com/z-press/"
+ },
+ "s49": {
+  "angle": "knee",
+  "recipe": "mk-belt-squat",
+  "sha256": "60aa88f6b0badb63ea97d933683161762ac43a65eeacee7012664167435bcdba",
+  "source": "https://www.strengthlog.com/belt-squats/"
+ },
+ "s490": {
+  "angle": "knee",
+  "recipe": "mk-zercher-squat",
+  "sha256": "6d4630316ad742b1588a80bd0c13806dd46e6ca094da76b62e9ded2dc4dac0a2",
+  "source": "https://www.strengthlog.com/zercher-squat/"
+ },
+ "s492": {
+  "angle": "elbow",
+  "recipe": "mk-zottman-curl",
+  "sha256": "e147607b82c7d57c15c93617b6d05c730cbb0e242964c9253ede0849fd59033b",
+  "source": "https://www.strengthlog.com/zottman-curl/"
+ },
+ "s50": {
+  "angle": "elbow",
+  "recipe": "mk-bench-dips",
+  "sha256": "d0460f6cf0f2898275db7dd3777b47789ad33c1587d75d4e9539172d3d0b7de8",
+  "source": "https://www.strengthlog.com/bench-dip/"
+ },
+ "s59": {
+  "angle": "hip",
+  "recipe": "mk-bicycle-crunches",
+  "sha256": "dd6f46843f3dcc9f13f6353ccdcb8fae7b196f219294a8bc2ec041924a4ee9c0",
+  "source": "https://www.strengthlog.com/bicycle-crunch/"
+ },
+ "s68": {
+  "angle": "knee",
+  "recipe": "mk-box-jump",
+  "sha256": "21f245c8ed6eed22868a6ad1e33ed9ebe9f2c1e669cdc39be2f9f06c2fb012d5",
+  "source": "https://www.strengthlog.com/box-jump/"
+ },
+ "s69": {
+  "angle": "knee",
+  "recipe": "mk-barbell-box-squats",
+  "sha256": "8023345e48b54f3ef795ce9cc48edceefe869cb36ef32332cb14ae8e26420f3a",
+  "source": "https://www.strengthlog.com/box-squat/"
+ },
+ "s71": {
+  "angle": "knee",
+  "recipe": "bulgarian-split-squat",
+  "sha256": "358233cb215037597beda21e70e47c70d95fcd2f77eab2ea904f06991dbae1cf",
+  "source": "https://www.strengthlog.com/bulgarian-split-squat/",
+  "variant": true
+ },
+ "s72": {
+  "angle": "elbow",
+  "recipe": "mk-cable-chest-press",
+  "sha256": "f914548cc76e4affef8c47da566bb8b946fe24f79d7190415448207f99d34a57",
+  "source": "https://www.strengthlog.com/cable-chest-press/"
+ },
+ "s75": {
+  "angle": "hip",
+  "recipe": "cable-crunch",
+  "sha256": "36f499d539164e125d21bcdab762d68867cf49907dd7ab193bc13604f0eddda1",
+  "source": "https://www.strengthlog.com/cable-crunch/"
+ },
+ "s77": {
+  "angle": "elbow",
+  "recipe": "mk-cable-rope-hammer-curl",
+  "sha256": "0051c751e1b2ba06087228123076acc17887f8b84dd73ca3a95748ccaaa30d5d",
+  "source": "https://www.strengthlog.com/cable-curl-with-rope/"
+ },
+ "s78": {
+  "angle": null,
+  "recipe": "mk-cable-external-rotation",
+  "sha256": "b8c9e98209952785cccf398346e9ab59d2883790594afa9d1cca9d45e4688a57",
+  "source": "https://www.strengthlog.com/cable-external-shoulder-rotation/"
+ },
+ "s80": {
+  "angle": "hip",
+  "recipe": "mk-cable-kickback",
+  "sha256": "42600ad6c4069ccc46e464a921871fc7b184d375cf258691ea0c7cfbd751071b",
+  "source": "https://www.strengthlog.com/cable-glute-kickback/"
+ },
+ "s81": {
+  "angle": "arm",
+  "recipe": "cable-lateral-raise",
+  "sha256": "86744921f36ef9b09a7757bea43898241ba3c48681ddeb9619332eb6a86e7786",
+  "source": "https://www.strengthlog.com/cable-lateral-raise/"
+ },
+ "s82": {
+  "angle": "spread",
+  "recipe": "mk-cable-hip-abduction",
+  "sha256": "052329ad4d63d658ece72676b26557bdf0d93d9075a8b26ec070a2611d093987",
+  "source": "https://www.strengthlog.com/cable-machine-hip-abduction/"
+ },
+ "s84": {
+  "angle": null,
+  "recipe": "mk-cable-wood-chopper",
+  "sha256": "fad1a55ebacb00681acd711b1a91fdda2b24b7d329f41916fa40466e2b717612",
+  "source": "https://www.strengthlog.com/cable-machine-wood-chop-high-to-low/"
+ },
+ "s85": {
+  "angle": null,
+  "recipe": "mk-cable-standing-low-to-high-wood-chopper",
+  "sha256": "2d6d8c9dba2a5a1db5ad973693f9655c7e6a6563055fcf9b2b74f4f42065bd4b",
+  "source": "https://www.strengthlog.com/cable-machine-wood-chop-low-to-high/"
+ },
+ "s86": {
+  "angle": "hip",
+  "recipe": "cable-pull-through",
+  "sha256": "acbfac42e00e68d97f8e4d14b4b1cff8a96df193b96e4067e412a3f42252c732",
+  "source": "https://www.strengthlog.com/cable-pull-through/"
+ },
+ "s88": {
+  "angle": "elbow",
+  "recipe": "mk-wide-grip-seated-cable-row",
+  "sha256": "42e609f06ac62464ab0bab8e14b805b9bd17d4f3fe398a26f1da4ad662643452",
+  "source": "https://www.strengthlog.com/cable-wide-grip-seated-row/"
+ },
+ "s92": {
+  "angle": "hip",
+  "recipe": "mk-captains-chair-knee-raise",
+  "sha256": "ed2326d5edfc8b9f0c6eebf734a93f251f5e5fdf57c77ad9e11ab7b302f8eddc",
+  "source": "https://www.strengthlog.com/captains-chair-knee-raise/"
+ },
+ "s97": {
+  "angle": "elbow",
+  "recipe": "chest-supported-dumbbell-row",
+  "sha256": "62843ef3c004c91753ece1d206a35c7d86707de6389c3cc69b46a200477c1612",
+  "source": "https://www.strengthlog.com/chest-supported-dumbbell-row/"
+ },
+ "s99": {
+  "angle": "elbow",
+  "recipe": "chin-up",
+  "sha256": "34d885bf17ae137691488f0325113da93b1d44866e6568d7e1c3335221beb128",
+  "source": "https://www.strengthlog.com/chin-up/"
+ }
+}
