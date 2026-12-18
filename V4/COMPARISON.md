@@ -2,7 +2,26 @@
 
 The comparison uses the EML and Simple Trainer IDs in the table. MoveKit supplies independent watermarked animation previews for development review. Real-person measurements come from Simple Trainer's archived Apple Vision observations of [MM-Fit RGB](https://doi.org/10.5281/zenodo.7672767). No movie or performer imagery goes into the player.
 
-## Timing and motion
+## Whole-body motion revision
+
+The comparison starts from the simulated V4 build (model `5dbae60`, EML `6c3c6a0`). The revised player uses the same geometry, 16 Hz for ordinary web clips and 30 Hz for 34 contact schedules. The earlier build used 16 Hz throughout.
+
+Run `python3 V4/compare_motion.py PREVIOUS_STAGE REVISED_STAGE` on the two static builds. For each movement, the script finds the greatest rotation away from the starting pose across the spine, chest, both clavicles, neck and head, measured locally at each joint. Of 696 moving catalog exercises, 363 previously stayed below half a degree on all six joints. Now 19 do. This identifies motionless joints for review. A low excursion can be intentional, particularly for wrist and ankle exercises. The count excludes 20 holds and the squat-and-curl example.
+
+The detailed mesh check found the lowest point of either sole between 0.66 and 4.87 mm above its support surface across 1,228 planted samples in the stride and jump set. This measures clearance at sampled poses. It does not measure contact pressure or rule out sliding between poses.
+
+Using the same 100 development validation reps as the earlier comparison, the mean of the six normalized trajectory errors fell from 7.27% to 5.67%. Most of the difference comes from the jumping jack, which has just two reps from one person. These data have been examined during development. They measure one axis of a wrist or hip trajectory and cannot establish whole-body realism or breathing accuracy.
+
+| Movement | Simulated V4 | Revised V4 |
+| --- | ---: | ---: |
+| Seated dumbbell shoulder press | 5.85% | 5.82% |
+| Bodyweight squat | 5.97% | 5.97% |
+| Seated lateral raise | 8.25% | 7.50% |
+| Bilateral dumbbell row | 4.91% | 4.80% |
+| Seated overhead triceps extension | 5.25% | 5.08% |
+| Jumping jack | 13.40% | 4.82% |
+
+## Earlier V4 timing and motion
 
 Times are seconds per repetition. The MM-Fit time is the median of accepted validation reps. The last two columns measure trajectory error as a percentage of each movement's range. They exclude tempo differences, which are visible in the first three numeric columns.
 

@@ -3,6 +3,7 @@ import json
 import math
 
 from eml import Program
+from eml.ground import preview_fps
 from eml.data import Error, _unique
 
 FPS = 12
@@ -23,11 +24,12 @@ def compile_bytes(source, strict=False):
     program = Program(recipe)
     repeated_travel = any(program.repeat.get("travel", []))
     cycles = program.repeat["count"] if repeated_travel else 1
-    samples = math.ceil(program.duration * FPS) + len(program.doc["phases"]) + 1
+    rate = preview_fps(program, FPS)
+    samples = math.ceil(program.duration * rate) + len(program.doc["phases"]) + 1
     if samples * cycles > MAX_SAMPLES:
         raise Error("preview-budget", "/repeat", "Shorten the preview to 3,600 sampled poses")
     # Raw previews retain diagnostics for inspection. Authored saves and exports must conform.
-    clip = program.demonstration(FPS, strict=strict)
+    clip = program.demonstration(rate, strict=strict)
     if cycles > 1:
-        clip["travelCycles"] = [list(program.frames(FPS, cycle)) for cycle in range(1, cycles)]
+        clip["travelCycles"] = [list(program.frames(rate, cycle)) for cycle in range(1, cycles)]
     return json.dumps(clip, allow_nan=False, separators=(",", ":")).encode("utf-8")

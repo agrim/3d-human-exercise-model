@@ -26,6 +26,12 @@ The authoring pass relaxes displacements over adjacent surface vertices and coup
 
 ## Motion and breathing
 
+The sibling EML checkout supplies the coordination and contact solvers. They run when a clip is compiled. The Metal and WebGL players interpolate the solved poses. The motion pass uses the existing bind pivots, so it also works with compact geometry.
+
+The spine, clavicles and neck respond to limb motion in the torso's own coordinate frame. Timing offsets let free arms and hands follow through. An overhead press can change the plane of the elbow bend while the hands follow the bar. Supported poses keep smaller movements. If pose or speed diagnostics appear, the solver reduces secondary movement for the whole repetition.
+
+For 27 matching stride and jump recipes the solver places the heels and balls of the feet, bends the toes on push-off and solves the knee positions. Seven cycling recipes use a continuous pedal path with stationary palm targets. These 34 recipes use a minimum 30 Hz preview grid. Editing the resolved recipe disables its specialized path. General coordination and authored contacts remain available to chained EML recipes.
+
 A reduced-order simulation estimates shifts in foot pressure from a lumped center of mass and horizontal acceleration during supported standing movements. The pose solver then restores foot contacts and grip targets. Seated, prone and travelling exercises retain their support rules.
 
 A respiratory oscillator follows changes in gravitational potential during a rep. The abdomen responds ahead of the ribs and adapts to hip flexion. Damped springs allow the surface to lag joint movement. Estimated hand loads and lever arms modulate the shoulder and elbow shapes. These are animation controls. The model has no internal diaphragm geometry, individualized mass measurements or measured muscle forces.
@@ -55,6 +61,6 @@ cp V4/Resources/ATTRIBUTION.md "$WORK/Resources/"
 
 ## Verification and format
 
-With NumPy and SciPy installed, run `python3 V4/check_surface.py` to verify shape channels, material seams, winding and the fixed feet. Add `--stage /path/to/built/studio` to test the deformed surface against floor and equipment geometry at every compiled frame in 15 exercises. Run `swift test --package-path Revision` on macOS to compare both bodies using the same five offscreen Metal scenes.
+With NumPy and SciPy installed, run `python3 V4/check_surface.py` to verify shape channels, material seams, winding and the fixed feet. Add `--stage /path/to/built/studio` to test the deformed surface against floor and equipment geometry in 15 exercises and check the soles and toes through the stride and jump sequences. Run `swift test --package-path Revision` on macOS to compare both bodies using the same five offscreen Metal scenes.
 
 The manifest declares `correctiveFormat: 1`. The first 40 bytes per vertex retain the original layout, followed after the entire bind array by 48 bytes per vertex. Each of four slots contains a little-endian signed 16-bit XYZ displacement in micrometres, a signed 16-bit channel index, three signed bytes for normal changes in increments of 0.008, and one padding byte. A zero channel ends the list. The channel order is defined in [correctives.py](../V3/Authoring/correctives.py). Store the mesh, manifest, indices and [credits](Resources/ATTRIBUTION.md) together.

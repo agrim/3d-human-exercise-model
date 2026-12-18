@@ -105,7 +105,9 @@ def skin(frame, duration, select):
 
 
 def check_tracks(stage):
-    sizes, breaths = [], []
+    sizes, breaths, plants = [], [], []
+    feet = np.isin(VERTICES["ids"][:, 0], [NAMES.index(side+joint)
+                   for side in ("left", "right") for joint in ("Foot", "Toe")])
     for entry in json.loads((stage/"catalog.json").read_text()):
         name = entry["id"]
         clip = json.loads((stage/"clips"/(name+".json")).read_text())
@@ -114,8 +116,26 @@ def check_tracks(stage):
         assert np.all((0 <= track) & (track <= 1)), name
         if clip["repeat"]["mode"] != "once":
             assert np.array_equal(track[0], track[-1]), name
+        # The toe tips extend past the EML ball landmark. Check the actual
+        # deformed mesh throughout the gait, including heel rise and toe-off.
+        phases = {frame["phase"] for frame in clip["frames"]}
+        if "stride-1" in phases or {"load", "take-off", "stand"} <= phases:
+            grounded = []
+            for frame in clip["frames"]:
+                level = .22 if name == "mk-box-jump" and frame["time"] > .61*clip["duration"] else 0.
+                low = skin(frame, clip["duration"], feet)[:, 1].min() - level
+                assert low > -.004, (name, frame["time"], low)
+                sole = min(point[1] for key, point in frame["landmarks"].items()
+                           if key.endswith(("Heel", "Ball")))
+                if sole - level < .004:
+                    assert abs(low) < .005, (name, frame["time"], low)
+                    grounded.append(low)
+            assert grounded, name
+            plants.extend(grounded)
         breaths.append((float(np.ptp(track[:, 0])), name))
         sizes.append(len(json.dumps(clip["dynamics"], separators=(",", ":"))))
+    if plants:
+        print(len(plants), "planted samples, sole range in mm", np.round([min(plants)*1000, max(plants)*1000], 2))
     assert min(breaths)[0] > 0, min(breaths)
     print(len(sizes), "tracks, median bytes", np.median(sizes), "smallest rib excursion", min(breaths))
 
