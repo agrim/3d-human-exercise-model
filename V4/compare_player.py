@@ -7,7 +7,13 @@ import html
 import json
 from pathlib import Path
 
-from reference_data import loop_data, review_data, watch_data
+from reference_data import (
+    capture_data,
+    loop_data,
+    review_data,
+    tracked_videos,
+    watch_data,
+)
 
 HERE = Path(__file__).parent
 EXAMPLES = [
@@ -48,11 +54,13 @@ def reduced(path):
     return clip
 
 
-def build(old, new, out, include_all):
+def build(old, new, out, include_all, *, tracked_only=False):
     score = json.loads((HERE / "simulation.json").read_text())
     videos, fits = review_data()
     ranges = json.loads((HERE / "ranges.json").read_text())
     watched = watch_data()
+    measured = tracked_videos()
+    captures = capture_data()
     loops = {r["recipe"]: r for r in loop_data().values()}
     by_key = {}
     for v in videos.values():
@@ -79,7 +87,9 @@ def build(old, new, out, include_all):
         ),
     )
     cases = list(EXAMPLES)
-    if include_all:
+    if tracked_only:
+        cases = sorted(k for k, row in captures.items() if "after" in row)
+    elif include_all:
         cases.extend(sorted(set(score["exercises"]) - set(cases)))
     rows = []
     for key in cases:
@@ -103,6 +113,10 @@ def build(old, new, out, include_all):
         loop = loops.get(key, {})
         if "after" in loop:
             text = "Filmed timing"
+        if "after" in captures.get(key, {}):
+            text = "Measured timing"
+        if key in measured:
+            watched[key] = measured[key][0]
         if not reference:
             reference = next((r for r in videos.values() if r["recipe"] == key), None)
         state = "V4 fallback" if metrics["excluded"] else "Muscle simulation"
@@ -135,6 +149,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("old", "new", "out"):
         parser.add_argument(name, type=Path)
-    parser.add_argument("--all", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--all", action="store_true")
+    mode.add_argument(
+        "--tracked-only",
+        action="store_true",
+        help="Only the latest measured timing changes",
+    )
     args = parser.parse_args()
-    build(args.old, args.new, args.out, args.all)
+    build(args.old, args.new, args.out, args.all, tracked_only=args.tracked_only)

@@ -1,6 +1,6 @@
 # V4 exercise human for Simple Trainer
 
-Use the `v4` branches of this repository and EML together. The tested EML revision is `f465998ab59c3f8567df0d45322241afef9a29e5`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
+Use the `v4` branches of this repository and EML together. The tested EML revision is `58fea8e9270e06ee01591e55fa0509e934d1c779`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
 
 [Open the detailed Blender master](V4/ExerciseHuman.blend) · [Geometry profiles and shape editing](V4/README.md)
 
@@ -8,7 +8,7 @@ The detailed body is the default in the local preview and iOS Exercise Studio. U
 
 ## V4 motion
 
-[Muscle simulation and real-person comparisons](V4/SIMULATION.md) cover the offline calculation for all 716 exercises, with 716 accepted muscle profiles and 150 distinct exercises with measured timing, range or optical corrections. See the [per-exercise simulations](V4/simulation.json) and [filmed timing results](V4/loop_scores.json). The [review index](V4/watch.json) contains 626 additional YouTube links. These are candidates for comparison, including 100 related variations.
+[Muscle simulation and real-person comparisons](V4/SIMULATION.md) cover the offline calculation for all 716 exercises, with 716 accepted muscle profiles and 194 distinct exercises with measured timing, range or optical corrections. See the [per-exercise simulations](V4/simulation.json) and [filmed timing results](V4/loop_scores.json). The [review index](V4/watch.json) contains 626 YouTube links. [Motion tracking](V4/captures.json) sampled 325 YouTube demonstrations across 271 exercises. [Playback checks](V4/capture_scores.json) accepted 44 additional timing profiles across all sources. The other 522 catalog entries still lack individual corrections.
 
 - The spine turns with a reach, the clavicles share the lift with the upper arms and the neck helps steady the head. For a closer look, watch **Overhead Press** from the front, **Running Intervals** from the side and **Skater Bound** from behind. **Cycling Sprint** shows a continuous crank turn with both hands held on the bars.
 - EML’s `Program.demonstration` estimates weight transfer using the combined center of mass, its acceleration, and planted foot contacts. It also adjusts motion within the authored phases of 144 exercises using video-derived trajectories. It solves the contacts again so standing lifters can move through the ankles, knees and hips while maintaining their stance. Seated movements respect the pads. The model keeps the authored joint tracks for holds and travelling repetitions.

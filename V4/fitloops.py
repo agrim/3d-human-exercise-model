@@ -9,6 +9,7 @@ from unittest.mock import patch
 import numpy as np
 from calibrate import measure as camera
 from eml import Program, load
+from eml.capture_timing import CAPTURE
 from eml.ground import preview_fps
 from eml.loop_timing import LOOPS
 from eml.retime import clock, fingerprint
@@ -110,6 +111,7 @@ def extract_loops(folder):
         np.savez_compressed(folder / "skeletons" / (i + ".npz"), t=t, p=p)
 
 
+@patch.dict(CAPTURE, {}, clear=True)
 @patch.dict(LOOPS, {}, clear=True)
 def evaluate(stage, folder, output):
     sources = json.loads((HERE / "loops.json").read_text())

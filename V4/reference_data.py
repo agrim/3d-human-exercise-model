@@ -18,7 +18,7 @@ def recordings():
     return records
 
 
-def review_data(*, include_loops=True):
+def review_data(*, include_loops=True, include_capture=True):
     scores = json.loads((HERE / "camera_scores.json").read_text())
     records = recordings()
     fits = {k: v["reference"] for k, v in scores["fits"].items()}
@@ -44,7 +44,17 @@ def review_data(*, include_loops=True):
                 if records[i]["recipe"] != row["recipe"]:
                     raise ValueError(f"Different exercise for {i}")
                 records[i].update(measurement)
+    if include_loops and include_capture:
+        for k, row in capture_data().items():
+            for i, measurement in row.get("otherViews", {}).items():
+                if records[i]["recipe"] != k:
+                    raise ValueError(f"Different exercise for {i}")
+                records[i].update(measurement)
     return records, fits
+
+
+def capture_data():
+    return json.loads((HERE / "capture_scores.json").read_text())
 
 
 def loop_data():
@@ -62,7 +72,7 @@ def loop_data():
 
 
 def watch_data():
-    """Links are for visual review only and never provide playback coefficients."""
+    """Candidate links alone are never evidence of measurement."""
     data = json.loads((HERE / "watch.json").read_text())
     for row in data.values():
         if not re.fullmatch(r"[A-Za-z0-9_-]{11}", row["id"]):
@@ -70,3 +80,31 @@ def watch_data():
         row["source"] = "https://www.youtube.com/watch?v=" + row["id"]
         row["provider"] = "YouTube"
     return data
+
+
+def tracked_videos():
+    """Show measured videos first and retain rejected alternatives with a reason."""
+    by_key = {}
+    for i, r in json.loads((HERE / "captures.json").read_text()).items():
+        if r["provider"] != "YouTube":
+            continue
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", i):
+            raise ValueError(i)
+        reps = r.get("reps", [])
+        second = int(r.get("playerStart", 0) + (reps[0]["start"] if reps else 0))
+        by_key.setdefault(r["recipe"], []).append(
+            {
+                "source": f"https://www.youtube.com/watch?v={i}&t={second}s",
+                "title": r["title"],
+                "author": r["author"],
+                "videoId": i,
+                "cycles": len(reps),
+                "variant": bool(r.get("exclude")),
+                "note": r.get("exclude")
+                or r.get("reason")
+                or f"{r['angle']} · {len(reps)} measured",
+            }
+        )
+    for rows in by_key.values():
+        rows.sort(key=lambda row: (row["variant"], -row["cycles"]))
+    return by_key

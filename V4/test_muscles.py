@@ -189,3 +189,64 @@ class AuthoringTests(TestCase):
         self.assertEqual(result["side"], "left")
         self.assertLess(result["normalizedError"], 1 / len(GRID))
         self.assertEqual(result["videoSeconds"], 2)
+
+    def test_endpoint_reps_require_continuous_tracking(self):
+        from fit_capture import cycles
+
+        t = np.arange(41) / 12
+        v = 115 + 40 * np.cos(2 * np.pi * t / t[-1])
+        visible = np.ones(len(t))
+        reps = list(cycles(t, v, visible, 80))
+        self.assertEqual(len(reps), 1)
+        self.assertEqual(np.shape(reps[0][-1]), (3, 64))
+        self.assertFalse(list(cycles(t, v, visible, 24)))
+        visible[17:22] = 0
+        self.assertFalse(list(cycles(t, v, visible, 80)))
+        self.assertFalse(
+            list(cycles(t, np.linspace(75, 155, len(t)), np.ones(len(t)), 80))
+        )
+
+    def test_capture_corrections_improve_playback_without_spikes(self):
+        from eml.capture_timing import CAPTURE
+        from reference_data import capture_data, tracked_videos
+
+        sources = json.loads((HERE / "captures.json").read_text())
+        catalog = json.loads((HERE / "simulation.json").read_text())["exercises"]
+        fitted = set()
+        multi = set()
+        for k, row in capture_data().items():
+            tag = catalog[k]["fingerprint"]
+            self.assertEqual(tag, row["fingerprint"])
+            if "after" not in row:
+                self.assertNotIn(tag, CAPTURE)
+                continue
+            self.assertEqual(CAPTURE[tag], (k, row["coeff"]))
+            self.assertEqual(row["before"].keys(), row["after"].keys())
+            for i in row["before"]:
+                ref = sources[i]
+                self.assertEqual(ref["recipe"], k)
+                self.assertFalse(ref.get("exclude"))
+                for rep in ref["reps"]:
+                    curves = np.asarray(rep["curves"])
+                    self.assertEqual(curves.shape, (3, 64))
+                    self.assertTrue(np.all((curves >= 0) & (curves <= 1)))
+                for metric in ("mean", "check"):
+                    self.assertLessEqual(
+                        row["after"][i][metric], row["before"][i][metric]
+                    )
+            for metric in ("mean", "check"):
+                gain = np.mean(
+                    [
+                        row["before"][i][metric] - row["after"][i][metric]
+                        for i in row["before"]
+                    ]
+                )
+                self.assertGreaterEqual(gain, 0.002499)
+            self.assertTrue(np.all(np.array(row["motionRatio"]) <= [1.15, 1.09, 1.12]))
+            fitted.add(tag)
+            if len(row["after"]) > 1:
+                multi.add(k)
+        self.assertEqual(fitted, CAPTURE.keys())
+        self.assertIn("band-row", multi)
+        self.assertGreater(len(multi), 1)
+        self.assertEqual(len(tracked_videos()["band-row"]), 2)

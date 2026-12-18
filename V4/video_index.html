@@ -26,9 +26,9 @@ span{font-size:14px;color:#52665f}
 <main>
 <strong>Simple Trainer · V4</strong>
 <h1>Exercise video index</h1>
-<p>Each of these 626 exercises has a YouTube reference selected from its title and channel. Check the variation and equipment before comparing form. The 60 timing changes come from separate filmed loops on StrengthLog.</p>
+<p>Review the 716 exercises by name, MoveKit ID or channel. Measured video links open near the first usable repetition. Timing error shows how closely a joint followed the filmed repetition, scaled to its range. Lower is closer.</p>
 <nav><input type="search" aria-label="Search exercises and channels" placeholder="Search exercises, IDs or channels">
-<select aria-label="Filter references"><option value="all">All exercises</option><option value="fitted">New timing</option><option value="review">Awaiting calibration</option><option value="variant">Related variations</option><option value="loops">With filmed loop</option></select>
+<select aria-label="Filter references"><option value="all">All exercises</option><option value="new">New timing</option><option value="tracked">Tracked YouTube</option><option value="multi">Multiple measurements</option><option value="fitted">All calibrated</option><option value="review">Awaiting calibration</option><option value="variant">Related variations</option><option value="loops">With filmed loop</option></select>
 <output aria-live="polite"></output></nav>
 <section></section>
 </main>
@@ -44,18 +44,23 @@ function draw(){
  const words=query.value.toLowerCase().split(/[\s-]+/);
  let count=0;
  for(const r of data){
-   if(!words.every(word=>[r.name,r.id,r.code,r.title,r.author].join(' ').toLowerCase().includes(word)))continue;
-   if(!({all:true,review:!r.fitted,fitted:r.fitted,variant:r.variant,loops:r.loop})[filter.value])continue;
+   if(!words.every(word=>[r.name,r.id,r.code,...r.links.flatMap(l=>[l.title,l.author])].join(' ').toLowerCase().includes(word)))continue;
+   if(!({all:true,new:r.after!==null,tracked:r.tracked,multi:r.count>1,review:!r.fitted,fitted:r.fitted,variant:r.variant,loops:r.loop})[filter.value])continue;
    count++;
    const tr=element(list,'article',''), who=element(tr,'div','');
    element(who,'b',r.name);
-   const state=element(who,'small',(r.code?'#'+r.code+' · ':'')+(r.fitted?'New timing':'Awaiting calibration'));
+   const state=element(who,'small',(r.code?'#'+r.code+' · ':'')+(r.fitted?r.sources.join(' + '):'Awaiting calibration'));
    if(r.fitted)state.className='cal';
+   if(r.after!==null)element(who,'small','Timing error '+(100*r.before).toFixed(1)+'% → '+(100*r.after).toFixed(1)+'%');
    const src=element(tr,'div','');
-   element(src,'a',r.title,r.source);
-   element(src,'small',r.author+(r.variant?' · Related variation':' · Video candidate'));
+   for(const v of r.links){
+     element(src,'a',v.title,v.source);
+     element(src,'small',v.author+' · '+(v.note||(v.variant?'Related variation':'Video candidate')));
+   }
+   r.camera.forEach((link,i)=>element(src,'a','Camera '+(i+1)+' ',link));
+   if(!r.links.length && !r.camera.length)element(src,'small',r.sources.join(' + '));
    const refs=element(tr,'div','');
-   element(refs,'a','Compare in 3D','V4-Filmed-Catalog.html#'+r.id);
+   element(refs,'a','Compare in 3D','V4-Tracked-Catalog.html#'+r.id);
    if(r.loop)element(refs,'a','StrengthLog loop',r.loop);
  }
  document.querySelector('output').textContent=count+' of '+data.length;

@@ -41,7 +41,7 @@ canvas{height:43vh}b{font-size:11px;left:5px;top:5px}footer{gap:6px}footer label
 <p>Drag to rotate both views. Choose Revised for a larger model. Red marks primary muscles and amber marks secondary muscles.</p>
 <details><summary>Methods, sources and model credits</summary>
 <p>Motion is prescribed by EML. The offline MyoSim calculation estimates activation under assumed loads. All 716 clips passed the simulation limits. Selected exercises have additional video or optical corrections. Reference tempo changes playback speed only. Variants and ranges of motion can differ.</p>
-<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Public-domain recordings via DVIDS. Use of DoD imagery does not imply endorsement. Some phase timings are fitted to filmed loops from StrengthLog. YouTube links are review candidates only. Verify the equipment and movement before using them.</p>
+<p>Optical corrections and median periods derived from <a href="https://doi.org/10.5281/zenodo.18399031">Capital University of Physical Education and Sports</a> and earlier timing corrections from <a href="https://doi.org/10.5281/zenodo.7672767">MM-Fit</a> by Strömbäck, Huang and Radu, both CC BY 4.0. <a href="https://github.com/MyoHub/myo_sim">MyoSim</a> uses Apache 2.0. Video timing measurements from <a href="https://wger.de">wger</a> are shared under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Public-domain recordings via DVIDS. Use of DoD imagery does not imply endorsement. Some phase timings are fitted to filmed loops from StrengthLog. Measured videos open near the first tracked repetition. Other links are candidates or related variations.</p>
 <pre>@@credits@@</pre></details>
 <script type="module">
 @@renderer@@
@@ -92,7 +92,7 @@ async function main(){
    if(item.watch){
      watch.href=item.watch.source;
      watch.title=item.watch.title+' · '+item.watch.author;
-     watch.textContent=item.watch.variant?'Related video ↗':'Video candidate ↗';
+     watch.textContent=item.watch.cycles?'Measured video ↗':item.watch.variant?'Related video ↗':'Video candidate ↗';
    }
    view(['mk-treadmill-run','mk-cycling-sprint','push-up','mk-high-knees-running'].includes(item.id)?75:32);
    move.disabled=play.disabled=false;
