@@ -154,6 +154,22 @@ final class StudioIntegrationTests: XCTestCase {
     return try JSONDecoder().decode([Reference].self, from: Data(contentsOf: file))
   }
 
+  @MainActor func testMoveKitIDsResolveToBundledExercises() async throws {
+    let storage = URL.temporaryDirectory.appending(path: UUID().uuidString)
+    defer { try? FileManager.default.removeItem(at: storage) }
+    let library = RecipeLibrary(personalDirectory: storage)
+    await library.open()
+    XCTAssertNil(library.problem)
+    let catalog = Set(library.catalog.map { $0.header.id })
+    let ids = Set(library.moveKitIDs.values)
+    XCTAssertTrue(Set((1...708).map(String.init)).isSubset(of: ids))
+    XCTAssertEqual(ids.count, library.moveKitIDs.count)
+    XCTAssertTrue(Set(library.moveKitIDs.keys).isSubset(of: catalog))
+    // These similarly named machines have different grips and points of contact.
+    XCTAssertEqual(library.moveKitIDs["mk-machine-seated-lateral-raise"], "702")
+    XCTAssertEqual(library.moveKitIDs["mk-seated-machine-lateral-raise-elbow-pads"], "704")
+  }
+
   @MainActor func testEveryCatalogExerciseCompilesAndRendersOnIOS() async throws {
     let files = try FileManager.default.contentsOfDirectory(
       at: emlRoot.appendingPathComponent("exercises"), includingPropertiesForKeys: nil

@@ -22,6 +22,17 @@ for (const engine of [chromium, webkit]) {
       assert(await page.isHidden('#player'));
     }
     assert(!paths.some(path => path.endsWith('.bin') || path.includes('/clips/')));
+    await page.goto(base.href + '?movekit=703&slug=medicine-ball-slam');
+    await page.locator('#play').waitFor();
+    assert.match(await page.title(), /Medicine Ball Slam/i);
+    let previous = 0;
+    for (const phase of ['release', 'flight', 'gather']) {
+      await page.locator('#phase').selectOption(phase);
+      const seconds = Number(await page.inputValue('#time'));
+      assert(seconds > previous, phase);
+      previous = seconds;
+    }
+    assert.equal(await page.locator('#play').textContent(), 'Play');
     await page.goto(example);
     await page.locator('#play').waitFor();
     assert.match(await page.title(), /Dumbbell Goblet Squat/i);
