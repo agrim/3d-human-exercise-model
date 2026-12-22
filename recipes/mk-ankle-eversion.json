@@ -1,0 +1,116 @@
+{
+  "eml": "1.1",
+  "id": "mk-ankle-eversion",
+  "title": "Ankle Eversion",
+  "instructions": "Sit tall with both heels resting on the floor and a loop around the forefeet. Turn the soles outward against the band, pause, then return without spreading the knees.",
+  "start": {
+    "pose": "standing",
+    "root": [0, -0.807, 0],
+    "joints": {
+      "pelvis": [-10, 0, 0],
+      "neck": [9, 0, 0],
+      "bothThigh": [-83.4, 0, 5],
+      "bothShin": [11, 0, 0],
+      "bothFoot": [-4, 0, 0],
+      "bothUpperArm": [20, 0, -4],
+      "bothForearm": [-3, 0, 0],
+      "bothHand": [89, 0, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "left-wrap",
+      "kind": "strap-cuff",
+      "rotation": [90, 0, 0],
+      "sockets": {
+        "center": [-0.045, 0.006, 0.037],
+        "anchor": [-0.045, 0.006, -0.037]
+      },
+      "follow": {
+        "joint": "leftFoot",
+        "offset": [0.034, -0.038, 0.093]
+      }
+    },
+    {
+      "id": "right-wrap",
+      "kind": "strap-cuff",
+      "rotation": [90, 0, 0],
+      "sockets": {
+        "center": [0.045, 0.006, 0.037],
+        "anchor": [0.045, 0.006, -0.037]
+      },
+      "follow": {
+        "joint": "rightFoot",
+        "offset": [-0.034, -0.038, 0.093]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "left-wrap",
+        "socket": "center"
+      },
+      "to": {
+        "item": "right-wrap",
+        "socket": "center"
+      },
+      "kind": "band"
+    },
+    {
+      "from": {
+        "item": "left-wrap",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "right-wrap",
+        "socket": "anchor"
+      },
+      "kind": "band"
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "evert",
+      "seconds": 1.1,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [-5, 22, 11]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [-5, 22, 11]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.4,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "footStabilizers"
+    ],
+    "secondary": []
+  },
+  "camera": [8, 33]
+}

@@ -1,0 +1,144 @@
+{
+  "eml": "1.1",
+  "id": "mk-band-d2-flexion",
+  "title": "Band D2 Flexion",
+  "instructions": "Stand on the band with the right foot. From the right hip, draw the left hand across the body and up to a high diagonal. Turn the palm forward, then retrace the path.",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "leftUpperArm": [-18, 0, -45],
+      "leftForearm": [-19.4006, -51.9676, 28.5767],
+      "leftHand": [0, -51, 0],
+      "rightUpperArm": [-3, 0, -3],
+      "rightForearm": [-22.6239, 63.7168, -36.1403]
+    }
+  },
+  "equipment": [
+    {
+      "id": "loop",
+      "kind": "strap-cuff",
+      "position": [-0.118, 0.031, 0.105],
+      "rotation": [0, -14, 0],
+      "sockets": {
+        "anchor": [0, 0.025, 0.036]
+      }
+    },
+    {
+      "id": "grip",
+      "kind": "short-grip",
+      "follow": {
+        "joint": "leftHand",
+        "offset": [0.01, -0.072, 0.05],
+        "grip": true
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "loop",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "grip",
+        "socket": "center"
+      },
+      "kind": "band"
+    }
+  ],
+  "sideFocus": {
+    "groups": [
+      "anteriorDeltoids",
+      "lateralDeltoids",
+      "rotatorCuff",
+      "upperTrapezius",
+      "serratusAnterior"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "id": "sweep",
+      "seconds": 0.78,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [-39, -3, 31],
+          "leftForearm": [-9.4645, -37.1829, 14.4277],
+          "leftHand": [0, -23, 0],
+          "leftClavicle": [0, 0, 3]
+        }
+      },
+      "ease": "ease-in"
+    },
+    {
+      "id": "open",
+      "seconds": 0.92,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [-10, 0, 123],
+          "leftForearm": [-8.562, -2.8, 0.9736],
+          "leftHand": [0, 0, 0],
+          "leftClavicle": [0, 0, 11]
+        }
+      },
+      "ease": "ease-out"
+    },
+    {
+      "id": "hold",
+      "seconds": 0.26,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [-10, 0, 123],
+          "leftForearm": [-8.562, -2.8, 0.9736],
+          "leftHand": [0, 0, 0],
+          "leftClavicle": [0, 0, 11]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.05,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [-39, -3, 31],
+          "leftForearm": [-9.4645, -37.1829, 14.4277],
+          "leftHand": [0, -23, 0],
+          "leftClavicle": [0, 0, 3]
+        }
+      },
+      "ease": "ease-in"
+    },
+    {
+      "id": "return",
+      "seconds": 0.9,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "anteriorDeltoids",
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "rotatorCuff",
+      "upperTrapezius",
+      "serratusAnterior"
+    ]
+  },
+  "camera": [12, 7]
+}

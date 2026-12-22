@@ -13397,5 +13397,2102 @@
     "material": "pad"
    }
   ]
+ },
+ "shoulder-width-pulldown-bar": {
+  "category": "attachment",
+  "dimensions": [
+   0.411,
+   0.06,
+   0.2
+  ],
+  "shape": "rod",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    0.037,
+    0.082
+   ],
+   "leftGrip": [
+    0.19,
+    0,
+    0
+   ],
+   "rightGrip": [
+    -0.19,
+    0,
+    0
+   ]
+  },
+  "description": "Parallel handles spaced 38 cm apart on a cable crossbar.",
+  "visual": [
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.383,
+     0.03,
+     0.03
+    ],
+    "position": [
+     0,
+     0,
+     0.082
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.17,
+     0.031,
+     0.031
+    ],
+    "position": [
+     0.19,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.17,
+     0.031,
+     0.031
+    ],
+    "position": [
+     -0.19,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.047,
+     0.037,
+     0.037
+    ],
+    "position": [
+     0,
+     0.014,
+     0.082
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "high-pulley-seat": {
+  "category": "station",
+  "dimensions": [
+   0.56,
+   2.04,
+   0.84
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "anchor": [
+    0,
+    1.92,
+    0.225
+   ],
+   "seat": [
+    0,
+    0.458,
+    0.047
+   ],
+   "thighPad": [
+    0,
+    0.611,
+    0.22
+   ]
+  },
+  "description": "High cable station with a padded seat and a thigh restraint.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.38,
+     0.065,
+     0.34
+    ],
+    "position": [
+     0,
+     0.425,
+     0.047
+    ],
+    "rotation": [
+     6,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.066,
+     0.385,
+     0.075
+    ],
+    "position": [
+     0,
+     0.215,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.55,
+     0.04,
+     0.11
+    ],
+    "position": [
+     0,
+     0.02,
+     0.117
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.068,
+     0.042,
+     0.62
+    ],
+    "position": [
+     0,
+     0.021,
+     -0.149
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.56,
+     0.042,
+     0.1
+    ],
+    "position": [
+     0,
+     0.021,
+     -0.428
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.075,
+     1.96,
+     0.078
+    ],
+    "position": [
+     0,
+     1,
+     -0.425
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.078,
+     0.063,
+     0.7
+    ],
+    "position": [
+     0,
+     1.99,
+     -0.111
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.22,
+     0.39,
+     0.115
+    ],
+    "position": [
+     0,
+     0.249,
+     -0.332
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.062,
+     0.09,
+     0.09
+    ],
+    "position": [
+     0,
+     1.956,
+     0.215
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.06,
+     0.57,
+     0.047
+    ],
+    "position": [
+     0,
+     0.361,
+     0.22
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.442,
+     0.098,
+     0.098
+    ],
+    "position": [
+     0,
+     0.66,
+     0.22
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "horizontal-calf-press": {
+  "category": "station",
+  "dimensions": [
+   0.58,
+   1.13,
+   1.52
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "seat": [
+    0,
+    0.497,
+    0.05
+   ],
+   "leftGrip": [
+    0.234,
+    0.506,
+    0.07
+   ],
+   "rightGrip": [
+    -0.234,
+    0.506,
+    0.07
+   ]
+  },
+  "description": "Seated calf press with a reclined back, side grips and straight guide rails.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.413,
+     0.065,
+     0.36
+    ],
+    "position": [
+     0,
+     0.464,
+     0.065
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.346,
+     0.61,
+     0.064
+    ],
+    "position": [
+     0,
+     0.799,
+     -0.127
+    ],
+    "rotation": [
+     -11,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.07,
+     0.441,
+     0.122
+    ],
+    "position": [
+     0,
+     0.24,
+     0.02
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.58,
+     0.05,
+     0.11
+    ],
+    "position": [
+     0,
+     0.025,
+     -0.15
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.084,
+     0.05,
+     1.5
+    ],
+    "position": [
+     0,
+     0.025,
+     0.543
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.58,
+     0.05,
+     0.11
+    ],
+    "position": [
+     0,
+     0.025,
+     1.194
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.49,
+     0.041,
+     0.055
+    ],
+    "position": [
+     0,
+     0.368,
+     0.168
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.464,
+     0.04,
+     0.04
+    ],
+    "position": [
+     0,
+     0.366,
+     0.047
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.034,
+     0.488,
+     0.048
+    ],
+    "position": [
+     -0.225,
+     0.273,
+     1.194
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.034,
+     0.149,
+     0.044
+    ],
+    "position": [
+     -0.225,
+     0.431,
+     0.168
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     1.042,
+     0.033,
+     0.033
+    ],
+    "position": [
+     -0.225,
+     0.496,
+     0.68
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.034,
+     0.14,
+     0.04
+    ],
+    "position": [
+     -0.234,
+     0.434,
+     -0.033
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.074,
+     0.04,
+     0.138
+    ],
+    "position": [
+     -0.217,
+     0.37,
+     0.013
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.03,
+     0.036,
+     0.203
+    ],
+    "position": [
+     -0.234,
+     0.505,
+     0.07
+    ],
+    "rotation": [
+     -15,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.049,
+     0.245,
+     0.245
+    ],
+    "position": [
+     -0.227,
+     0.49,
+     1.159
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.034,
+     0.488,
+     0.048
+    ],
+    "position": [
+     0.225,
+     0.273,
+     1.194
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.034,
+     0.149,
+     0.044
+    ],
+    "position": [
+     0.225,
+     0.431,
+     0.168
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     1.042,
+     0.033,
+     0.033
+    ],
+    "position": [
+     0.225,
+     0.496,
+     0.68
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.034,
+     0.14,
+     0.04
+    ],
+    "position": [
+     0.234,
+     0.434,
+     -0.033
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.074,
+     0.04,
+     0.138
+    ],
+    "position": [
+     0.217,
+     0.37,
+     0.013
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.03,
+     0.036,
+     0.203
+    ],
+    "position": [
+     0.234,
+     0.505,
+     0.07
+    ],
+    "rotation": [
+     -15,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.049,
+     0.245,
+     0.245
+    ],
+    "position": [
+     0.227,
+     0.49,
+     1.159
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "calf-press-sled": {
+  "category": "attachment",
+  "dimensions": [
+   0.518,
+   0.301,
+   0.166
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "leftBall": [
+    0.117,
+    0.04,
+    0
+   ],
+   "rightBall": [
+    -0.117,
+    0.04,
+    0
+   ]
+  },
+  "description": "Sliding forefoot plate with a heel gap and two sleeves on the low rails.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.5,
+     0.117,
+     0.037
+    ],
+    "position": [
+     0,
+     0.0585,
+     0.0185
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.502,
+     0.04,
+     0.044
+    ],
+    "position": [
+     0,
+     0.053,
+     0.057
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.199,
+     0.038
+    ],
+    "position": [
+     -0.225,
+     -0.044,
+     0.058
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.154,
+     0.066,
+     0.066
+    ],
+    "position": [
+     -0.225,
+     -0.139,
+     0.058
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.199,
+     0.038
+    ],
+    "position": [
+     0.225,
+     -0.044,
+     0.058
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.154,
+     0.066,
+     0.066
+    ],
+    "position": [
+     0.225,
+     -0.139,
+     0.058
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "lateral-raise-station": {
+  "category": "station",
+  "dimensions": [
+   0.56,
+   1.106,
+   0.7
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "seat": [
+    0,
+    0.458,
+    0.047
+   ],
+   "leftPivot": [
+    0.16,
+    1.052,
+    -0.211
+   ],
+   "rightPivot": [
+    -0.16,
+    1.052,
+    -0.211
+   ]
+  },
+  "description": "Seated lateral raise station with two independent shoulder pivots.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.38,
+     0.065,
+     0.34
+    ],
+    "position": [
+     0,
+     0.425,
+     0.047
+    ],
+    "rotation": [
+     6,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.066,
+     0.385,
+     0.075
+    ],
+    "position": [
+     0,
+     0.215,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.55,
+     0.04,
+     0.11
+    ],
+    "position": [
+     0,
+     0.02,
+     0.117
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.068,
+     0.042,
+     0.62
+    ],
+    "position": [
+     0,
+     0.021,
+     -0.149
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.56,
+     0.042,
+     0.1
+    ],
+    "position": [
+     0,
+     0.021,
+     -0.428
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.08,
+     1.026,
+     0.074
+    ],
+    "position": [
+     0,
+     0.531,
+     -0.272
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.22,
+     0.467,
+     0.116
+    ],
+    "position": [
+     0,
+     0.265,
+     -0.365
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.37,
+     0.07,
+     0.054
+    ],
+    "position": [
+     0,
+     1.052,
+     -0.271
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.075,
+     0.07,
+     0.158
+    ],
+    "position": [
+     0,
+     0.78,
+     -0.165
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.25,
+     0.423,
+     0.061
+    ],
+    "position": [
+     0,
+     0.714,
+     -0.091
+    ],
+    "rotation": [
+     -4,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.093,
+     0.077,
+     0.077
+    ],
+    "position": [
+     -0.16,
+     1.052,
+     -0.242
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.093,
+     0.077,
+     0.077
+    ],
+    "position": [
+     0.16,
+     1.052,
+     -0.242
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "upper-arm-roller": {
+  "category": "attachment",
+  "dimensions": [
+   0.097,
+   0.244,
+   0.329
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    -0.229
+   ],
+   "roller": [
+    0,
+    -0.197,
+    0
+   ]
+  },
+  "description": "Pivoting outer upper-arm roller for a lateral raise.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.036,
+     0.197,
+     0.037
+    ],
+    "position": [
+     0,
+     -0.0985,
+     -0.227
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.292,
+     0.033,
+     0.033
+    ],
+    "position": [
+     0,
+     -0.197,
+     -0.081
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.173,
+     0.092,
+     0.092
+    ],
+    "position": [
+     0,
+     -0.197,
+     0.009
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.031,
+     0.056,
+     0.056
+    ],
+    "position": [
+     0,
+     -0.197,
+     0.096
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "left-elbow-raise-lever": {
+  "category": "attachment",
+  "dimensions": [
+   0.212,
+   0.394,
+   0.611
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    -0.229
+   ],
+   "pad": [
+    0.101,
+    -0.256,
+    0.018
+   ],
+   "handle": [
+    0.063,
+    -0.26,
+    0.321
+   ]
+  },
+  "description": "Lateral raise lever with a padded left elbow rest and a forward grip.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.291,
+     0.04
+    ],
+    "position": [
+     0.068,
+     -0.129,
+     -0.227
+    ],
+    "rotation": [
+     0,
+     0,
+     27.8
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.326,
+     0.035,
+     0.035
+    ],
+    "position": [
+     0.136,
+     -0.258,
+     -0.072
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.077,
+     0.143,
+     0.179
+    ],
+    "position": [
+     0.14,
+     -0.254,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     4
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.107,
+     0.036
+    ],
+    "position": [
+     0.145,
+     -0.307,
+     0.056
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.035,
+     0.276
+    ],
+    "position": [
+     0.145,
+     -0.359,
+     0.189
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.099,
+     0.035,
+     0.035
+    ],
+    "position": [
+     0.105,
+     -0.359,
+     0.307
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.029,
+     0.036,
+     0.036
+    ],
+    "position": [
+     0.063,
+     -0.347,
+     0.307
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.166,
+     0.031,
+     0.031
+    ],
+    "position": [
+     0.063,
+     -0.26,
+     0.321
+    ],
+    "rotation": [
+     0,
+     -9,
+     88.3
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "right-elbow-raise-lever": {
+  "category": "attachment",
+  "dimensions": [
+   0.212,
+   0.394,
+   0.611
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    -0.229
+   ],
+   "pad": [
+    -0.101,
+    -0.256,
+    0.018
+   ],
+   "handle": [
+    -0.063,
+    -0.26,
+    0.321
+   ]
+  },
+  "description": "Lateral raise lever with a padded right elbow rest and a forward grip.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.291,
+     0.04
+    ],
+    "position": [
+     -0.068,
+     -0.129,
+     -0.227
+    ],
+    "rotation": [
+     0,
+     0,
+     -27.8
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.326,
+     0.035,
+     0.035
+    ],
+    "position": [
+     -0.136,
+     -0.258,
+     -0.072
+    ],
+    "rotation": [
+     0,
+     90,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.077,
+     0.143,
+     0.179
+    ],
+    "position": [
+     -0.14,
+     -0.254,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     -4
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.107,
+     0.036
+    ],
+    "position": [
+     -0.145,
+     -0.307,
+     0.056
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.035,
+     0.035,
+     0.276
+    ],
+    "position": [
+     -0.145,
+     -0.359,
+     0.189
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.099,
+     0.035,
+     0.035
+    ],
+    "position": [
+     -0.105,
+     -0.359,
+     0.307
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.029,
+     0.036,
+     0.036
+    ],
+    "position": [
+     -0.063,
+     -0.347,
+     0.307
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.166,
+     0.031,
+     0.031
+    ],
+    "position": [
+     -0.063,
+     -0.26,
+     0.321
+    ],
+    "rotation": [
+     0,
+     -9,
+     91.7
+    ],
+    "material": "pad"
+   }
+  ]
+ },
+ "reverse-fly-station": {
+  "category": "station",
+  "dimensions": [
+   0.56,
+   1.531,
+   1.031
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "seat": [
+    0,
+    0.458,
+    0.047
+   ],
+   "chestPad": [
+    0,
+    0.896,
+    0.149
+   ],
+   "leftPivot": [
+    0.16,
+    1.432,
+    0.018
+   ],
+   "rightPivot": [
+    -0.16,
+    1.432,
+    0.018
+   ]
+  },
+  "description": "Chest-supported reverse fly station with overhead pivots for independent swing arms.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.38,
+     0.065,
+     0.34
+    ],
+    "position": [
+     0,
+     0.425,
+     0.047
+    ],
+    "rotation": [
+     6,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.066,
+     0.385,
+     0.075
+    ],
+    "position": [
+     0,
+     0.215,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.55,
+     0.04,
+     0.11
+    ],
+    "position": [
+     0,
+     0.02,
+     0.117
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.052,
+     0.044,
+     1.018
+    ],
+    "position": [
+     0,
+     0.022,
+     0.32
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.536,
+     0.044,
+     0.101
+    ],
+    "position": [
+     0,
+     0.022,
+     0.772
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.081,
+     1.466,
+     0.069
+    ],
+    "position": [
+     0,
+     0.766,
+     0.775
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.208,
+     0.511,
+     0.105
+    ],
+    "position": [
+     0,
+     0.319,
+     0.685
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.062,
+     0.89,
+     0.052
+    ],
+    "position": [
+     0,
+     0.48,
+     0.207
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.174,
+     0.285,
+     0.061
+    ],
+    "position": [
+     0,
+     0.896,
+     0.179
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.074,
+     0.056,
+     0.828
+    ],
+    "position": [
+     0,
+     1.49,
+     0.399
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "box",
+    "dimensions": [
+     0.383,
+     0.056,
+     0.067
+    ],
+    "position": [
+     0,
+     1.49,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.068,
+     0.062,
+     0.062
+    ],
+    "position": [
+     -0.16,
+     1.458,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.068,
+     0.062,
+     0.062
+    ],
+    "position": [
+     0.16,
+     1.458,
+     0.018
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   }
+  ]
+ },
+ "reverse-fly-arm": {
+  "category": "attachment",
+  "dimensions": [
+   0.065,
+   0.506,
+   0.645
+  ],
+  "shape": "box",
+  "sockets": {
+   "center": [
+    0,
+    0,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "handle": [
+    0,
+    -0.381,
+    0.582
+   ]
+  },
+  "description": "Overhead swing arm with a vertical grip at shoulder height.",
+  "visual": [
+   {
+    "shape": "box",
+    "dimensions": [
+     0.04,
+     0.04,
+     0.606
+    ],
+    "position": [
+     0,
+     0,
+     0.289
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.34,
+     0.032,
+     0.032
+    ],
+    "position": [
+     0,
+     -0.166,
+     0.582
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.199,
+     0.034,
+     0.034
+    ],
+    "position": [
+     0,
+     -0.381,
+     0.582
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "pad"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.026,
+     0.052,
+     0.052
+    ],
+    "position": [
+     0,
+     -0.476,
+     0.582
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   },
+   {
+    "shape": "rod",
+    "dimensions": [
+     0.031,
+     0.064,
+     0.064
+    ],
+    "position": [
+     0,
+     -0.021,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     90
+    ],
+    "material": "steel"
+   }
+  ]
  }
 }

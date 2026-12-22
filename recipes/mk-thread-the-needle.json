@@ -1,0 +1,240 @@
+{
+  "eml": "1.1",
+  "id": "mk-thread-the-needle",
+  "title": "Thread the needle",
+  "instructions": "Begin on hands and knees. Turn the left palm up and slide the arm under the right arm. Rotate the chest and lower the left shoulder toward the floor. Pause, unwind and replace the left hand.",
+  "start": {
+    "pose": "quadruped",
+    "joints": {
+      "leftUpperArm": [-58.9925, -10.0436, 16.6776],
+      "leftForearm": [-105.6351, -22.4999, 174.3381],
+      "leftHand": [64.5976, 3.9813, -3.0597]
+    }
+  },
+  "equipment": [],
+  "contacts": [
+    {
+      "effector": "rightPalm",
+      "target": {
+        "point": [-0.236, 0.03, 0.302]
+      },
+      "rotation": [-73.64, 10.29, -177]
+    }
+  ],
+  "rootAnchor": {
+    "joint": "leftShin",
+    "target": "start"
+  },
+  "supports": [
+    {
+      "body": "bothShin",
+      "surface": "floor"
+    },
+    {
+      "body": "rightHand",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "lift",
+      "seconds": 0.55,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [90, 0, 0],
+          "bothThigh": [-90, 0, 0],
+          "spine": [1, -2.16, 0],
+          "chest": [1, -3.84, 0],
+          "neck": [0, -3, 0],
+          "leftUpperArm": [-34.838, -8.716, 8.733],
+          "leftForearm": [-55.414, -4.244, 146.099],
+          "leftHand": [-5.522, 6.929, 33.896]
+        }
+      },
+      "ease": "ease-in"
+    },
+    {
+      "id": "turn",
+      "seconds": 0.55,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [94, 0, 0],
+          "bothThigh": [-94, 0, 0],
+          "spine": [2, -6.84, 0],
+          "chest": [2, -12.16, 0],
+          "neck": [-3, -9, 0],
+          "leftUpperArm": [-25.52, -29.453, 11.15],
+          "leftForearm": [-60.914, 0.308, 127.619],
+          "leftHand": [-26.414, 6.355, 24.884]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "thread",
+      "seconds": 0.48,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [102, 0, 0],
+          "bothThigh": [-102, 0, 0],
+          "spine": [5, -12.96, 0],
+          "chest": [4, -23.04, 0],
+          "neck": [-6, -9, 0],
+          "leftUpperArm": [-58.966, -34.094, 35.697],
+          "leftForearm": [-70.501, -20.314, 89.246],
+          "leftHand": [-24.357, -3.564, 1.217]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "reach",
+      "seconds": 0.44,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [110, 0, 0],
+          "bothThigh": [-110, 0, 0],
+          "spine": [8, -19.44, 0],
+          "chest": [5, -34.56, 0],
+          "neck": [-5, -14, 0],
+          "leftUpperArm": [-79.242, -23.56, 41.265],
+          "leftForearm": [-63.529, -39.86, 76.734],
+          "leftHand": [-16.824, -5.849, -8.86]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "settle",
+      "seconds": 0.57,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [115, 0, 0],
+          "bothThigh": [-115, 0, 0],
+          "spine": [10, -22.32, 0],
+          "chest": [4, -39.68, 0],
+          "neck": [-4, -19, 0],
+          "leftUpperArm": [-94.7, -22.52, 33.774],
+          "leftForearm": [-77.112, -69.733, 97.317],
+          "leftHand": [-17.85, -3.722, -2.22]
+        }
+      },
+      "ease": "ease-out"
+    },
+    {
+      "id": "hold",
+      "seconds": 1.67,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [115, 0, 0],
+          "bothThigh": [-115, 0, 0],
+          "spine": [10, -22.32, 0],
+          "chest": [4, -39.68, 0],
+          "neck": [-4, -19, 0],
+          "leftUpperArm": [-94.7, -22.52, 33.774],
+          "leftForearm": [-77.112, -69.733, 97.317],
+          "leftHand": [-17.85, -3.722, -2.22]
+        }
+      }
+    },
+    {
+      "id": "unwind",
+      "seconds": 0.62,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [110, 0, 0],
+          "bothThigh": [-110, 0, 0],
+          "spine": [8, -19.44, 0],
+          "chest": [5, -34.56, 0],
+          "neck": [-5, -14, 0],
+          "leftUpperArm": [-79.242, -23.56, 41.265],
+          "leftForearm": [-63.529, -39.86, 76.734],
+          "leftHand": [-16.824, -5.849, -8.86]
+        }
+      },
+      "ease": "ease-in"
+    },
+    {
+      "id": "rise",
+      "seconds": 0.49,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [102, 0, 0],
+          "bothThigh": [-102, 0, 0],
+          "spine": [5, -12.96, 0],
+          "chest": [4, -23.04, 0],
+          "neck": [-6, -9, 0],
+          "leftUpperArm": [-58.966, -34.094, 35.697],
+          "leftForearm": [-70.501, -20.314, 89.246],
+          "leftHand": [-24.357, -3.564, 1.217]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "withdraw",
+      "seconds": 0.51,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [94, 0, 0],
+          "bothThigh": [-94, 0, 0],
+          "spine": [2, -6.84, 0],
+          "chest": [2, -12.16, 0],
+          "neck": [-3, -9, 0],
+          "leftUpperArm": [-25.52, -29.453, 11.15],
+          "leftForearm": [-60.914, 0.308, 127.619],
+          "leftHand": [-26.414, 6.355, 24.884]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "rotate",
+      "seconds": 0.55,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [90, 0, 0],
+          "bothThigh": [-90, 0, 0],
+          "spine": [1, -2.16, 0],
+          "chest": [1, -3.84, 0],
+          "neck": [0, -3, 0],
+          "leftUpperArm": [-34.838, -8.716, 8.733],
+          "leftForearm": [-55.414, -4.244, 146.099],
+          "leftHand": [-5.522, 6.929, 33.896]
+        }
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "replant",
+      "seconds": 0.57,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "trapezius",
+      "rhomboids"
+    ],
+    "secondary": [
+      "posteriorDeltoids",
+      "obliques"
+    ]
+  },
+  "camera": [16, 22]
+}

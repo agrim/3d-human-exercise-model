@@ -1,0 +1,190 @@
+{
+  "eml": "1.1",
+  "id": "mk-teaser",
+  "title": "Teaser",
+  "instructions": "Lie long with the legs together and the arms overhead. Sweep the arms forward and roll up as the straight legs lift. Balance in a V, reach toward the toes, then unroll slowly and extend the arms overhead.",
+  "start": {
+    "pose": "standing",
+    "root": [0, -0.7796, 0.003],
+    "joints": {
+      "pelvis": [-90, 0, 0],
+      "spine": [2.5, 0, 0],
+      "chest": [0, 0, 0],
+      "neck": [-2.2, 0, 0],
+      "bothThigh": [-0.35, 0, 0],
+      "bothFoot": [26, 0, 0],
+      "bothUpperArm": [-179, 0, 0],
+      "bothForearm": [-5.5902, -62.4618, 19.3247],
+      "bothHand": [0, -21, 0]
+    }
+  },
+  "equipment": [],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "floor"
+    }
+  ],
+  "phases": [
+    {
+      "id": "reach",
+      "seconds": 0.85,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [3, 0, 0],
+          "chest": [4, 0, 0],
+          "neck": [14, 0, 0],
+          "bothUpperArm": [-111, 0, 0]
+        },
+        "root": [0, -0.7812, 0.003]
+      },
+      "ease": "ease-in"
+    },
+    {
+      "id": "curl",
+      "seconds": 0.59,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [-86, 0, 0],
+          "spine": [8, 0, 0],
+          "chest": [10, 0, 0],
+          "neck": [18, 0, 0],
+          "bothThigh": [-14, 0, 0],
+          "bothFoot": [27, 0, 0],
+          "bothUpperArm": [-86, 0, 0]
+        },
+        "root": [0, -0.7824, 0.003]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "roll-up",
+      "seconds": 0.62,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [-71, 0, 0],
+          "spine": [13, 0, 0],
+          "chest": [8, 0, 0],
+          "neck": [17, 0, 0],
+          "bothThigh": [-48, 0, 0],
+          "bothFoot": [28, 0, 0],
+          "bothUpperArm": [-76, 0, 0]
+        },
+        "root": [0, -0.7907, 0.003]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "balance",
+      "seconds": 0.95,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [-46, 0, 0],
+          "spine": [6, 0, 0],
+          "chest": [3, 0, 0],
+          "neck": [12, 0, 0],
+          "bothThigh": [-88, 0, 0],
+          "bothFoot": [29, 0, 0],
+          "bothUpperArm": [-71, 0, 0]
+        },
+        "root": [0, -0.8104, 0.003]
+      },
+      "ease": "ease-out"
+    },
+    {
+      "id": "hold",
+      "seconds": 1.24,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [-46, 0, 0],
+          "spine": [6, 0, 0],
+          "chest": [3, 0, 0],
+          "neck": [12, 0, 0],
+          "bothThigh": [-88, 0, 0],
+          "bothFoot": [29, 0, 0],
+          "bothUpperArm": [-71, 0, 0]
+        },
+        "root": [0, -0.8104, 0.003]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "roll-down",
+      "seconds": 1.03,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [-71, 0, 0],
+          "spine": [13, 0, 0],
+          "chest": [8, 0, 0],
+          "neck": [17, 0, 0],
+          "bothThigh": [-48, 0, 0],
+          "bothFoot": [28, 0, 0],
+          "bothUpperArm": [-76, 0, 0]
+        },
+        "root": [0, -0.7907, 0.003]
+      },
+      "ease": "ease-in"
+    },
+    {
+      "id": "lower",
+      "seconds": 0.71,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "pelvis": [-86, 0, 0],
+          "spine": [8, 0, 0],
+          "chest": [10, 0, 0],
+          "neck": [18, 0, 0],
+          "bothThigh": [-14, 0, 0],
+          "bothFoot": [27, 0, 0],
+          "bothUpperArm": [-86, 0, 0]
+        },
+        "root": [0, -0.7824, 0.003]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "lengthen",
+      "seconds": 0.65,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "spine": [3, 0, 0],
+          "chest": [4, 0, 0],
+          "neck": [14, 0, 0],
+          "bothUpperArm": [-111, 0, 0]
+        },
+        "root": [0, -0.7812, 0.003]
+      },
+      "ease": "linear"
+    },
+    {
+      "id": "return",
+      "seconds": 0.95,
+      "actions": [],
+      "ease": "ease-out"
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "abdominals",
+      "hipFlexors"
+    ],
+    "secondary": [
+      "quadriceps",
+      "adductors",
+      "spinalErectors"
+    ]
+  },
+  "camera": [72, 11]
+}

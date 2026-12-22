@@ -1,0 +1,100 @@
+{
+  "eml": "1.1",
+  "id": "mk-cable-straight-bar-reverse-curl",
+  "title": "Cable Straight-Bar Reverse Curl",
+  "instructions": "Face a low pulley with an overhand grip on the straight bar. Bend the elbows to lift the bar toward the shoulders. Keep the upper arms still and lower the bar under control.",
+  "start": {
+    "pose": "lower-ready",
+    "joints": {
+      "bothUpperArm": [-12, 0, 0],
+      "bothForearm": [-145, 0, 180],
+      "bothHand": [0, 0, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "cable-machine",
+      "position": [0, 0, 0.947],
+      "sockets": {
+        "anchor": [0, 0.09, -0.114]
+      }
+    },
+    {
+      "id": "bar",
+      "kind": "straight-bar",
+      "sockets": {
+        "leftGrip": [-0.165, 0, 0],
+        "rightGrip": [0.165, 0, 0]
+      },
+      "follow": {
+        "joint": "leftHand",
+        "offset": [0.175, -0.072, 0.05],
+        "grip": true
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "station",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "bar",
+        "socket": "center"
+      },
+      "kind": "cable"
+    }
+  ],
+  "phases": [
+    {
+      "id": "curl",
+      "seconds": 1.24,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothForearm": [-32, 0, 180]
+        }
+      }
+    },
+    {
+      "id": "squeeze",
+      "seconds": 0.23,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothForearm": [-32, 0, 180]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.61,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "forearms",
+      "brachialis"
+    ],
+    "secondary": [
+      "biceps"
+    ]
+  },
+  "camera": [48, 8]
+}

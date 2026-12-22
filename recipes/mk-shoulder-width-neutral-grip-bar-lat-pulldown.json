@@ -1,0 +1,113 @@
+{
+  "eml": "1.1",
+  "id": "mk-shoulder-width-neutral-grip-bar-lat-pulldown",
+  "title": "Shoulder-Width Neutral-Grip Bar Lat Pulldown",
+  "instructions": "Sit with the thighs under the roller and palms facing one another. Pull the parallel grips toward the top of the chest, guiding the elbows down beside the ribs. Extend the arms on the return.",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "spine": [-8, 0, 0],
+      "neck": [6, 0, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "high-pulley-seat",
+      "position": [0, 0, 0]
+    },
+    {
+      "id": "bar",
+      "kind": "shoulder-width-pulldown-bar",
+      "position": [0, 1.587, 0.138]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "bar",
+        "socket": "leftGrip"
+      },
+      "pole": [0.26, -1, 0.045],
+      "rotation": [-180, 90, 0]
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "bar",
+        "socket": "rightGrip"
+      },
+      "pole": [-0.26, -1, 0.045],
+      "rotation": [-180, -90, 0]
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "item": "station",
+        "socket": "anchor"
+      },
+      "to": {
+        "item": "bar",
+        "socket": "anchor"
+      },
+      "kind": "cable"
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "station"
+    }
+  ],
+  "phases": [
+    {
+      "id": "pull",
+      "seconds": 1.4,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [0, 1.065, 0.157],
+          "controlPosition": [0, 1.275, 0.226]
+        }
+      }
+    },
+    {
+      "id": "pause",
+      "seconds": 0.25,
+      "actions": [],
+      "items": {
+        "bar": {
+          "position": [0, 1.065, 0.157]
+        }
+      }
+    },
+    {
+      "id": "extend",
+      "seconds": 1.72,
+      "actions": [],
+      "items": {
+        "bar": {
+          "controlPosition": [0, 1.275, 0.226]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "brachialis",
+      "trapezius",
+      "posteriorDeltoids"
+    ]
+  },
+  "camera": [44, 12]
+}

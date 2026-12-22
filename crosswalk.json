@@ -1,5 +1,5 @@
 {
-  "source": "https://github.com/movekit-dev/exercise-database/tree/b660cc8b417aad4c6406befc321575ca680223e6",
+  "source": "https://github.com/movekit-dev/exercise-database/tree/cbc2d87cd509eee820e0ea661379e3e7842cec09",
   "attribution": "Exercise data by MoveKit (https://movekit.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Adapted into ID and slug links to independent EML recipes.",
   "entries": [
     {
@@ -3486,6 +3486,61 @@
       "id": "697",
       "slug": "vertical-jump",
       "recipe": "integrations/movekit/recipes/mk-vertical-jump.json"
+    },
+    {
+      "id": "698",
+      "slug": "ankle-eversion",
+      "recipe": "integrations/movekit/recipes/mk-ankle-eversion.json"
+    },
+    {
+      "id": "699",
+      "slug": "band-d2-flexion",
+      "recipe": "integrations/movekit/recipes/mk-band-d2-flexion.json"
+    },
+    {
+      "id": "700",
+      "slug": "cable-straight-bar-reverse-curl",
+      "recipe": "integrations/movekit/recipes/mk-cable-straight-bar-reverse-curl.json"
+    },
+    {
+      "id": "701",
+      "slug": "horizontal-calf-extension-machine",
+      "recipe": "integrations/movekit/recipes/mk-horizontal-calf-extension-machine.json"
+    },
+    {
+      "id": "702",
+      "slug": "machine-seated-lateral-raise",
+      "recipe": "integrations/movekit/recipes/mk-machine-seated-lateral-raise.json"
+    },
+    {
+      "id": "703",
+      "slug": "medicine-ball-slam",
+      "recipe": "integrations/movekit/recipes/mk-medicine-ball-slam.json"
+    },
+    {
+      "id": "704",
+      "slug": "seated-machine-lateral-raise-elbow-pads",
+      "recipe": "integrations/movekit/recipes/mk-seated-machine-lateral-raise-elbow-pads.json"
+    },
+    {
+      "id": "705",
+      "slug": "shoulder-width-neutral-grip-bar-lat-pulldown",
+      "recipe": "integrations/movekit/recipes/mk-shoulder-width-neutral-grip-bar-lat-pulldown.json"
+    },
+    {
+      "id": "706",
+      "slug": "single-arm-reverse-pec-deck",
+      "recipe": "integrations/movekit/recipes/mk-single-arm-reverse-pec-deck.json"
+    },
+    {
+      "id": "707",
+      "slug": "teaser",
+      "recipe": "integrations/movekit/recipes/mk-teaser.json"
+    },
+    {
+      "id": "708",
+      "slug": "thread-the-needle",
+      "recipe": "integrations/movekit/recipes/mk-thread-the-needle.json"
     }
   ]
 }

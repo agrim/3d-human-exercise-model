@@ -1,0 +1,114 @@
+{
+  "eml": "1.1",
+  "id": "mk-horizontal-calf-extension-machine",
+  "title": "Horizontal Calf Extension Machine",
+  "instructions": "Sit back with the balls of the feet against the plate and the heels free. Keep the knees slightly bent and still. Press the plate forward by pointing the feet, pause, then allow the heels to sink back.",
+  "start": {
+    "pose": "standing",
+    "root": [0, -0.32, 0],
+    "joints": {
+      "pelvis": [-8, 0, 0],
+      "neck": [6, 0, 0],
+      "bothThigh": [-87, 0, 3],
+      "bothShin": [10, 0, 0],
+      "bothFoot": [-14, 0, 0],
+      "bothToe": [9, 0, 0],
+      "bothUpperArm": [6, 0, 1],
+      "bothForearm": [-31.9074, -66.3178, 46.5229],
+      "bothHand": [0, -15, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "horizontal-calf-press",
+      "position": [0, 0, 0]
+    },
+    {
+      "id": "sled",
+      "kind": "calf-press-sled",
+      "position": [0, 0.635, 0.861]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "station",
+        "socket": "leftGrip"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "station",
+        "socket": "rightGrip"
+      }
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "station"
+    }
+  ],
+  "phases": [
+    {
+      "id": "press",
+      "seconds": 1.06,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [26, 0, 0],
+          "bothToe": [-31, 0, 0]
+        }
+      },
+      "items": {
+        "sled": {
+          "position": [0, 0.635, 0.921],
+          "controlPosition": [0, 0.635, 0.905]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.38,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothFoot": [26, 0, 0],
+          "bothToe": [-31, 0, 0]
+        }
+      },
+      "items": {
+        "sled": {
+          "position": [0, 0.635, 0.921]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.49,
+      "actions": [],
+      "items": {
+        "sled": {
+          "controlPosition": [0, 0.635, 0.905]
+        }
+      }
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "gastrocnemius",
+      "soleus"
+    ],
+    "secondary": [
+      "footStabilizers"
+    ]
+  },
+  "camera": [91, 11]
+}

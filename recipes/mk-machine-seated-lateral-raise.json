@@ -1,0 +1,86 @@
+{
+  "eml": "1.1",
+  "id": "mk-machine-seated-lateral-raise",
+  "title": "Seated Lateral Raise Machine, pads on the outside of the upper arms",
+  "instructions": "Rest the outside of each upper arm against a roller. Let the hands hang with a soft bend in each elbow. Lift out to the sides to shoulder height, pause, then lower the rollers.",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [0, 0, 4],
+      "bothForearm": [-35.3353, -63.3815, 49.1954],
+      "bothHand": [0, -16, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "lateral-raise-station",
+      "position": [0, 0, 0]
+    },
+    {
+      "id": "left-roller",
+      "kind": "upper-arm-roller",
+      "rotation": [0, 0, 38],
+      "follow": {
+        "joint": "leftUpperArm",
+        "offset": [0, 0, 0]
+      }
+    },
+    {
+      "id": "right-roller",
+      "kind": "upper-arm-roller",
+      "rotation": [0, 0, -38],
+      "follow": {
+        "joint": "rightUpperArm",
+        "offset": [0, 0, 0]
+      }
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "station"
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": 1.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [0, 0, 77]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.31,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [0, 0, 77]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.68,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "upperTrapezius",
+      "rotatorCuff"
+    ]
+  },
+  "camera": [25, 12]
+}

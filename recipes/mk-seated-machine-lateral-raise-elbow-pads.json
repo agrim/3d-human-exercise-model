@@ -1,0 +1,112 @@
+{
+  "eml": "1.1",
+  "id": "mk-seated-machine-lateral-raise-elbow-pads",
+  "title": "Seated Machine Lateral Raise with Elbow Pads",
+  "instructions": "Sit upright with the elbows bent against the pads and grasp both handles. Raise the elbows out to shoulder level, keeping the bend constant. Lower the pads slowly.",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [0, 0, 4],
+      "bothForearm": [-71.7575, -4.0401, 72.9312],
+      "bothHand": [0, -16, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "lateral-raise-station",
+      "position": [0, 0, 0]
+    },
+    {
+      "id": "left-lever",
+      "kind": "left-elbow-raise-lever",
+      "position": [0.16, 1.052, 0.018],
+      "rotation": [0, 0, 4]
+    },
+    {
+      "id": "right-lever",
+      "kind": "right-elbow-raise-lever",
+      "position": [-0.16, 1.052, 0.018],
+      "rotation": [0, 0, -4]
+    }
+  ],
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "station"
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "left-lever",
+        "socket": "handle"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "right-lever",
+        "socket": "handle"
+      }
+    }
+  ],
+  "phases": [
+    {
+      "id": "raise",
+      "seconds": 1.35,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [0, 0, 77]
+        }
+      },
+      "items": {
+        "left-lever": {
+          "rotation": [0, 0, 77]
+        },
+        "right-lever": {
+          "rotation": [0, 0, -77]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.31,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "bothUpperArm": [0, 0, 77]
+        }
+      },
+      "items": {
+        "left-lever": {
+          "rotation": [0, 0, 77]
+        },
+        "right-lever": {
+          "rotation": [0, 0, -77]
+        }
+      }
+    },
+    {
+      "id": "lower",
+      "seconds": 1.68,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "lateralDeltoids"
+    ],
+    "secondary": [
+      "upperTrapezius",
+      "rotatorCuff"
+    ]
+  },
+  "camera": [31, 12]
+}

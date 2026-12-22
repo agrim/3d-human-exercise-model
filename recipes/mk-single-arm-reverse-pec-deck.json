@@ -1,0 +1,122 @@
+{
+  "eml": "1.1",
+  "id": "mk-single-arm-reverse-pec-deck",
+  "title": "Single-Arm Reverse Pec Deck",
+  "instructions": "Face the machine with the chest on the pad. Keep the right handle still. Sweep the left arm out to the side with a soft elbow and return on the same arc without twisting the trunk.",
+  "start": {
+    "pose": "seated",
+    "joints": {
+      "bothUpperArm": [-76, -7, 0],
+      "bothForearm": [-35.3353, -63.3815, 49.1954],
+      "bothHand": [0, -16, 0]
+    }
+  },
+  "equipment": [
+    {
+      "id": "station",
+      "kind": "reverse-fly-station",
+      "position": [0, 0, 0]
+    },
+    {
+      "id": "left-arm",
+      "kind": "reverse-fly-arm",
+      "position": [0.16, 1.432, 0.018],
+      "rotation": [0, -0.74, 0]
+    },
+    {
+      "id": "right-arm",
+      "kind": "reverse-fly-arm",
+      "position": [-0.16, 1.432, 0.018],
+      "rotation": [0, 0.74, 0]
+    }
+  ],
+  "contacts": [
+    {
+      "effector": "leftGrip",
+      "target": {
+        "item": "left-arm",
+        "socket": "handle"
+      }
+    },
+    {
+      "effector": "rightGrip",
+      "target": {
+        "item": "right-arm",
+        "socket": "handle"
+      }
+    }
+  ],
+  "sideFocus": {
+    "groups": [
+      "posteriorDeltoids",
+      "rhomboids",
+      "trapezius",
+      "rotatorCuff"
+    ],
+    "intervals": [
+      {
+        "start": 0,
+        "end": 1,
+        "side": "left"
+      }
+    ]
+  },
+  "supports": [
+    {
+      "body": "pelvis",
+      "surface": "station"
+    }
+  ],
+  "phases": [
+    {
+      "id": "open",
+      "seconds": 1.37,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [-76, 87, 0]
+        }
+      },
+      "items": {
+        "left-arm": {
+          "rotation": [0, 93.26, 0]
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "seconds": 0.42,
+      "actions": [],
+      "detail": {
+        "joints": {
+          "leftUpperArm": [-76, 87, 0]
+        }
+      },
+      "items": {
+        "left-arm": {
+          "rotation": [0, 93.26, 0]
+        }
+      }
+    },
+    {
+      "id": "return",
+      "seconds": 1.72,
+      "actions": []
+    }
+  ],
+  "repeat": {
+    "mode": "loop",
+    "count": 1
+  },
+  "muscles": {
+    "primary": [
+      "posteriorDeltoids"
+    ],
+    "secondary": [
+      "rhomboids",
+      "trapezius",
+      "rotatorCuff"
+    ]
+  },
+  "camera": [161, 28]
+}
