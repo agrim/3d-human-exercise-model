@@ -17,6 +17,7 @@ private enum StudioSheet: Identifiable {
 struct StudioView: View {
   let player: ExercisePlayer
   let library: RecipeLibrary
+  @AppStorage("studio.anatomy.bodyShape") private var bodyShape = ExerciseBodyShape.standard
   @State private var sheet: StudioSheet?
   @State private var errorMessage: String?
   @State private var resumeAfterBrowsing = false
@@ -99,6 +100,9 @@ struct StudioView: View {
       Button("OK") {}
     } message: {
       Text(errorMessage ?? library.problem ?? "")
+    }
+    .onChange(of: bodyShape, initial: true) { _, shape in
+      do { try player.setBodyShape(shape) } catch { errorMessage = error.localizedDescription }
     }
     .onChange(of: scenePhase) { _, phase in if phase == .background { send(.pause) } }
   }

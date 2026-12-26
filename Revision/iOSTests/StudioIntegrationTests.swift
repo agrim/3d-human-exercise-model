@@ -33,6 +33,12 @@ final class StudioIntegrationTests: XCTestCase {
 
   private var emlRoot: URL { Bundle.main.bundleURL.appendingPathComponent("EML") }
 
+  private func usesDetailedMesh() throws -> Bool {
+    struct Geometry: Decodable { let correctiveFormat: Int? }
+    let source = try Data(contentsOf: emlRoot.appendingPathComponent("anatomy/model.json"))
+    return try JSONDecoder().decode(Geometry.self, from: source).correctiveFormat == 1
+  }
+
   @MainActor func testPressBalanceAndBreathingDuringAHold() async throws {
     for id in ["overhead-press", "dumbbell-shoulder-press", "machine-shoulder-press", "plank"] {
       let source = try Data(contentsOf: emlRoot.appendingPathComponent("exercises/\(id).json"))
@@ -191,12 +197,14 @@ final class StudioIntegrationTests: XCTestCase {
     let files = try FileManager.default.contentsOfDirectory(
       at: emlRoot.appendingPathComponent("exercises"), includingPropertiesForKeys: nil
     ).filter { $0.pathExtension == "json" }.sorted { $0.lastPathComponent < $1.lastPathComponent }
-    XCTAssertGreaterThanOrEqual(files.count, 108)
+    XCTAssertEqual(files.count, 716)
+    let detailed = try usesDetailedMesh()
+    let shapes: [ExerciseBodyShape] = detailed ? ExerciseBodyShape.allCases : [.standard]
     var player: ExercisePlayer?
     for file in files {
       let id = file.deletingPathExtension().lastPathComponent
       do {
-        let data = try await EMLCompiler.compile(Data(contentsOf: file))
+        let data = try await EMLCompiler.compile(Data(contentsOf: file), strict: true)
         try autoreleasepool {
           if let active = player {
             try active.load(compiledClip: data)
@@ -205,18 +213,52 @@ final class StudioIntegrationTests: XCTestCase {
           }
           let active = try XCTUnwrap(player)
           XCTAssertEqual(active.selectedExercise.id, id)
+          XCTAssertEqual(active.supportsBodyShapes, detailed, id)
           try active.send(.seek(0.4))
-          // Snapshot goes through the same Metal command encoder as the live MTKView.
-          let image = try active.snapshot(width: 128, height: 160)
-          XCTAssertEqual(image.width, 128)
-          XCTAssertEqual(image.height, 160)
+          var images = Set<Data>()
+          for shape in shapes {
+            try active.setBodyShape(shape)
+            XCTAssertEqual(active.bodyShape, shape, id)
+            XCTAssertEqual(active.phase, 0.4, accuracy: 0.0001)
+            // Snapshot goes through the same Metal command encoder as the live MTKView.
+            let image = try active.snapshot(width: 128, height: 160)
+            XCTAssertEqual(image.width, 128)
+            XCTAssertEqual(image.height, 160)
+            images.insert(try XCTUnwrap(image.dataProvider?.data) as Data)
+          }
+          XCTAssertEqual(images.count, shapes.count, "Indistinguishable surface in \(id)")
         }
       } catch {
         XCTFail("Catalog exercise \(id) failed on iOS: \(error)")
         throw error
       }
     }
-    print("Hosted simulator compiled and Metal-rendered all \(files.count) bundled EML exercises.")
+    print("Hosted simulator rendered \(files.count) Studio exercises with \(shapes.count) shapes each.")
+  }
+
+  @MainActor func testEditedExerciseUsesStandardSurfaceAndRestoresLocalPreference() async throws {
+    let source = try Data(contentsOf: emlRoot.appendingPathComponent("exercises/bodyweight-squat.json"))
+    let bytes = try await EMLCompiler.compile(source, strict: true)
+    let player = try ExercisePlayer(emlRoot: emlRoot, compiledClip: bytes)
+    let detailed = try usesDetailedMesh()
+    XCTAssertEqual(player.supportsBodyShapes, detailed)
+    try player.setBodyShape(.broad)
+    try player.send(.orient(yaw: 55, pitch: 21))
+    player.setZoom(1.3)
+    try player.send(.seek(0.45))
+    try player.setBodyShape(.narrow)
+    XCTAssertEqual(player.yaw, 55)
+    XCTAssertEqual(player.pitch, 21)
+    XCTAssertEqual(player.zoom, 1.3)
+    XCTAssertEqual(player.phase, 0.45, accuracy: 0.0001)
+    var doc = try XCTUnwrap(JSONSerialization.jsonObject(with: source) as? [String: Any])
+    doc["title"] = "Changed local squat"
+    let updated = try await EMLCompiler.compile(JSONSerialization.data(withJSONObject: doc), strict: true)
+    try player.load(compiledClip: updated)
+    XCTAssertFalse(player.supportsBodyShapes)
+    XCTAssertEqual(player.bodyShape, .standard)
+    try player.load(compiledClip: bytes)
+    XCTAssertEqual(player.bodyShape, detailed ? .narrow : .standard)
   }
 
   @MainActor func testCatalogAndCustomMatchLocalhostViewer() async throws {

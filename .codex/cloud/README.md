@@ -44,6 +44,12 @@ Keep Blender installation and atlas rebuilding out of the default source-only se
 
 ## Native validation boundary
 
+The V5 detailed viewer needs the matching EML V5 checkout. Hydrate the detailed mesh and its optional GNM shape archive for native rendering or the detailed web export. The [V5 build guide](../../V5/README.md) covers regenerating the archive offline. Rebuilding it also needs Simple Trainer's separate recipe variants.
+
+```sh
+git lfs pull --include="V4/Resources/*.bin,V5/Resources/*.bin" --exclude=""
+```
+
 To run the V3 renderer, hydrate its two Git LFS buffers. To edit the master, also hydrate `V3/ExerciseHuman.blend`. From the wrapper root:
 
 ```sh

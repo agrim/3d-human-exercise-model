@@ -1,6 +1,10 @@
-# V4 exercise human for Simple Trainer
+# V5 exercise human for Simple Trainer
 
-Use the `v4` branches of this repository and EML together. The tested EML revision is `58fea8e9270e06ee01591e55fa0509e934d1c779`. For a local preview, run `python3 V3/preview.py` and choose **Overhead Press**. Rotate to a three-quarter view and scrub through the point where the bar passes the face. **Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
+Use the local `V5` branches of this repository and EML together. The matching EML viewer revision is `e5a2f44c065e05721309c4c142b6778cb6c010df`. Try **Overhead Press** in `python3 V3/preview.py`. Hold a pose where the bar passes the face, then switch **Body shape** between **Narrow**, **Standard** and **Broad**. In Exercise Studio on iPhone, open **Inspect** to find the same control.
+
+**Standard** keeps the V4 mesh. The alternate shapes use one transferred component of Google GNM Body and an exercise-specific contact mask. The 51 joint pivots, phase timing, muscle groups, grips and camera stay in place. An edited or unsupported motion plays on Standard. The shapes are illustrative and use no personal measurements. [V5 design, coverage and offline build](V5/README.md)
+
+**Dumbbell Shoulder Press** shows the seated variation. Play **Plank** to see breathing with a stationary skeleton. See the [movement comparison](V4/COMPARISON.md) for real-video timing checks, simulation limits and the local MoveKit reviewer.
 
 [Open the detailed Blender master](V4/ExerciseHuman.blend) · [Geometry profiles and shape editing](V4/README.md)
 
@@ -59,14 +63,13 @@ When EML publishes verified movements for the chosen starting pose, the picker g
 Use Xcode on macOS with an iOS 17 or newer simulator or device. Check out the wrapper and EML in sibling folders, then prepare the embedded Python runtime before opening the Xcode project. The following commands assume you are in the wrapper root.
 
 ```sh
-git clone https://github.com/agrim/exercise-markup-language.git ../eml
-git -C ../eml switch v4
-git lfs pull --include="V4/Resources/*.bin,Revision/Sources/ExerciseDummy/Resources/*.bin"
+git -C ../eml switch V5
+git lfs pull --include="V5/Resources/*.bin,V4/Resources/*.bin,Revision/Sources/ExerciseDummy/Resources/*.bin"
 bash Revision/Runtime/bootstrap.sh
 open HumanExerciseModels.xcodeproj
 ```
 
-If you already have the EML checkout, use its `v4` branch. To build against another location, pass `EML_ROOT=/absolute/path/to/eml` as an Xcode build setting. Build the **HumanExerciseModels** scheme. Each build stages the EML compiler and recipes together with the selected anatomy buffers. Rebuild after changing EML in the checkout. Installed apps play from their own bundle, including when the Mac or viewer is offline. Only the build machine needs to fetch the compiler dependencies.
+To build against another location, pass `EML_ROOT=/absolute/path/to/eml` as an Xcode build setting. Build the **HumanExerciseModels** scheme. Each build stages the EML compiler and recipes together with the selected anatomy buffers. Rebuild after changing EML in the checkout. Installed apps play from their own bundle, including when the Mac or viewer is offline. Only the build machine needs to fetch the compiler dependencies.
 
 ## Compare with the browser
 

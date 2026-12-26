@@ -109,6 +109,7 @@ struct StudioDetails: View {
   let onEdit: (EMLDraft?) -> Void
   @Environment(\.dismiss) private var dismiss
   @State private var issue: String?
+  @AppStorage("studio.anatomy.bodyShape") private var bodyShape = ExerciseBodyShape.standard
   var body: some View {
     let inactive = player.muscleGroups.filter {
       !player.primary.contains($0) && !player.secondary.contains($0)
@@ -117,6 +118,18 @@ struct StudioDetails: View {
       List {
         if let instructions = library.displayHeader?.instructions, !instructions.isEmpty {
           Section("Instructions") { Text(instructions) }
+        }
+        if player.supportsBodyShapes {
+          Section {
+            Picker("Body shape", selection: $bodyShape) {
+              ForEach(ExerciseBodyShape.allCases) { shape in
+                Text(shape.title).tag(shape)
+              }
+            }
+            .accessibilityLabel("Body shape")
+            .accessibilityValue(bodyShape.title)
+            .accessibilityIdentifier("studio.bodyShape")
+          }
         }
         if !player.movementIssues.isEmpty {
           Section("Movement checks") {

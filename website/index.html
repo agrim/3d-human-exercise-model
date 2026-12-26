@@ -3,25 +3,26 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23006448'/%3E%3Cpath d='M16 10L6 20l10 10M24 10l10 10-10 10' fill='none' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
-<title>3D Human Exercise Model · V4 anatomy studio</title>
-<meta name="description" content="Orbit the V4 exercise human, inspect 28 muscle groups, and play EML movement recipes. Explore the Blender master and Metal runtime.">
+<title>3D Human Exercise Model · V5 anatomy studio</title>
+<meta name="description" content="Orbit the V5 exercise human, inspect 28 muscle groups, and play EML movement recipes. Explore the Blender master and Metal runtime.">
 <link rel="stylesheet" href="base.css"><link rel="stylesheet" href="project.css">
 <script type="module" src="site.js"></script>
 </head>
 <body>
 <header>
-<a class="brand" href="./"><span class="mark" aria-hidden="true">V4</span> 3D Human Exercise Model</a>
+<a class="brand" href="./"><span class="mark" aria-hidden="true">V5</span> 3D Human Exercise Model</a>
 <nav><a href="https://github.com/agrim/3d-human-exercise-model/tree/main/V3">Compact model guide</a>
 <a id="sibling" href="https://agrim.github.io/exercise-markup-language/">EML recipes ↗</a>
 <a href="https://github.com/agrim/3d-human-exercise-model">GitHub ↗</a></nav>
 </header>
 <main>
-<div class="intro"><div><small>V4 / Interactive anatomy</small><h1>Movement studio</h1></div>
-<p>Rotate the model, pause at a joint position or isolate one of the 28 muscle groups.</p></div>
+<div class="intro"><div><small>V5 / Interactive anatomy</small><h1>Movement studio</h1></div>
+<p>Choose a body shape, pause at a joint position or isolate one of the 28 muscle groups.</p></div>
 <div id="workspace"><p role="status">Loading the studio…</p></div>
 <section id="extra"><h2>Inside the model</h2>
-<p>The same 51 joint pivots drive the browser model and the native Metal renderer. V4 uses 121,699 triangles and 11 editable shapes for breathing and muscle deformation. Muscle colors show authored roles for each movement.</p>
-<nav><a href="https://github.com/agrim/3d-human-exercise-model/blob/main/V3/ExerciseHuman.blend">Original compact master ↗</a>
+<p>The same 51 joint pivots drive the browser model and the native Metal renderer. Choose Narrow, Standard or Broad to see the same movement on different builds. The two alternate shapes use a component of <a href="https://github.com/google/GNM/blob/main/gnm/shape/README_BODY.md">Google GNM Body</a> fitted to the detailed surface. All three retain 121,699 triangles and 11 corrective shapes for breathing and joint motion. Muscle colors show authored roles for each movement.</p>
+<nav><a href="GNM-LICENSE.txt">GNM license</a>
+<a href="https://github.com/agrim/3d-human-exercise-model/blob/main/V3/ExerciseHuman.blend">Original compact master ↗</a>
 <a href="https://github.com/agrim/3d-human-exercise-model#build-and-run">Build Exercise Studio for iOS ↗</a>
 <a href="https://github.com/agrim/3d-human-exercise-model/blob/main/V3/Examples/squat_and_curl.py">Python example ↗</a></nav>
 </section>

@@ -1,4 +1,4 @@
-"""Preview the V4 anatomy catalog or a locally authored fluent EML recipe."""
+"""Preview the V5 anatomy catalog or a locally authored fluent EML recipe."""
 
 import argparse
 import json
@@ -56,8 +56,17 @@ def main():
         shutil.copytree(eml / "eml", root / "eml", ignore=shutil.ignore_patterns("__pycache__"))
         for name in ("viewer", "interface.json", "schema", "library", "compat", "docs"):
             (root / name).symlink_to(eml / name)
-        profile = "Revision/Sources/ExerciseDummy/Resources" if args.compact else "V4/Resources"
-        (root / "anatomy").symlink_to(V3.parent / profile)
+        if args.compact:
+            (root / "anatomy").symlink_to(V3.parent / "Revision/Sources/ExerciseDummy/Resources")
+        else:
+            import runpy
+            resources = runpy.run_path(str(eml / "eml/surface.py"))["surface_resources"]
+            detailed = V3.parent / "V4/Resources"
+            files = {name: detailed / name for name in ("model.json", "vertices.bin", "indices.bin")}
+            files.update(resources(detailed, V3.parent / "V5/Resources"))
+            (root / "anatomy").mkdir()
+            for name, path in files.items():
+                (root / "anatomy" / name).symlink_to(path)
         authored = EXAMPLE
         if args.recipe:
             authored = root / "authored.json"

@@ -45,5 +45,36 @@ final class CameraGestureTests: XCTestCase {
     resetImage.name = "Reset at the same position"
     resetImage.lifetime = .keepAlways
     add(resetImage)
+
+    // The optional picker is present for detailed, catalog-backed playback.
+    app.buttons["Inspect"].tap()
+    let shape = app.buttons["studio.bodyShape"]
+    let done = app.navigationBars["Exercise details"].buttons["Done"]
+    XCTAssertTrue(done.waitForExistence(timeout: 5))
+    if shape.exists {
+      let original = try XCTUnwrap(shape.value as? String)
+      let alternate = original == "Narrow" ? "Broad" : "Narrow"
+      let before = XCTAttachment(screenshot: app.screenshot())
+      before.name = "Body shape in Inspect"
+      before.lifetime = .keepAlways
+      add(before)
+      shape.tap()
+      app.buttons[alternate].tap()
+      XCTAssertEqual(shape.value as? String, alternate)
+      done.tap()
+      XCTAssertEqual(model.value as? String, initial)
+      XCTAssertEqual(play.value as? String, phase)
+      let image = XCTAttachment(screenshot: app.screenshot())
+      image.name = "Changed shape at the same position"
+      image.lifetime = .keepAlways
+      add(image)
+      app.buttons["Inspect"].tap()
+      XCTAssertTrue(shape.waitForExistence(timeout: 5))
+      XCTAssertEqual(shape.value as? String, alternate)
+      shape.tap()
+      app.buttons[original].tap()
+      XCTAssertEqual(shape.value as? String, original)
+    }
+    done.tap()
   }
 }
