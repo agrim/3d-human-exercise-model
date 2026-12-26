@@ -26,6 +26,7 @@ struct GPUMesh {
 
 struct BodyMesh {
   let gpu: GPUMesh
+  let surface: BodySurface?
   let jointBounds: [AABB]
   let headRadius: Float
   let correctiveOffset: Int?
@@ -90,12 +91,15 @@ struct BodyMesh {
       return buffer
     }
     self.gpu = GPUMesh(vertices: vertices, indices: indices, count: model.indexCount)
+    self.surface = anatomy.flatMap {
+      BodySurface(root: $0, model: model, vertices: v, indices: ix)
+    }
     self.jointBounds = bounds
     self.headRadius = sqrt(headRadiusSquared)
   }
 }
 
-private struct SIMD3Packed {
+struct SIMD3Packed {
   let x, y, z: Float
   init(_ v: SIMD3<Float>) { (x, y, z) = (v.x, v.y, v.z) }
   var vector: SIMD3<Float> { .init(x, y, z) }

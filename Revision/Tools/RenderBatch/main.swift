@@ -7,9 +7,17 @@ import UniformTypeIdentifiers
 
 @MainActor
 func render() throws {
-    let args = Array(CommandLine.arguments.dropFirst())
+    var args = Array(CommandLine.arguments.dropFirst())
+    var shape: ExerciseBodyShape?
+    if args.first == "--shape" {
+        guard args.count >= 2, let value = ExerciseBodyShape(rawValue: args[1]) else {
+            throw ExerciseDummyError.invalidCommand("Choose narrow, standard or broad.")
+        }
+        shape = value
+        args.removeFirst(2)
+    }
     guard let path = args.first else {
-        throw ExerciseDummyError.invalidCommand("Usage: RenderBatch directory [frame-count] [exercise-id ... | --eml root compiled-clip.json ...]")
+        throw ExerciseDummyError.invalidCommand("Usage: RenderBatch [--shape narrow|standard|broad] directory [frame-count] [exercise-id ... | --eml root compiled-clip.json ...]")
     }
     let count = args.count > 1 ? Int(args[1]) ?? 0 : 3
     guard (2...180).contains(count) else { throw ExerciseDummyError.invalidCommand("Choose 2–180 frames.") }
@@ -37,6 +45,12 @@ func render() throws {
             try player.send(.selectExercise(input))
         }
         let id = player.selectedExercise.id
+        if let shape {
+            try player.setBodyShape(shape)
+            guard player.bodyShape == shape else {
+                throw ExerciseDummyError.invalidCommand("No matching contact mask for \(id).")
+            }
+        }
         guard !id.isEmpty, !id.contains("/"), !id.utf8.contains(0) else {
             throw ExerciseDummyError.invalidCommand("Exercise ID cannot be used as a snapshot filename.")
         }

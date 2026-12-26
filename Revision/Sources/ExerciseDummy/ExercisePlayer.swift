@@ -93,6 +93,9 @@ public final class ExercisePlayer {
   public private(set) var zoom: Float = 1
   public private(set) var isMirrored = false
   public private(set) var highlighting = true
+  public var supportsBodyShapes: Bool { renderer.supportsShapes(clip) }
+  public private(set) var bodyShape: ExerciseBodyShape = .standard
+  private var preferredShape: ExerciseBodyShape = .standard
   public private(set) var primary: Set<String>
   public private(set) var secondary: Set<String>
   /// Repeat the entire demonstration in a studio preview, including its authored cycle count.
@@ -208,8 +211,9 @@ public final class ExercisePlayer {
   }
 
   private func replaceClip(_ next: Clip) throws {
-    try renderer.prepare(next, highlighting: highlighting)
+    try renderer.prepare(next, highlighting: highlighting, shape: preferredShape)
     clip = next
+    bodyShape = supportsBodyShapes ? preferredShape : .standard
     positions = next.inspectionPositions()
     primary = Set(next.primary)
     secondary = Set(next.secondary)
@@ -225,6 +229,16 @@ public final class ExercisePlayer {
   private func setClock(_ f: Float) {
     anchoredPhase = f
     anchorTime = CACurrentMediaTime()
+  }
+
+  /// Change the presentation without recompiling, moving the camera, or seeking.
+  /// A later clip without a matching mask temporarily shows the standard body.
+  public func setBodyShape(_ shape: ExerciseBodyShape) throws {
+    guard preferredShape != shape else { return }
+    try renderer.setBodyShape(shape, clip: clip)
+    preferredShape = shape
+    bodyShape = supportsBodyShapes ? shape : .standard
+    for view in views.allObjects { view.refresh() }
   }
 
   /// Change camera magnification relative to this exercise's fitted view.

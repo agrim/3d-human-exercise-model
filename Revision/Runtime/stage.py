@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import plistlib
+import runpy
 import shutil
 import subprocess
 import tempfile
@@ -74,6 +75,10 @@ def stage_eml():
             raise SystemExit(f"error: Incomplete {name} at {anatomy}. Check Git LFS.")
     for name in ("model.json", "vertices.bin", "indices.bin", "ATTRIBUTION.md"):
         expected[Path("anatomy") / name] = anatomy / name
+    if detailed:
+        resources = runpy.run_path(str(source / "eml/surface.py"))["surface_resources"]
+        for name, path in resources(anatomy, here.parents[1] / "V5/Resources").items():
+            expected[Path("anatomy") / name] = path
     guidance = json.loads((source / "interface.json").read_text()).get("compatibleSetups")
     if guidance:
         relative = Path(guidance)

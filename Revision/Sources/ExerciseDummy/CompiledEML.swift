@@ -99,11 +99,12 @@ struct CompiledEML: Decodable {
   let frames: [Sample]
   let travelCycles: [[Sample]]?
   let dynamics: [[Float]]?
+  let surfaceKey: String?
   let sideFocus: SideFocus?
 
   enum CodingKeys: String, CodingKey {
     case eml, id, title, duration, joints, muscles, equipment, connections, camera, frames,
-      sideFocus, travelCycles, dynamics
+      sideFocus, travelCycles, dynamics, surfaceKey
     case repeatPolicy = "repeat"
   }
 

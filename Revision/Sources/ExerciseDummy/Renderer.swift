@@ -80,6 +80,7 @@ final class Renderer {
   let queue: MTLCommandQueue
   let model: ModelData
   let body: BodyMesh
+  private(set) var shapedMesh: GPUMesh?
   private let surfaceIndices: [String: Int]
   private let wristIndices: [Int]
   let bodyPipeline, stagePipeline, shadowPipeline: MTLRenderPipelineState
@@ -180,7 +181,22 @@ final class Renderer {
     }
   }
 
-  func prepare(_ c: Clip, highlighting: Bool = true) throws {
+  func supportsShapes(_ clip: Clip) -> Bool {
+    clip.movementIssues.isEmpty && body.surface?.contains(clip.surfaceKey) == true
+  }
+
+  private func mesh(for clip: Clip, shape: ExerciseBodyShape) throws -> GPUMesh? {
+    guard shape != .standard, let surface = body.surface, let key = clip.surfaceKey,
+          supportsShapes(clip) else { return nil }
+    return try surface.mesh(from: body.gpu, key: key, shape: shape)
+  }
+
+  func setBodyShape(_ shape: ExerciseBodyShape, clip: Clip) throws {
+    shapedMesh = try mesh(for: clip, shape: shape)
+  }
+
+  func prepare(_ c: Clip, highlighting: Bool = true, shape: ExerciseBodyShape = .standard) throws {
+    let replacement = try mesh(for: c, shape: shape)
     let surfacePalette = try makePalette(
       primary: highlighting ? Set(c.primary) : [],
       secondary: highlighting ? Set(c.secondary) : [],
@@ -241,6 +257,7 @@ final class Renderer {
       }
     }
     sideRestricted = Set(c.sideFocus?.groups ?? [])
+    shapedMesh = replacement
     palette = surfacePalette
     meshes = newMeshes
     equipmentPalettes = newColors
@@ -476,9 +493,10 @@ final class Renderer {
           type: .triangle, indexCount: mesh.count, indexType: .uint32, indexBuffer: mesh.indices,
           indexBufferOffset: 0)
       }
-      // Both pipelines share one allocation. The compact and prop paths skip the shape reads.
+      // The shadow and lit pass share a bind buffer. The V4 corrective stream
+      // always comes from the original allocation, including for V5 shapes.
       enc.setVertexBuffer(body.gpu.vertices, offset: body.correctiveOffset ?? 0, index: 4)
-      draw(body.gpu, palette)
+      draw(shapedMesh ?? body.gpu, palette)
       guard !meshes.isEmpty else { return }
       var propScene = s
       propScene.breathing = .zero

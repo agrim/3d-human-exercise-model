@@ -13,3 +13,4 @@ Revision/Sources/ExerciseDummy/Resources/**/indices.bin filter=lfs diff=lfs merg
 Revision/Sources/ExerciseDummy/Resources/tracks/*.bin binary
 Revision/Review/showcase.mp4 filter=lfs diff=lfs merge=lfs -text
 V4/Resources/*.bin filter=lfs diff=lfs merge=lfs -text
+V5/Resources/*.bin filter=lfs diff=lfs merge=lfs -text
