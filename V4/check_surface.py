@@ -71,10 +71,11 @@ def weights(frame, duration):
     return np.array(out)
 
 
-def skin(frame, duration, select):
+def skin(frame, duration, select, bind=None):
     vertices, keys = VERTICES[select], KEYS[select]
     w = weights(frame, duration)[keys[:, :, 3]]
-    p = vertices["p"] + np.einsum("ij,ijk->ik", w, keys[:, :, :3])*.000001
+    rest = vertices["p"] if bind is None else bind[select]
+    p = rest + np.einsum("ij,ijk->ik", w, keys[:, :, :3])*.000001
     rotations = Rotation.from_quat([frame["rotations"][j] for j in NAMES]).as_matrix()
     for k, joint in enumerate(JOINTS):
         if joint["parent"] >= 0:
@@ -140,13 +141,14 @@ def check_tracks(stage):
     print(len(sizes), "tracks, median bytes", np.median(sizes), "smallest rib excursion", min(breaths))
 
 
-def check(stage):
+def check(stage, *, bind_positions=None):
     kit = json.loads((stage/"equipment.json").read_text())
     owner = VERTICES["ids"][:, 0]
     torso = [NAMES.index(k) for k in ("pelvis", "spine", "chest", "neck", "head")]
     failures = []
     for name in BENCH + FLOOR:
         clip = json.loads((stage/"clips"/(name+".json")).read_text())
+        bind = bind_positions[name] if bind_positions is not None else None
         limits, depth = [], 0
         if name in BENCH:
             apparatus = clip["equipment"][0]
@@ -160,9 +162,9 @@ def check(stage):
                 i = min(int(x), len(track)-2)
                 frame["simulation"] = track[i]+(track[i+1]-track[i])*(x-i)
             if name in FLOOR:
-                limits.append(skin(frame, clip["duration"], slice(None))[:, 1].min())
+                limits.append(skin(frame, clip["duration"], slice(None), bind)[:, 1].min())
                 continue
-            body = skin(frame, clip["duration"], select)
+            body = skin(frame, clip["duration"], select, bind)
             item = frame["equipment"][apparatus["id"]]
             local = Rotation.from_quat(item["rotation"]).inv().apply(body-item["position"])
             for index, part in enumerate(parts):

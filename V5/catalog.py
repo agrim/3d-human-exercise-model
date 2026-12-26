@@ -54,8 +54,7 @@ def prepare(eml, kit):
 def compile_one(args):
     from eml import Program, load
     from eml.ground import preview_fps
-    from eml.retime import fingerprint
-    from eml.baked import MUSCLES
+    from eml.physiology import Profile
 
     name, source, destination = args
     program = Program(load(source))
@@ -70,7 +69,7 @@ def compile_one(args):
         file = f"{name}-{rate}.json"
         outputs[rate] = dict(file=file, frames=len(clip["frames"]), key=clip["surfaceKey"])
         write(destination / file, clip)
-    return name, dict(clips=outputs, calibrated=fingerprint(program) in MUSCLES)
+    return name, dict(clips=outputs, calibrated=Profile(program).load is not None)
 
 
 def main():
